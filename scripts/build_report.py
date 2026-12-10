@@ -7,9 +7,9 @@
 
     uv run scripts/build_report.py 2026
 
-Reads source/<year>.md and source/template.html and writes
-drafted/<year>-annual-impact-report.html (CRLF, like the
-djangoproject.com flatpage). See source/README.md for the format.
+Reads <year>/report.md with template/template.html and template/cover.html, and
+writes <year>/<year>-annual-impact-report.html (CRLF, like the djangoproject.com
+flatpage). See README.md for the format.
 """
 
 import html
@@ -22,8 +22,7 @@ import yaml
 from markdown_it import MarkdownIt
 
 ROOT = Path(__file__).resolve().parent.parent
-SOURCE = ROOT / "source"
-OUTPUT = ROOT / "drafted"
+TEMPLATES = ROOT / "template"
 
 GREEN = "bg-official-green text-official-white bg-stickers bg-cover bg-center bg-no-repeat"
 PRESETS = {"green": GREEN, "white": "bg-official-white"}
@@ -255,13 +254,13 @@ def contents(main):
 
 
 def build(year):
-    src = (SOURCE / f"{year}.md").read_text(encoding="utf-8")
+    src = (ROOT / year / "report.md").read_text(encoding="utf-8")
     m = re.match(r"^---\n(.*?)\n---\n", src, re.S)
     if not m:
         sys.exit("The Markdown source needs YAML front matter between --- lines")
     meta = yaml.safe_load(m.group(1))
-    template = (SOURCE / "template.html").read_text(encoding="utf-8")
-    cover = (SOURCE / "cover.html").read_text(encoding="utf-8")
+    template = (TEMPLATES / "template.html").read_text(encoding="utf-8")
+    cover = (TEMPLATES / "cover.html").read_text(encoding="utf-8")
     tree = parse_blocks(src[m.end() :].split("\n"))
     stray = [c for c in tree.children if isinstance(c, str) and c.strip() and not c.strip().startswith("<!--")]
     if stray:
@@ -275,7 +274,7 @@ def build(year):
     leftover = re.findall(r"\{\{\w+\}\}", page)
     if leftover:
         sys.exit(f"Template placeholders with no value in the front matter: {sorted(set(leftover))}")
-    out = OUTPUT / f"{year}-annual-impact-report.html"
+    out = ROOT / year / f"{year}-annual-impact-report.html"
     out.write_text(page.replace("\r\n", "\n").replace("\n", "\r\n"), encoding="utf-8", newline="")
     print(f"Built {out.relative_to(ROOT)}")
 

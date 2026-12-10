@@ -63,7 +63,7 @@ We raised our fundraising goal to $500,000 to pay for all of this. Oracle joined
 
 ::: slide #highlights
 
-<!-- TODO: dates and facts come from the 2026 board and Steering Council minutes (drafted/2026-notes.md). Add photos. -->
+<!-- TODO: dates and facts come from the 2026 board and Steering Council minutes (2026/notes.md). Add photos. -->
 
 ## 2026 highlights
 
