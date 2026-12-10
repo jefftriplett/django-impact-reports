@@ -6,6 +6,7 @@ The Django Software Foundation's Annual Impact Reports, one folder per year. Eac
 
 ```
 2024/                published.html: the 2024 page as served on djangoproject.com
+                     published.md: the same page as Markdown, for reference only
 2025/  2026/         report.md: the Markdown source of the report
                      <year>-annual-impact-report.html: the page built from report.md
                      notes.md: highlights from the board and Steering Council minutes
@@ -56,3 +57,28 @@ Standard Markdown: headings, lists, links, `**bold**`, `*italic*`, `> quotes`, `
 Put `{.class}` or `{#id .class}` on its own line just before a block to give it attributes, and right after a link for a button: `[Donate now](https://…){.button}`.
 
 The highlights slide needs its `### Q1`… headings to keep the ids `highlights-q1`… (`{#highlights-q1}`), because present mode splits the slide into one slide per quarter by those ids.
+
+## Presenting
+
+Every page has a control bar in the bottom-right corner. **▶ Present** starts from the slide you're reading, and **Resume at N** picks up where you last stopped. While presenting, the URL tracks the slide (`#present/grants`), so a reload or a shared link opens on that slide. Links inside the deck, like the Contents slide, keep you in present mode.
+
+| Key | Does |
+| --- | --- |
+| P | start presenting from this slide, or stop |
+| F | full screen (and start presenting) |
+| K, ⌘K/Ctrl+K, ? or / | command palette: every command and slide, type to filter |
+| G | the palette, slides only |
+| a number, then Enter | go to that slide |
+| → ← PageDown PageUp | next or previous slide |
+| ↓ ↑ Space | scroll a tall slide, then move on |
+| Home / End | first or last slide |
+| B | blank the screen (any key brings it back) |
+| T | switch light and dark theme |
+| R | resume where you stopped |
+| Esc | close the palette, unblank, leave full screen, then stop presenting |
+
+Slide numbers are the present-mode numbers everywhere, with the highlights split into one slide per quarter.
+
+## 2024
+
+The 2024 report is published and is never rebuilt. `2024/published.html` is the page as served. `2024/published.md` is the same content converted to this format, for reading and comparing with 2025 and 2026 only. The build script refuses to build 2024, and `just report` skips it because there's no `2024/report.md`.

@@ -114,11 +114,25 @@ def render_markdown(text):
             extra += f' {key}="{html.escape(value)}"'
         return f"<{match.group(2)}{extra}{match.group(3)}>"
 
-    return re.sub(r"<!--attrs:(\d+)-->\n?<(\w+)([^>]*?)\s*/?>", apply, out)
+    out = re.sub(r"<!--attrs:(\d+)-->\n?<(\w+)([^>]*?)\s*/?>", apply, out)
+    return link_attrs(out)
+
+
+def link_attrs(out):
+    """`[label](url){.button .mb-0}` puts the classes on the link."""
+
+    def apply(match):
+        _, classes, attrs, _ = parse_args(match.group(3))
+        extra = f' class="{" ".join(classes)}"' if classes else ""
+        for key, value in attrs.items():
+            extra += f' {key}="{html.escape(value)}"'
+        return f"{match.group(1)}{extra}>{match.group(2)}</a>"
+
+    return re.sub(r'(<a href="[^"]*")>((?:(?!</a>).)*)</a>\{(\.[^}\n]+)\}', apply, out)
 
 
 def render_inline(text):
-    return md.renderInline(text)
+    return link_attrs(md.renderInline(text))
 
 
 def list_items(text):
@@ -254,6 +268,8 @@ def contents(main):
 
 
 def build(year):
+    if int(year) <= 2024:
+        sys.exit("2024 and earlier are published as-is and are never rebuilt. See 2024/published.md.")
     src = (ROOT / year / "report.md").read_text(encoding="utf-8")
     m = re.match(r"^---\n(.*?)\n---\n", src, re.S)
     if not m:

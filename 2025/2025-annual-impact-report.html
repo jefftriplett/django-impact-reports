@@ -20,15 +20,40 @@
 html{background-color:Canvas}
 .toc{columns:2 18rem;column-gap:3rem;margin-top:1rem;padding-left:1.4rem;list-style:decimal}.toc li{break-inside:avoid;margin:.15rem 0}.toc a{text-decoration:none}.toc a:hover{text-decoration:underline}.toc .toc-group{font-weight:700;margin-top:.6rem}
 .profile-initials{display:inline-flex;align-items:center;justify-content:center;width:80px;height:80px;border-radius:50%;background:#092e20;color:#fff;font-weight:700;flex:none}
-/* Present mode: add #present to the URL, or use the "Present" link on the cover. */
-.present-only,#present-counter{display:none}
+/* Present mode: the control bar's Present button (or P) starts from the slide in view. The URL keeps the slide (#present/<id>). */
+.present-only{display:none}
 html.present{scroll-snap-type:y mandatory}
 html.present main>.slide{height:100dvh;min-height:100dvh;overflow-y:auto;scroll-snap-align:start;scroll-snap-stop:always}
 html.present .present-only{display:flex}
 html.present #highlights{display:none}
-html.present #present-counter{display:block;position:fixed;right:1rem;bottom:1rem;z-index:10;padding:.25rem .6rem;border-radius:.4rem;font-size:.9rem;background:#092e20;color:#fff;opacity:.85}
 html.present footer{display:none}
 .present-only .present-quarter ul{font-size:1.15em}
+#present-controls{position:fixed;right:1rem;bottom:1rem;z-index:20;display:flex;align-items:center;gap:.25rem;padding:.3rem;border-radius:.6rem;background:#092e20;color:#fff;font:600 .95rem/1 system-ui,sans-serif;box-shadow:0 2px 10px rgba(0,0,0,.3);transition:opacity .3s}
+#present-controls button,#present-controls select{font:inherit;color:inherit;background:transparent;border:0;border-radius:.4rem;padding:.45rem .65rem;cursor:pointer;min-height:2.25rem}
+#present-controls button:hover,#present-controls select:hover{background:rgba(255,255,255,.15)}
+#present-controls :focus-visible{outline:3px solid #fff;outline-offset:1px}
+#present-controls select{max-width:16rem;background:rgba(255,255,255,.1)}
+#present-controls select option{color:#000;background:#fff}
+#present-controls [hidden]{display:none}
+#present-counter{padding:0 .4rem;font-variant-numeric:tabular-nums;white-space:nowrap}
+#present-controls .pc-on{display:none;align-items:center;gap:.25rem}
+html.present #present-controls .pc-on{display:flex}
+html.present #present-controls .pc-off{display:none}
+html:not(.present) #present-controls{opacity:.75}
+html:not(.present) #present-controls:hover,#present-controls:focus-within{opacity:1}
+html.present.pc-idle #present-controls:not(:focus-within){opacity:0;pointer-events:none}
+@media (prefers-reduced-motion:reduce){#present-controls{transition:none}}
+#present-blank{position:fixed;inset:0;z-index:30;background:#000;display:none}
+html.present-blank #present-blank{display:block}
+#present-palette{position:fixed;inset:0;margin:12vh auto auto;height:fit-content;width:min(40rem,92vw);max-height:70vh;padding:0;border:0;border-radius:.8rem;background:#fff;color:#0c1a13;box-shadow:0 10px 40px rgba(0,0,0,.45);font:1rem/1.3 system-ui,sans-serif;overflow:hidden}
+#present-palette::backdrop{background:rgba(0,0,0,.45)}
+#present-palette input{width:100%;box-sizing:border-box;border:0;border-bottom:1px solid #ccd;padding:1rem 1.1rem;font:inherit;font-size:1.1rem;color:inherit;background:transparent;outline:0}
+#present-palette ul{list-style:none;margin:0;padding:.35rem;max-height:calc(70vh - 4rem);overflow-y:auto}
+#present-palette li{display:flex;justify-content:space-between;gap:1rem;padding:.55rem .75rem;border-radius:.45rem;cursor:pointer}
+#present-palette li[aria-selected="true"]{background:#092e20;color:#fff}
+#present-palette .pp-group{font-size:.8rem;text-transform:uppercase;letter-spacing:.05em;opacity:.6;padding:.6rem .75rem .2rem;cursor:default}
+#present-palette kbd{font:600 .8rem/1 ui-monospace,monospace;padding:.2rem .4rem;border:1px solid currentColor;border-radius:.3rem;opacity:.75;white-space:nowrap}
+#present-palette .pp-empty{opacity:.6;cursor:default}
 /* Print: one slide per landscape page, keeping the colors. */
 @page{size:landscape;margin:0}
 @media print{
@@ -37,7 +62,7 @@ html.present footer{display:none}
   main>.slide{break-after:page;break-inside:auto;min-height:100vh}
   .present-only{display:none!important}
   html.present #highlights{display:flex}
-  #present-counter,.anchor,.present-link{display:none!important}
+  #present-controls,#present-palette,#present-blank,.anchor,.present-link{display:none!important}
   a{text-decoration:none}
 }
 </style>
@@ -66,7 +91,7 @@ html.present footer{display:none}
     <p class="font-dtl-prokyon">
       The web framework for perfectionists with deadlines.
     </p>
-    <p class="absolute bottom-0 self-center print:hidden"><span id="theme-switcher">View in</span>: <button class="underline" type="button" aria-describedby="theme-switcher" onclick="theme.content = 'light'; localStorage.setItem('report-theme', 'light');">light</button> / <button class="underline" type="button" aria-describedby="theme-switcher" onclick="theme.content = 'dark'; localStorage.setItem('report-theme', 'dark');">dark</button> theme · <a class="present-link underline" href="#present">Present</a> (arrow keys to move, f for full screen, Esc to exit) · <button class="present-link underline" type="button" onclick="print()">Print</button></p>
+    <p class="absolute bottom-0 self-center print:hidden"><span id="theme-switcher">View in</span>: <button class="underline" type="button" aria-describedby="theme-switcher" onclick="theme.content = 'light'; localStorage.setItem('report-theme', 'light');">light</button> / <button class="underline" type="button" aria-describedby="theme-switcher" onclick="theme.content = 'dark'; localStorage.setItem('report-theme', 'dark');">dark</button> theme · <a class="present-link underline" href="#present">Present</a> (press P on any slide, F for full screen, K for all commands and shortcuts) · <button class="present-link underline" type="button" onclick="print()">Print</button></p>
   </section>
 
 <section class="slide justify-center" id="contents" aria-labelledby="contents-heading">
@@ -666,7 +691,28 @@ html.present footer{display:none}
       <!-- TODO: re-measure the page weight; this CO2 figure is from the 2024 page. -->
       <p>Loading this report emits 0.39g of CO2 (<a href="https://sustainablewebdesign.org/">Sustainable Web Design model v4</a>, 472.99 gCO2e/kWh “World” grid carbon intensity).</p>
     </footer>
-<div id="present-counter" aria-live="polite"></div>
+<nav id="present-controls" aria-label="Presentation controls">
+  <span class="pc-off">
+    <button type="button" data-act="start" title="Present from this slide (P)">▶ Present</button>
+    <button type="button" data-act="resume" hidden></button>
+    <button type="button" data-act="palette" aria-label="⌘K: commands and slides" title="Commands and slides (K or ⌘K)">⌘K</button>
+  </span>
+  <span class="pc-on">
+    <button type="button" data-act="first" aria-label="First slide" title="First slide (Home)">⏮</button>
+    <button type="button" data-act="prev" aria-label="Previous slide" title="Previous slide (←)">◀</button>
+    <select id="present-jump" aria-label="Go to slide"></select>
+    <span id="present-counter" aria-live="polite"></span>
+    <button type="button" data-act="next" aria-label="Next slide" title="Next slide (→)">▶</button>
+    <button type="button" data-act="fullscreen" aria-label="Full screen" title="Full screen (F)">⛶</button>
+    <button type="button" data-act="palette" aria-label="⌘K: commands and slides" title="Commands and slides (K or ⌘K)">⌘K</button>
+    <button type="button" data-act="exit" aria-label="Stop presenting" title="Stop presenting (Esc or P)">✕</button>
+  </span>
+</nav>
+<div id="present-blank" aria-hidden="true"></div>
+<dialog id="present-palette" aria-label="Commands and slides">
+  <input type="text" role="combobox" aria-expanded="true" aria-controls="present-palette-list" aria-autocomplete="list" placeholder="Type a command or slide name…" autocomplete="off" spellcheck="false">
+  <ul id="present-palette-list" role="listbox" aria-label="Results"></ul>
+</dialog>
 <script>
 (() => {
   const root = document.documentElement;
@@ -681,9 +727,10 @@ html.present footer{display:none}
     const src = document.getElementById('highlights');
     if (!src) return;
     const title = src.querySelector('h2').textContent;
-    const make = (nodes, subtitle) => {
+    const make = (nodes, subtitle, id) => {
       const s = document.createElement('section');
       s.className = 'slide present-only';
+      s.id = 'present-' + id;
       const h = document.createElement('h2');
       h.textContent = subtitle ? `${title}: ${subtitle}` : title;
       s.append(h);
@@ -702,16 +749,22 @@ html.present footer{display:none}
       const box = document.createElement('div');
       box.className = 'present-quarter';
       box.append(list);
-      slides.push(make([box], h3 ? h3.textContent : ''));
+      slides.push(make([box], h3.textContent, h3.id));
     });
     const numbers = document.getElementById('highlights-numbers');
     if (numbers) {
       const nodes = [];
       for (let n = numbers.nextElementSibling; n; n = n.nextElementSibling) nodes.push(n);
-      slides.push(make(nodes, numbers.textContent));
+      slides.push(make(nodes, numbers.textContent, 'highlights-numbers'));
     }
     src.after(...slides);
   }
+
+  const controls = document.getElementById('present-controls');
+  const jump = document.getElementById('present-jump');
+  const resumeBtn = controls.querySelector('[data-act="resume"]');
+  const store = 'report-slide:' + location.pathname;
+  const presenting = () => root.classList.contains('present');
 
   const slides = () => [...main.children].filter(s => s.classList.contains('slide') && s.offsetParent !== null);
   const current = () => {
@@ -723,21 +776,97 @@ html.present footer{display:none}
     });
     return best;
   };
+  const keyOf = (s, i) => s.id || String(i + 1);
+  const titleOf = (s, i) => {
+    const h = s.querySelector('h1, h2, h3');
+    return h ? h.textContent.replace(/\s+/g, ' ').replace(/^#\s*/, '').trim() : `Slide ${i + 1}`;
+  };
   const motion = () => matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth';
-  const go = i => {
+  const go = (i, instant) => {
     const list = slides();
     const s = list[Math.max(0, Math.min(list.length - 1, i))];
-    if (s) s.scrollIntoView({ behavior: Math.abs(i - current()) > 1 ? 'auto' : motion() });
-  };
-  const update = () => {
-    if (root.classList.contains('present')) counter.textContent = `${current() + 1} / ${slides().length}`;
+    if (s) s.scrollIntoView({ behavior: instant || Math.abs(i - current()) > 1 ? 'auto' : motion() });
   };
 
-  function setMode() {
-    const on = location.hash === '#present';
-    if (on) buildHighlightSlides();
-    root.classList.toggle('present', on);
+  // Find the slide index for a key from the URL or storage: a slide id, an id inside a slide, or a number.
+  // The slides as numbered in present mode (highlights split by quarter), even while reading.
+  const presentSlides = () => { buildHighlightSlides(); return [...main.children].filter(s => s.classList.contains('slide') && s.id !== 'highlights'); };
+  function indexFor(key, list = slides(), split = presenting()) {
+    if (!key) return -1;
+    if (/^\d+$/.test(key)) return Math.min(list.length, +key) - 1;
+    let el = document.getElementById(key);
+    if (!el) return -1;
+    if (split && el.closest('#highlights')) {
+      const mark = el.id === 'highlights-numbers' ? el : el.closest('[id^="highlights-q"]') || el.querySelector('[id^="highlights-q"]');
+      el = document.getElementById('present-' + (mark && el.id !== 'highlights' ? mark.id : 'highlights-q1')) || el;
+    }
+    const slide = el.closest('main > .slide');
+    return list.indexOf(slide);
+  }
+
+  function update() {
+    const list = slides(), i = current();
+    if (presenting()) {
+      counter.textContent = `${i + 1} / ${list.length}`;
+      if (jump.selectedIndex !== i) jump.selectedIndex = i;
+      const key = keyOf(list[i], i);
+      localStorage.setItem(store, key);
+      const hash = '#present/' + key;
+      if (location.hash !== hash) history.replaceState(null, '', hash);
+    } else {
+      const saved = localStorage.getItem(store);
+      const all = presentSlides();
+      const at = indexFor(saved, all, true);
+      resumeBtn.hidden = at <= 0 || saved === keyOf(list[i], i);
+      resumeBtn.textContent = `Resume at ${at + 1}`;
+      resumeBtn.title = at > 0 ? `Present from slide ${at + 1}: ${titleOf(all[at], at)}` : '';
+    }
+  }
+
+  function fillJump() {
+    jump.replaceChildren(...slides().map((s, i) => new Option(`${i + 1}. ${titleOf(s, i)}`, i)));
+  }
+
+  function start(at) {
+    const here = at ?? current();
+    let key = typeof at === 'string' ? at : slides()[here] && keyOf(slides()[here], here);
+    // On the long highlights slide, start from the quarter in view.
+    if (key === 'highlights') {
+      const marks = [...document.querySelectorAll('#highlights-numbers, #highlights [id^="highlights-q"]')];
+      // The last mark above the middle of the screen; quarters side by side count as the first one.
+      let seen = null, best = -Infinity;
+      marks.forEach(h => { const t = Math.round(h.getBoundingClientRect().top); if (t <= innerHeight / 2 && t > best) { best = t; seen = h; } });
+      if (seen) key = seen.id;
+    }
+    buildHighlightSlides();
+    root.classList.add('present');
+    fillJump();
+    let i = indexFor(key);
+    if (i < 0) i = 0;
+    go(i, true);
     update();
+  }
+
+  function stop() {
+    const list = slides(), s = list[current()];
+    root.classList.remove('present');
+    root.classList.remove('present-blank');
+    if (fsElement()) (document.exitFullscreen || document.webkitExitFullscreen).call(document);
+    let target = s;
+    if (s && s.classList.contains('present-only')) target = document.getElementById(s.id.replace(/^present-/, '')) || document.getElementById('highlights');
+    history.replaceState(null, '', location.pathname + location.search + (target && target.id ? '#' + target.id : ''));
+    if (target) target.scrollIntoView({ behavior: 'auto' });
+    update();
+  }
+
+  function fromHash() {
+    const m = location.hash.match(/^#present(?:\/(.+))?$/);
+    if (!m) return false;
+    if (!presenting()) start(0);
+    const i = indexFor(m[1] ? decodeURIComponent(m[1]) : null);
+    go(i < 0 ? (m[1] ? 0 : current()) : i, true);
+    update();
+    return true;
   }
 
   // Space and the up/down arrows scroll within a tall slide first, then move on.
@@ -752,22 +881,176 @@ html.present footer{display:none}
     go(current() + dir);
   }
 
+  const fsElement = () => document.fullscreenElement || document.webkitFullscreenElement;
+  const fullscreen = () => {
+    if (fsElement()) return (document.exitFullscreen || document.webkitExitFullscreen).call(document);
+    if (!presenting()) start();
+    const req = root.requestFullscreen || root.webkitRequestFullscreen;
+    if (req) Promise.resolve(req.call(root)).catch(() => {});
+  };
+  const blank = () => root.classList.toggle('present-blank');
+  const theme = () => {
+    const next = (document.getElementById('theme').content === 'dark') ? 'light' : 'dark';
+    document.getElementById('theme').content = next;
+    localStorage.setItem('report-theme', next);
+  };
+  const actions = {
+    start: () => start(),
+    resume: () => start(localStorage.getItem(store)),
+    first: () => go(0), prev: () => go(current() - 1), next: () => go(current() + 1),
+    fullscreen, exit: stop,
+    palette: () => openPalette(''),
+  };
+  controls.addEventListener('click', e => {
+    const b = e.target.closest('button[data-act]');
+    if (b) actions[b.dataset.act]();
+  });
+  jump.addEventListener('change', () => { go(+jump.value, true); jump.blur(); });
+
+  // Command palette: every command and every slide, filtered as you type.
+  const palette = document.getElementById('present-palette');
+  const input = palette.querySelector('input');
+  const list = palette.querySelector('ul');
+  let items = [], active = 0;
+  const commands = () => [
+    presenting()
+      ? { label: 'Stop presenting', keys: 'P or Esc', run: stop }
+      : { label: 'Present from this slide', keys: 'P', run: () => start() },
+    ...(!presenting() && localStorage.getItem(store) ? [{ label: `Resume presenting at slide ${indexFor(localStorage.getItem(store), presentSlides(), true) + 1}`, keys: 'R', run: actions.resume }] : []),
+    { label: fsElement() ? 'Exit full screen' : 'Full screen', keys: 'F', run: fullscreen },
+    { label: 'Next slide', keys: '→ or Space', run: () => go(current() + 1) },
+    { label: 'Previous slide', keys: '←', run: () => go(current() - 1) },
+    { label: 'First slide', keys: 'Home', run: () => go(0) },
+    { label: 'Last slide', keys: 'End', run: () => go(slides().length - 1) },
+    { label: 'Go to slide…', keys: 'G, or type a number + Enter', run: () => openPalette('', true) },
+    { label: 'Blank the screen', keys: 'B', run: () => { if (!presenting()) start(); blank(); } },
+    { label: 'Switch light / dark theme', keys: 'T', run: theme },
+    { label: 'Print or save as PDF', keys: '⌘P', run: () => { if (presenting()) stop(); setTimeout(print, 50); } },
+    { label: 'Show commands and shortcuts', keys: 'K or ?', run: () => openPalette('') },
+  ];
+  const slideItems = () => {
+    return presentSlides().map((s, i) => ({ label: `${i + 1}. ${titleOf(s, i)}`, keys: '', slide: true, run: () => presenting() ? go(i, true) : start(keyOf(s, i)) }));
+  };
+  function render() {
+    const q = input.value.trim().toLowerCase();
+    const num = /^\d+$/.test(q) ? +q : null;
+    const match = it => !q || it.label.toLowerCase().includes(q) || (num && it.slide && it.label.startsWith(num + '.'));
+    const groups = palette.dataset.slidesOnly ? [['Slides', slideItems()]] : [['Commands', commands()], ['Slides', slideItems()]];
+    items = [];
+    list.replaceChildren();
+    groups.forEach(([name, group]) => {
+      const hits = group.filter(match);
+      if (num) hits.sort((a, b) => (b.label.startsWith(num + '.')) - (a.label.startsWith(num + '.')));
+      if (!hits.length) return;
+      const h = document.createElement('li');
+      h.className = 'pp-group'; h.setAttribute('role', 'presentation'); h.textContent = name;
+      list.append(h);
+      hits.forEach(it => {
+        const li = document.createElement('li');
+        li.id = 'pp-' + items.length; li.setAttribute('role', 'option');
+        li.append(Object.assign(document.createElement('span'), { textContent: it.label }));
+        if (it.keys) li.append(Object.assign(document.createElement('kbd'), { textContent: it.keys }));
+        const n = items.length;
+        li.addEventListener('mousemove', () => select(n));
+        li.addEventListener('click', () => runItem(n));
+        list.append(li); items.push(it);
+      });
+    });
+    if (!items.length) list.append(Object.assign(document.createElement('li'), { className: 'pp-empty', textContent: 'No matches' }));
+    select(0);
+  }
+  function select(n) {
+    active = Math.max(0, Math.min(items.length - 1, n));
+    list.querySelectorAll('[role=option]').forEach((li, i) => li.setAttribute('aria-selected', i === active));
+    const li = document.getElementById('pp-' + active);
+    if (li) { li.scrollIntoView({ block: 'nearest' }); input.setAttribute('aria-activedescendant', li.id); }
+  }
+  function runItem(n) {
+    const it = items[n];
+    if (!it) return;
+    palette.close();
+    it.run();
+  }
+  function openPalette(text, slidesOnly) {
+    if (slidesOnly) palette.dataset.slidesOnly = '1'; else delete palette.dataset.slidesOnly;
+    if (!palette.open) palette.showModal();
+    input.value = text;
+    render();
+    input.focus();
+  }
+  input.addEventListener('input', render);
+  input.addEventListener('keydown', e => {
+    if (e.key === 'ArrowDown') { e.preventDefault(); select(active + 1); }
+    else if (e.key === 'ArrowUp') { e.preventDefault(); select(active - 1); }
+    else if (e.key === 'Enter') { e.preventDefault(); runItem(active); }
+  });
+  palette.addEventListener('click', e => { if (e.target === palette) palette.close(); });
+
+  // Keyboard shortcuts. Letters work whether or not you're presenting; slide keys work while presenting.
+  let digits = '', digitTimer;
   document.addEventListener('keydown', e => {
-    if (!root.classList.contains('present') || e.metaKey || e.ctrlKey || e.altKey) return;
+    if (palette.open) return;
+    const t = e.target;
+    const typing = t.closest && t.closest('input, textarea, select, [contenteditable]');
+    if ((e.metaKey || e.ctrlKey) && (e.key === 'k' || e.key === 'K')) { e.preventDefault(); openPalette(''); return; }
+    if (e.metaKey || e.ctrlKey || e.altKey || typing) return;
+    const k = e.key.length === 1 ? e.key.toLowerCase() : e.key;
+    const global = {
+      p: () => presenting() ? stop() : start(),
+      f: fullscreen,
+      k: () => openPalette(''), '/': () => openPalette(''), '?': () => openPalette(''),
+      g: () => openPalette('', true),
+      t: theme,
+      r: () => { if (!presenting() && localStorage.getItem(store)) actions.resume(); },
+      b: () => { if (!presenting()) start(); blank(); },
+    };
+    if (global[k]) { e.preventDefault(); global[k](); return; }
+    if (!presenting()) return;
+    if (root.classList.contains('present-blank') && k !== 'Escape') { root.classList.remove('present-blank'); e.preventDefault(); return; }
+    if (/^\d$/.test(k)) {
+      digits += k; clearTimeout(digitTimer); digitTimer = setTimeout(() => digits = '', 2000);
+      counter.textContent = `Go to ${digits}…`;
+      e.preventDefault(); return;
+    }
+    if (k === 'Enter' && digits) { e.preventDefault(); go(+digits - 1, true); digits = ''; update(); return; }
+    if ((k === ' ' || k === 'Enter') && t.closest && t.closest('button, a')) return;
     const keys = {
       ArrowRight: () => go(current() + 1), PageDown: () => go(current() + 1),
       ArrowLeft: () => go(current() - 1), PageUp: () => go(current() - 1),
       ArrowDown: () => step(1), ArrowUp: () => step(-1),
       ' ': () => step(e.shiftKey ? -1 : 1),
       Home: () => go(0), End: () => go(slides().length - 1),
-      f: () => document.fullscreenElement ? document.exitFullscreen() : root.requestFullscreen(),
-      Escape: () => { if (!document.fullscreenElement) history.replaceState(null, '', location.pathname + location.search); setMode(); },
+      Escape: () => { if (root.classList.contains('present-blank')) root.classList.remove('present-blank'); else if (!fsElement()) stop(); },
     };
-    if (keys[e.key]) { e.preventDefault(); keys[e.key](); }
+    if (keys[k]) { e.preventDefault(); keys[k](); }
   });
-  addEventListener('scroll', update, { passive: true });
-  addEventListener('hashchange', setMode);
-  setMode();
+
+  // Links inside the report (Contents, # anchors) move to their slide without leaving present mode.
+  document.addEventListener('click', e => {
+    const a = e.target.closest('a[href^="#"]');
+    if (!a) return;
+    const id = decodeURIComponent(a.getAttribute('href').slice(1));
+    if (id === 'present' || id.startsWith('present/')) { e.preventDefault(); presenting() ? go(Math.max(0, indexFor(id.split('/')[1])), true) : start(); return; }
+    if (!presenting()) return;
+    const i = indexFor(id);
+    if (i >= 0) { e.preventDefault(); go(i, true); }
+  });
+
+  // Hide the control bar while presenting until the mouse moves.
+  let idle;
+  const wake = () => {
+    root.classList.remove('pc-idle');
+    clearTimeout(idle);
+    idle = setTimeout(() => presenting() && root.classList.add('pc-idle'), 2500);
+  };
+  addEventListener('mousemove', wake, { passive: true });
+  addEventListener('touchstart', wake, { passive: true });
+
+  let ticking;
+  addEventListener('scroll', () => { cancelAnimationFrame(ticking); ticking = requestAnimationFrame(update); }, { passive: true, capture: true });
+  addEventListener('hashchange', fromHash);
+  if (!fromHash()) update();
+  wake();
 })();
 </script>
 </body>
