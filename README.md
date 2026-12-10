@@ -15,7 +15,7 @@ The Django Software Foundation's Annual Impact Reports, one folder per year. Eac
 2026/report-notes.md details cut from the 2025 report and 2026 facts from the board doc
 minutes/             board minutes (2024 to 2026) and Steering Council minutes (2025, 2026)
 template/            template.html and cover.html, shared by every year
-scripts/             build_report.py, pypi_releases_by_year.py
+scripts/             build_report.py, push_flatpage.py, pypi_releases_by_year.py
 ```
 
 The minutes are copies of [django/dsf-minutes](https://github.com/django/dsf-minutes) and [django/steering-council](https://github.com/django/steering-council) (`meetings/`). The Steering Council minutes start in 2025.
@@ -28,6 +28,29 @@ The minutes are copies of [django/dsf-minutes](https://github.com/django/dsf-min
 - `template/cover.html` is the cover slide. `::: cover` drops it in, along with any TODO comment inside the block.
 
 `just releases 2025 2026` counts Django releases by year from PyPI, for the "by the numbers" stats.
+
+## Publish
+
+The pages are flatpages on djangoproject.com, login-only until the board publishes them: 2025 is [flatpage 288](https://www.djangoproject.com/admin/flatpages/flatpage/288/change/) and 2026 is [flatpage 289](https://www.djangoproject.com/admin/flatpages/flatpage/289/change/), both with the `flatpages/empty.html` template.
+
+`just push 2026 path/to/cookies.txt` (or `python3 scripts/push_flatpage.py 2026 --cookies path/to/cookies.txt`) replaces the page's content and leaves every other field alone, so a login-only page stays login-only. It then re-reads the admin page and checks the content matches. The cookie jar comes from a logged-in admin session. Keep it out of the repo (`cookies*.txt` is gitignored).
+
+## Minutes
+
+`minutes/board/` copies [django/dsf-minutes](https://github.com/django/dsf-minutes) and `minutes/steering-council/` copies [django/steering-council](https://github.com/django/steering-council) `meetings/`. The clones live in `.sources/` (gitignored). To refresh 2026:
+
+```
+git -C .sources/dsf-minutes pull
+git -C .sources/steering-council pull
+rsync -a --exclude template.md .sources/dsf-minutes/2026/ minutes/board/2026/
+rsync -a .sources/steering-council/meetings/2026/ minutes/steering-council/2026/
+```
+
+## Planning docs
+
+- [DSF 2025 Annual Impact Report - planning](https://docs.google.com/document/d/1RgPTezRXBRRBnWlVvE4qQmiy4h_14cj3Pw7hSJLpsIA/edit?usp=drive_link) (DSF account): goals, format, where it's published, and a [Draft tab](https://docs.google.com/document/d/1RgPTezRXBRRBnWlVvE4qQmiy4h_14cj3Pw7hSJLpsIA/edit?tab=t.yx31qu39o5r) with the outline, 2025 photo sources, finances and Platinum member blurbs.
+- Ryan's 2025 draft in Drive: [impact-report-2025.md](https://docs.google.com/document/d/1pxQ8-uadRCH73-H6ZQ_wj2AT5FK3Ykcw/edit?usp=drive_link) and [impact-report-2025.pdf](https://drive.google.com/file/d/1W8mpgtEAfCxTT-2UOvQ-RltXC-CGAAuN/view?usp=drive_link) (2026-10-22). `2025/draft/` holds copies pulled 2026-12-09; Drive is the source.
+- 2024: the [published report](https://www.djangoproject.com/foundation/reports/2024/) and its [planning doc](https://docs.google.com/document/d/1AAjnMx2QsF6mIjK0mJ8zqK5DP7_4oenYlf1nOolg0bA/edit?usp=drive_link).
 
 ## Slides
 

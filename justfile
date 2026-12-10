@@ -13,3 +13,7 @@ report *years:
 # Count Django releases by year from PyPI. Example: just releases 2025 2026
 releases *years:
     python3 scripts/pypi_releases_by_year.py {{years}}
+
+# Push a built page to its djangoproject.com flatpage and verify it. Example: just push 2026 ~/cookies.txt
+push year cookies:
+    python3 scripts/push_flatpage.py {{year}} --cookies {{cookies}}
