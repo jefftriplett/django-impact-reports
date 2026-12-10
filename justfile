@@ -18,7 +18,7 @@ releases *years:
 push year cookies:
     python3 scripts/push_flatpage.py {{year}} --cookies {{cookies}}
 
-# Clone the minutes source repos into upstream/ (or pull them if they exist)
+# Clone the board and Steering Council minutes repos into upstream/ (or pull them if they exist)
 setup:
     #!/usr/bin/env bash
     set -euo pipefail
@@ -32,17 +32,3 @@ setup:
             git clone "https://github.com/django/$repo.git" "upstream/$repo"
         fi
     done
-
-# Refresh the minutes copies for a year from upstream/. Example: just minutes 2026
-minutes year: setup
-    #!/usr/bin/env bash
-    set -euo pipefail
-    y="{{year}}"
-    if [ -d "upstream/dsf-minutes/$y" ]; then
-        mkdir -p "minutes/board/$y"
-        rsync -a --exclude template.md "upstream/dsf-minutes/$y/" "minutes/board/$y/"
-    fi
-    if [ -d "upstream/steering-council/meetings/$y" ]; then
-        mkdir -p "minutes/steering-council/$y"
-        rsync -a "upstream/steering-council/meetings/$y/" "minutes/steering-council/$y/"
-    fi

@@ -13,12 +13,12 @@ The Django Software Foundation's Annual Impact Reports, one folder per year. Eac
 2025/review.md       review of the first 2025 draft
 2025/draft/          Ryan's first 2025 draft (Markdown and PDF), copied from Drive
 2026/report-notes.md details cut from the 2025 report and 2026 facts from the board doc
-minutes/             board minutes (2024 to 2026) and Steering Council minutes (2025, 2026)
+upstream/            clones of the minutes repos, from `just setup` (gitignored)
 template/            template.html and cover.html, shared by every year
 scripts/             build_report.py, push_flatpage.py, pypi_releases_by_year.py
 ```
 
-The minutes are copies of [django/dsf-minutes](https://github.com/django/dsf-minutes) and [django/steering-council](https://github.com/django/steering-council) (`meetings/`). The Steering Council minutes start in 2025.
+The board and Steering Council minutes are not in this repo. See [Minutes](#minutes).
 
 ## Build
 
@@ -37,9 +37,12 @@ The pages are flatpages on djangoproject.com, login-only until the board publish
 
 ## Minutes
 
-`minutes/board/` copies [django/dsf-minutes](https://github.com/django/dsf-minutes) and `minutes/steering-council/` copies [django/steering-council](https://github.com/django/steering-council) `meetings/`. The clones live in `upstream/` (gitignored).
+The minutes are not in this repo. `just setup` clones [django/dsf-minutes](https://github.com/django/dsf-minutes) and [django/steering-council](https://github.com/django/steering-council) into `upstream/` (gitignored), or pulls them if they exist. Run it again to get new minutes.
 
-`just setup` clones both repos into `upstream/`, or pulls them if they exist. `just minutes 2026` runs `just setup`, then copies the 2026 minutes into `minutes/`.
+- Board minutes: `upstream/dsf-minutes/<year>/`
+- Steering Council minutes: `upstream/steering-council/meetings/<year>/` (they start in 2025)
+
+The links in `<year>/notes.md` go to the minutes on GitHub.
 
 ## Planning docs
 
