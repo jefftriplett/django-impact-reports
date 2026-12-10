@@ -126,7 +126,7 @@ These highlights are pulled only from the published 2025 DSF Board and Steering 
 
 ## Numbers
 
-- 2025-01 to 2025-12: Bank balance (USD), by board meeting date ([board minutes 2025](https://github.com/django/dsf-minutes/blob/main/2025/)):
+- 2025-01 to 2025-12: Bank balance (USD), by board meeting date ([board minutes 2025](https://github.com/django/dsf-minutes/tree/main/2025)):
   - 2025-01-09: $274,498.00 ([board 2025-01-09](https://github.com/django/dsf-minutes/blob/main/2025/2025-01-09.md))
   - 2025-02-13: $290,238.71 ([board 2025-02-13](https://github.com/django/dsf-minutes/blob/main/2025/2025-02-13.md))
   - 2025-03-13: $276,722 ([board 2025-03-13](https://github.com/django/dsf-minutes/blob/main/2025/2025-03-13.md))
@@ -140,8 +140,8 @@ These highlights are pulled only from the published 2025 DSF Board and Steering 
   - 2025-11-13: $230,734 ([board 2025-11-13](https://github.com/django/dsf-minutes/blob/main/2025/2025-11-13.md))
   - 2025-12-11: $222,786 ([board 2025-12-11](https://github.com/django/dsf-minutes/blob/main/2025/2025-12-11.md))
 - 2025-01-09: Treasurer's report "+$19k on the year". ([board 2025-01-09](https://github.com/django/dsf-minutes/blob/main/2025/2025-01-09.md))
-- 2025-01 to 2025-12: 2025 event grants approved in the minutes: 22 grants, totaling USD $19,250 and EUR €7,500 (my count from the monthly lists, January to October; none in April, November or December). ([board minutes 2025](https://github.com/django/dsf-minutes/blob/main/2025/))
-- 2025-01 to 2025-12: 2025 individual members approved: 102 approvals across the 12 meetings (17 in Q1, 15 in Q2, 36 in Q3, 34 in Q4). ([board minutes 2025](https://github.com/django/dsf-minutes/blob/main/2025/))
+- 2025-01 to 2025-12: 2025 event grants approved in the minutes: 22 grants, totaling USD $19,250 and EUR €7,500 (my count from the monthly lists, January to October; none in April, November or December). ([board minutes 2025](https://github.com/django/dsf-minutes/tree/main/2025))
+- 2025-01 to 2025-12: 2025 individual members approved: 102 approvals across the 12 meetings (17 in Q1, 15 in Q2, 36 in Q3, 34 in Q4). ([board minutes 2025](https://github.com/django/dsf-minutes/tree/main/2025))
 - 2025-01, 2025-05, 2025-06: 2025 corporate members approved: 5 (PCPartPicker, Galeax and BlockBee on 2025-01-09, NRW.BANK on 2025-05-08, Switchboard at USD $5,000 on 2025-06-12). ([board 2025-01-09](https://github.com/django/dsf-minutes/blob/main/2025/2025-01-09.md), [board 2025-05-08](https://github.com/django/dsf-minutes/blob/main/2025/2025-05-08.md), [board 2025-06-12](https://github.com/django/dsf-minutes/blob/main/2025/2025-06-12.md))
 - 2025-05-08: European banner, approved spend on the order of USD $150. ([board 2025-05-08](https://github.com/django/dsf-minutes/blob/main/2025/2025-05-08.md))
 - 2025-08-14: Fellow hiring drew 100+ applications. ([board 2025-08-14](https://github.com/django/dsf-minutes/blob/main/2025/2025-08-14.md))
