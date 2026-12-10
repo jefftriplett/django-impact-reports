@@ -16,9 +16,19 @@ The Django Software Foundation's Annual Impact Reports, one folder per year. Eac
 upstream/            clones of the minutes repos, from `just setup` (gitignored)
 template/            template.html and cover.html, shared by every year
 scripts/             build_report.py, push_flatpage.py, pypi_releases_by_year.py
+AGENTS.md            notes for coding agents
+.claude/commands/    agent commands: /setup
 ```
 
 The board and Steering Council minutes are not in this repo. See [Minutes](#minutes).
+
+## Setup
+
+You need [just](https://just.systems), [uv](https://docs.astral.sh/uv/) and git.
+
+`just setup` clones the board and Steering Council minutes repos into `upstream/`, or pulls them if they exist. Run it once after you clone this repo, and again when you want new minutes. It is safe to run at any time.
+
+With a coding agent, `/setup` does the same and reports the newest minutes in each repo. The command is in `.claude/commands/setup.md`, and `AGENTS.md` has the notes for agents: commands, how the build works, and the rules that are easy to break.
 
 ## Build
 
