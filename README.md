@@ -37,9 +37,9 @@ The pages are flatpages on djangoproject.com, login-only until the board publish
 
 ## Minutes
 
-`minutes/board/` copies [django/dsf-minutes](https://github.com/django/dsf-minutes) and `minutes/steering-council/` copies [django/steering-council](https://github.com/django/steering-council) `meetings/`. The clones live in `.sources/` (gitignored).
+`minutes/board/` copies [django/dsf-minutes](https://github.com/django/dsf-minutes) and `minutes/steering-council/` copies [django/steering-council](https://github.com/django/steering-council) `meetings/`. The clones live in `upstream/` (gitignored).
 
-`just setup` clones both repos into `.sources/`, or pulls them if they exist. `just minutes 2026` runs `just setup`, then copies the 2026 minutes into `minutes/`.
+`just setup` clones both repos into `upstream/`, or pulls them if they exist. `just minutes 2026` runs `just setup`, then copies the 2026 minutes into `minutes/`.
 
 ## Planning docs
 
