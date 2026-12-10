@@ -37,14 +37,9 @@ The pages are flatpages on djangoproject.com, login-only until the board publish
 
 ## Minutes
 
-`minutes/board/` copies [django/dsf-minutes](https://github.com/django/dsf-minutes) and `minutes/steering-council/` copies [django/steering-council](https://github.com/django/steering-council) `meetings/`. The clones live in `.sources/` (gitignored). To refresh 2026:
+`minutes/board/` copies [django/dsf-minutes](https://github.com/django/dsf-minutes) and `minutes/steering-council/` copies [django/steering-council](https://github.com/django/steering-council) `meetings/`. The clones live in `.sources/` (gitignored).
 
-```
-git -C .sources/dsf-minutes pull
-git -C .sources/steering-council pull
-rsync -a --exclude template.md .sources/dsf-minutes/2026/ minutes/board/2026/
-rsync -a .sources/steering-council/meetings/2026/ minutes/steering-council/2026/
-```
+`just setup` clones both repos into `.sources/`, or pulls them if they exist. `just minutes 2026` runs `just setup`, then copies the 2026 minutes into `minutes/`.
 
 ## Planning docs
 
