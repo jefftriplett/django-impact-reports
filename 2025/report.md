@@ -76,13 +76,11 @@ If Django has helped you at work or on your own projects, thank you. You’re th
 {#highlights-q1}
 ### Q1
 
-- **Django’s 20th birthday** celebrations kicked off (turns 20 in July 2025).
 - **Executive Director role** planning started, for a new leadership role at the DSF.
 - **Bylaws review** started: asynchronous voting, quorum, officer roles, conflict of interest, and attendance.
 - [**Steering Council reform**](https://www.djangoproject.com/weblog/2025/jan/16/hello-from-the-new-steering-council-and-a-quick-te/) (DEP 10 rework) and Steering Council onboarding.
 - **New Django merger:** Mariusz Felisiak.
 - New working groups launched: **Website WG** and **Online Community WG**.
-- **Website redesign** begun with the Website and Accessibility WGs.
 - Django earned the [**CHAOSS DEI Bronze badge**](https://www.djangoproject.com/weblog/2025/jan/19/django-earns-the-chaoss-dei-bronze-badge/).
 - [**DSF Member of the Month**](https://www.djangoproject.com/weblog/2025/jan/08/dsf-member-of-the-month-hiroki-kiyohara/) series launched.
 - DSF present at [**DjangoCongress JP 2025**](https://www.djangoproject.com/weblog/2025/feb/14/djangocongress-jp-2025-announcement-and-livestream/).
@@ -103,8 +101,6 @@ If Django has helped you at work or on your own projects, thank you. You’re th
 - **Bylaws updated** with an attendance policy and limits on board members from the same organization.
 - Fellows began Django’s application to become a **CVE Numbering Authority** (CNA).
 - New **teams charter template** and **Accessibility team re-charter**.
-- **Catherine’s hours increased** to support operations.
-- **Board minutes** now published in Markdown.
 - DSF present at [**DjangoCon Europe 2025**](https://www.djangoproject.com/weblog/2025/jun/27/watch-the-djangocon-europe-2025-talks/), **PyCon Italia 2025**, and [**PyCon US 2025**](https://www.djangoproject.com/weblog/2025/apr/18/see-you-at-pycon-us-in-pittsburgh/); **Django on the Med** supported.
 
 :::::
@@ -117,8 +113,6 @@ If Django has helped you at work or on your own projects, thank you. You’re th
 - [**Happy 20th birthday, Django!**](https://www.djangoproject.com/weblog/2025/jul/13/happy-20th-birthday-django/) The framework turned 20 in July.
 - [**Welcomed new Fellow Jacob Tyler Walls**](https://www.djangoproject.com/weblog/2025/aug/11/welcome-our-new-fellow-jacob-tyler-walls/), chosen from more than 100 applicants.
 - [**Google Summer of Code 2025**](https://www.djangoproject.com/weblog/2025/may/16/our-google-summer-of-code-2025-contributors/) completed, including [keyboard shortcuts for the admin](https://www.djangoproject.com/weblog/2025/sep/04/keyboard-shorcuts-in-django-via-gsoc-2025/).
-- **AI team for Django** proposed.
-- [**DjangoCon Europe 2026**](https://www.djangoproject.com/weblog/2025/nov/03/announcing-djangocon-europe-2026-in-athens-greece/) awarded to Athens.
 - **Events Support WG** proposal approved.
 - [**Accessibility contributing guide**](https://www.djangoproject.com/weblog/2025/aug/09/django-accessibility-contributing-guide/) published.
 - DSF present at [**EuroPython 2025**](https://www.djangoproject.com/weblog/2025/sep/05/dsf-at-europython-2025-celebrating-20-years/), [**DjangoCon Africa 2025**](https://www.djangoproject.com/weblog/2025/jul/25/djangocon-africa-2025-heads-to-arusha/), and **DjangoCon US 2025**.
@@ -134,6 +128,7 @@ If Django has helped you at work or on your own projects, thank you. You’re th
 - [**2025 Malcolm Tredinnick Memorial Prize**](https://www.djangoproject.com/weblog/2025/oct/10/malcolm-prize-awarded-to-tim-schilling/) awarded to Tim Schilling.
 - Django became a [**CVE Numbering Authority**](https://www.djangoproject.com/weblog/2025/oct/30/django-is-now-a-cve-numbering-authority-cna/) and issued its first CVEs.
 - **Django on the Med**, the DSF’s first sprints event, held in Palafrugell, Spain.
+- [**DjangoCon Europe 2026**](https://www.djangoproject.com/weblog/2025/nov/03/announcing-djangocon-europe-2026-in-athens-greece/) awarded to Athens.
 - [**2026 DSF Board elections**](https://www.djangoproject.com/weblog/2025/nov/28/2026-dsf-board-election-results/): 19 candidates ran for 3 seats.
 - **AI team for Django** approved.
 - Steering Council approved **DEP 15** (improved startproject interface) and **DEP 16** (naming the main command).
@@ -170,7 +165,7 @@ Release counts are from [Django’s release history on PyPI](https://pypi.org/pr
 
 ::: slide #django-on-the-med .slide--2col
 
-<!-- TODO: add a Django on the Med photo, with credit. -->
+<!-- TODO: add a Django on the Med photo, with credit. Replace the sign-up target of 20 with the real number of sprinters; the minutes give only the target. -->
 
 :::: div
 
@@ -180,14 +175,12 @@ In October 2025 the DSF tried something new: Django on the Med, a small, focused
 
 The time together went into Django itself. Carlton Gibson led a roadmapping session for the Steering Council, Lily Foote ran a review of new feature ideas, and Mariusz and Simon moved database-level `on_delete` forward. Jacob Walls was there for the Fellows.
 
-We presented the event at DjangoCon US before it took place.
-
 ::::
 
 :::: div green
 
 ::::: metrics .grid .gap-4 .mt-[10vh]
-- **20** sprinter target
+- **20** sprinter sign-up target
 - **€500** DSF grant
 :::::
 
@@ -301,8 +294,6 @@ Tim received the **2025 Malcolm Tredinnick Memorial Prize** for embodying the va
 
 ::: slide #revenue-and-expenses
 
-<!-- TODO: the draft's Sankey diagram (DSF-Sankey.png, built with SankeyMATIC) isn't hosted yet; add it here like the 2024 dsf-2024-income-expenses-sankey.svg. -->
-
 ### Yearly allocation of funds
 
 Revenue and expenses for 2025 (full-year actuals).
@@ -333,6 +324,9 @@ Revenue and expenses for 2025 (full-year actuals).
 :::::
 
 ::::
+
+{.todo}
+**TODO:** Sankey graph of 2025 income and expenses. Decide if we include it, like the 2024 report. The draft refers to `DSF-Sankey.png` (SankeyMATIC), which is not hosted yet.
 
 :::: metrics .grid .md:grid-cols-3 .gap-4 .mt-[5vh]
 - **−$17,946** net income (planned drawdown)
@@ -366,23 +360,23 @@ In 2025 we approved **22 grants** supporting conferences and community events ar
 {.mb-1}
 #### Africa
 
-- Python Weekend Abuja — $500
-- DjangoCon Africa — $5,000
-- PyCon Namibia — $500
-- PyCon Togo — $500
-- PyCon Ghana — $500
-- PyCon Africa — $500
+- Python Weekend Abuja
+- DjangoCon Africa
+- PyCon Namibia
+- PyCon Togo
+- PyCon Ghana
+- PyCon Africa
 
 {.mb-1}
 #### North America
 
-- DjangoCon US — $6,000
+- DjangoCon US
 
 {.mb-1}
 #### Asia
 
-- PyCon Davao — $500
-- Django Day India — $500
+- PyCon Davao
+- Django Day India
 
 ::::::
 
@@ -391,23 +385,23 @@ In 2025 we approved **22 grants** supporting conferences and community events ar
 {.mb-1}
 #### Europe
 
-- DjangoCon Europe — €6,000
-- PyCon Italia — €500
-- PyCon DE & PyData — €500
-- PyCon Portugal — $500
-- PyCon Greece — $500
-- PyCon UK — $600
-- Django on the Med — €500
-- PyCon FR — $500
+- DjangoCon Europe
+- PyCon Italia
+- PyCon DE & PyData
+- PyCon Portugal
+- PyCon Greece
+- PyCon UK
+- Django on the Med
+- PyCon FR
 
 {.mb-1}
 #### Global / online & other
 
-- PyLadiesCon 2025 — $750
-- PyHo 2025 — $500
-- Wagtail Space — $500
-- TechSummit — $500
-- PyDay + Django Birthday — $400
+- PyLadiesCon 2025
+- PyHo 2025
+- Wagtail Space
+- TechSummit
+- PyDay + Django Birthday
 
 ::::::
 
@@ -430,7 +424,7 @@ By value, the 22 grants (≈ $27,135 total) break down by region as:
 5. Asia: $1,000 (3.7%)
 
 {.mt-[5vh]}
-Euro grants were converted at the ECB month-end reference rate for the month each was approved: €1 = $1.04 (Feb), $1.08 (Mar), $1.17 (Sep) — giving DjangoCon Europe $6,240, PyCon Italia $520, PyCon DE & PyData $540, and Django on the Med $585.
+Euro grants were converted at the ECB month-end reference rate for the month each was approved: €1 = $1.04 (Feb), $1.08 (Mar), $1.17 (Sep).
 
 *This covers the 22 listed grants only; the global Django Girls Foundation grant and travel costs also sit inside the Sponsorship & Travel line but aren’t itemised here.*
 
@@ -484,7 +478,7 @@ New Corporate Members in 2025: PCPartPicker, Galeax, BlockBee, NRW.BANK, and Swi
 {.mt-4}
 #### In-kind donors
 
-Our thanks also go to our [in-kind donors](https://www.djangoproject.com/fundraising/#in-kind-donors) — **Sentry, Fastly, OSL, SysEleven, and Typefully** — who supported Django in kind during 2025 by donating services, infrastructure, and expertise that keep the Foundation running.
+Our thanks also go to our [in-kind donors](https://www.djangoproject.com/fundraising/#in-kind-donors) — **Sentry, Fastly, OSUOSL, SysEleven, and Typefully** — who supported Django in kind during 2025 by donating services, infrastructure, and expertise that keep the Foundation running.
 
 <p class="mt-[5vh]"><span class="sponsor flex-row items-center">You? <a class="button mb-0" href="https://www.djangoproject.com/foundation/corporate-membership/join/">Become a Corporate Member</a></span></p>
 
@@ -494,41 +488,9 @@ Our thanks also go to our [in-kind donors](https://www.djangoproject.com/fundrai
 
 ### Fundraising call to action
 
-In 2025, we set a fundraising goal of **$300,000** — and thanks to your generosity, we made it happen! 🌈 Those contributions, big or small, directly power Django’s continued success. Looking ahead, we think there is room for us to do more, with more resources. Imagine what we could achieve with enhanced support:
+In 2025, we set a fundraising goal of **$300,000**, and thanks to your generosity, we met it! 🌈 Those contributions, big or small, directly power Django’s continued success.
 
-:::: div .grid .md:grid-cols-3 .gap-8
-
-::::: div .col-span-2
-
-<ul>
-<li><strong>If we could raise $750,000, we could:</strong><ul>
-<li>Double our Fellowship program, increasing support for Django’s core development, community mentorship, and feature enhancements.</li>
-<li>Launch dedicated feature grants, funding impactful Django enhancements like built-in WebAuthn, improved API serialization, or a modernized admin.</li>
-</ul>
-</li>
-<li><strong>If we could raise $1,000,000, we could:</strong><ul>
-<li>Significantly increase grants to events and community projects like Django Girls, facilitating broader global outreach and deeper community impact.</li>
-<li>Introduce hardship grants, inspired by initiatives like the Rust Foundation’s program, supporting community members facing financial challenges.</li>
-</ul>
-</li>
-</ul>
-
-:::::
-
-::::: div
-
-<figure class="hero-picture hero-picture--small">
-<img alt="DjangoCon US 2024 - If We Had $1,000,000 - Jacob Kaplan-Moss" height="360" loading="lazy" src="https://media.djangoproject.com/blog/images/2025/06/djangocon_us_2024_jacob_lsJKBbjppVg.webp" width="480"/>
-<figcaption>
-<a href="https://2024.djangocon.us/talks/if-we-had-1000000-what-could-the-dsf-do-with-4x-its-budget/">If We Had $1,000,000</a>
-</figcaption>
-</figure>
-
-:::::
-
-::::
-
-Your donation today fuels these aspirations and helps build a vibrant, sustainable future for Django. Join us in shaping what's possible!
+For 2026 we raised the goal to **$500,000**. The increase pays for the DSF’s first Executive Director, who joined in December 2026, as well as the three Fellows and our grants to community events.
 
 {.mt-[5vh]}
 #### Ways to give
@@ -638,7 +600,7 @@ Django only works because people show up. There’s a place for you whatever you
 
 #### Donations and sponsorship
 
-- Help us meet our [2025 donations goal](https://www.djangoproject.com/fundraising/).
+- Help us meet our [donations goal](https://www.djangoproject.com/fundraising/).
 - Talk to your boss about becoming a [Corporate Member](https://www.djangoproject.com/foundation/corporate-members/).
 - You can also [donate via GitHub Sponsors](https://github.com/sponsors/django).
 - [Official shop](https://django.threadless.com/) - Buy shirts, accessories, and more to support Django.
@@ -654,7 +616,6 @@ Django only works because people show up. There’s a place for you whatever you
 
 - Get involved in the [online community](https://www.djangoproject.com/community/).
 - Attend a [local Django community](https://www.djangoproject.com/community/local/) event in your area.
-- Or join us for [DjangoCon Africa 2025](https://2025.djangocon.africa/) and [DjangoCon US 2025](https://2025.djangocon.us/)!
 
 ::::
 
@@ -732,9 +693,11 @@ And to the teams and working groups:
 - Steering Council
 - Django Fellows
 - Accessibility team
+- AI team
 - Code of Conduct Working Group
 - Events Support Working Group
 - Fellowship Working Group
+- Fundraising Working Group
 - Online Community Working Group
 - Security team
 - Social Media Working Group

@@ -63,7 +63,7 @@ We raised our fundraising goal to $500,000 to pay for all of this. Oracle joined
 
 ::: slide #highlights
 
-<!-- TODO: dates and facts come from the 2026 board and Steering Council minutes (2026/notes.md). Add photos. -->
+<!-- TODO: dates and facts come from the 2026 board and Steering Council minutes (2026/notes.md). Add photos. In Q4, replace the board elections line with the results when they are announced. -->
 
 ## 2026 highlights
 
@@ -77,10 +77,7 @@ We raised our fundraising goal to $500,000 to pay for all of this. Oracle joined
 - [**2026 fundraising goal**](https://www.djangoproject.com/weblog/2026/jun/10/dsf-2026-fundraising-goals/) raised to $500,000.
 - Steering Council published its [**2025 Year in Review**](https://www.djangoproject.com/weblog/2026/feb/11/steering-council-2025-year-in-review/).
 - **Contributor License Agreement** made optional.
-- **DJANGO trademark** renewal approved.
 - Online Community Working Group took over the **Django Discord**.
-- Charters for the **Ops, Releasers, Mergers, Triage and Review, and Security** teams went to the board.
-- Steering Council made **django-tasks** a backport of `django.tasks`.
 
 :::::
 
@@ -134,7 +131,6 @@ We raised our fundraising goal to $500,000 to pay for all of this. Oracle joined
 - [**Django Day Copenhagen 2026**](https://2026.djangoday.dk/) on October 2, with DSF in-kind support.
 - [**2026 Malcolm Tredinnick Memorial Prize**](https://www.djangoproject.com/weblog/2026/nov/19/malcolm-prize-awarded-to-raffaella-suardini/) awarded to Raffaella Suardini.
 - [**2027 DSF Board elections**](https://www.djangoproject.com/weblog/2026/nov/15/2027-dsf-board-nominations/): 18 candidates for five seats.
-- **Analytics** added to djangoproject.com and the docs.
 - Steering Council posted its first [**quarterly call for contributors**](https://www.djangoproject.com/weblog/2026/oct/19/quarterly-contributor-outreach/).
 - Updated [**how Django takes security reports**](https://www.djangoproject.com/weblog/2026/oct/08/django-security-reporting-update/).
 
@@ -150,11 +146,10 @@ We raised our fundraising goal to $500,000 to pay for all of this. Oracle joined
 :::: metrics
 - **21** years of Django
 - **1st** Executive Director
-- **24** new Individual Members approved
+- **24** new Individual Members approved (January to November)
 - **14** event grants
 - **$47,500** pledged by six agencies for the Executive Director role
 - **4** Google Summer of Code projects
-- **10** year trademark renewal
 - **30** Django releases: 1 feature and 29 patch
 - **3** alphas, betas, and release candidates
 - **45** security issues fixed across 10 security releases
@@ -215,13 +210,13 @@ Fellows’ responsibilities:
 
 ### 2026 Fellow activities
 
-**Jacob Walls** was release manager for [Django 6.1](https://www.djangoproject.com/weblog/2026/aug/05/django-61-released/), taking it from the alpha in May through the beta and release candidate to the final release on August 5. **Natalia Bidart** is release manager for Django 2028, the first release under the new annual cycle, and before her leave she prepared the branch that starts it.
+**Jacob Walls** was release manager for [Django 6.1](https://www.djangoproject.com/weblog/2026/aug/05/django-61-released/), taking it from the alpha in May through the beta and release candidate to the final release on August 5. **Natalia Bidart** is release manager for Django 2028, the first release under the new annual cycle, and she prepared the branch that starts it.
 
 Security took a large share of the Fellows’ time. Natalia ran the Security Team’s first meeting, moved its work to GitHub Security Advisories, triaged a batch of AI-generated reports, and paused new HackerOne submissions, as explained in the [security reporting update](https://www.djangoproject.com/weblog/2026/oct/08/django-security-reporting-update/). Sarah’s October security release fixed four CVEs across three versions, and she wrote that she thinks it was “the most complex release I’ve ever done”.
 
 The Fellows also landed features: multiline template tags (Sarah), CSP support for script and link tags and a `csp_nonce_attr` template tag (Natalia), and a new `listurls` command and initial support for the HTTP QUERY method (Jacob). Natalia moved the docs to the Furo theme.
 
-**Sarah Boyce** returned from maternity leave in April, part-time at first. In August the board adopted a **Fellow Sabbatical Policy**, so Fellows earn paid sabbatical time and can also take unpaid leave, and Natalia is [away from November through January](https://www.djangoproject.com/weblog/2026/oct/26/natalia-bidart-planned-short-term-leave/).
+In August the board adopted a **Fellow Sabbatical Policy**, so Fellows earn paid sabbatical time and can also take unpaid leave.
 
 Away from the code, the Fellows staffed the DSF booth at PyCon US, joined the sprints at DjangoCon Europe in Athens and at Django on the Med in Pescara, and spoke at DjangoCon US in Chicago, where Sarah gave a keynote. They mentored Google Summer of Code contributors and took part in the Executive Director interviews.
 
@@ -313,11 +308,14 @@ Raffaella received the **2026 Malcolm Tredinnick Memorial Prize**, chosen from 1
 
 ::: slide #revenue-and-expenses
 
-<!-- TODO: add full-year 2026 income and expenses from the treasurer once the year closes, plus a Sankey diagram. -->
+<!-- TODO: add full-year 2026 income and expenses from the treasurer once the year closes. -->
 
 ### Yearly allocation of funds
 
 Full-year 2026 figures will be added when the books close.
+
+{.todo}
+**TODO:** Sankey graph of 2026 income and expenses, after the books close. Decide if we include it, as for 2025.
 
 :::: metrics .grid .md:grid-cols-3 .gap-4 .mt-[5vh]
 - **$500,000** 2026 fundraising goal
@@ -332,7 +330,7 @@ As a 501(c)(3) non-profit, all our tax filings are [publicly available on ProPub
 
 ::: slide #grants .slide--2col
 
-<!-- TODO: amounts for Django Day Kigali, Django Day Peshawar, and Wagtail Space aren't in the minutes; add them and a regional breakdown. -->
+<!-- TODO: add a regional breakdown by value, like 2025. Amounts for Django Day Kigali, Django Day Peshawar, and Wagtail Space aren't in the minutes. -->
 
 :::: div
 
@@ -347,22 +345,22 @@ In 2026 we approved **14 event grants** and our first multi-year program grant.
 {.mb-1}
 #### Africa
 
-- PyCon Togo: $500
-- PyCon Cameroon: $500
-- PyCon Africa: $500
-- PyCon Ghana: $500
-- Nairobi Django Workshop: $500
+- PyCon Togo
+- PyCon Cameroon
+- PyCon Africa
+- PyCon Ghana
+- Nairobi Django Workshop
 - Django Day Kigali
 
 {.mb-1}
 #### North America
 
-- DjangoCon US: $6,000
+- DjangoCon US
 
 {.mb-1}
 #### South America
 
-- PyDay Uruguay: $500
+- PyDay Uruguay
 
 ::::::
 
@@ -371,10 +369,10 @@ In 2026 we approved **14 event grants** and our first multi-year program grant.
 {.mb-1}
 #### Europe
 
-- PyCon Italia: $500
-- PyCon Portugal: $500
-- Django on the Med: €540
-- Django Day Copenhagen: in-kind
+- PyCon Italia
+- PyCon Portugal
+- Django on the Med
+- Django Day Copenhagen
 
 {.mb-1}
 #### Asia
@@ -443,6 +441,14 @@ Maykin, Axim Collaborative, Arcanite, Authentik Security, Boomerang, CHARTWELL R
 {.mt-4}
 New in 2026: **Oracle** (Platinum), Blendkit, and Invita Kuwait for Information Technology K.S.C.
 
+{.mt-2}
+---
+
+{.mt-4}
+#### In-kind donors
+
+Our thanks also go to our [in-kind donors](https://www.djangoproject.com/fundraising/#in-kind-donors) — **Sentry, Fastly, OSUOSL, SysEleven, and Typefully** — who supported Django in kind during 2026 by donating services, infrastructure, and expertise that keep the Foundation running.
+
 <p class="mt-[5vh]"><span class="sponsor flex-row items-center">You? <a class="button mb-0" href="https://www.djangoproject.com/foundation/corporate-membership/join/">Become a Corporate Member</a></span></p>
 
 :::
@@ -454,8 +460,6 @@ New in 2026: **Oracle** (Platinum), Blendkit, and Invita Kuwait for Information 
 :::
 
 ::: slide #board-statement
-
-<!-- TODO: decide whether to list Paola Ferrario with the board (left out for now). -->
 
 ### The DSF Board in 2026
 
@@ -471,7 +475,7 @@ The [board](https://www.djangoproject.com/foundation/#board) meets monthly and p
 - Renewed the **DJANGO trademark** for ten years.
 - Approved 14 event grants and a **$15,000, three-year grant** to Djangonaut Space, and chose [Innsbruck for DjangoCon Europe 2027](https://www.djangoproject.com/weblog/2026/sep/15/djangocon-europe-2027-is-heading-to-innsbruck/).
 
-<!-- TODO: Ryan's photo is his GitHub avatar, and Priya needs a photo; host them on media.djangoproject.com like the others. -->
+<!-- TODO: Ryan's and Priya's photos are their GitHub avatars; host them on media.djangoproject.com like the others. Add a photo of Paola. -->
 
 {.mt-[5vh]}
 #### Meet the [2026 DSF Board](https://www.djangoproject.com/weblog/2025/dec/18/introducing-the-2026-dsf-board/)
@@ -480,11 +484,12 @@ The [board](https://www.djangoproject.com/foundation/#board) meets monthly and p
 - ![Jeff](https://media.djangoproject.com/blog/images/2025/06/jeff_triplett_linkedin.jpg) Jeff Triplett / **President**
 - ![Abigail](https://media.djangoproject.com/blog/images/2025/06/abigail_afi_gbadago_linkedin.jpg) Abigail Afi Gbadago / **Vice President**
 - ![Ryan](https://avatars.githubusercontent.com/u/9857779?v=4) Ryan Cheley / **Treasurer**
-- (PP) Priya Pahwa / **Secretary**
+- ![Priya](https://avatars.githubusercontent.com/u/77075449?v=4) Priya Pahwa / **Secretary**
 - ![Jacob](https://media.djangoproject.com/blog/images/2025/06/jacob_kaplan-moss_github.jpg) Jacob Kaplan-Moss / **Board Member**
 - ![Paolo](https://media.djangoproject.com/blog/images/2025/06/paolo_melchiorre_linkedin.jpg) Paolo Melchiorre / **Board Member**
 - ![Tom](https://media.djangoproject.com/blog/images/2025/06/tom_carrick_linkedin.jpg) Tom Carrick / **Board Member**
-- ![Catherine](https://media.djangoproject.com/blog/images/2025/06/catherine_holmes_linkedin.jpg) *With support from* / Catherine Holmes / **Assistant to the Treasurer**
+- (PF) *Staff* / Paola Ferrario / **Executive Director**
+- ![Catherine](https://media.djangoproject.com/blog/images/2025/06/catherine_holmes_linkedin.jpg) *Staff* / Catherine Holmes / **Assistant to the Treasurer**
 ::::
 
 :::
@@ -497,9 +502,7 @@ The Steering Council’s second year focused on governance and release planning.
 
 - Wrote and approved **DEP 19**, which replaces DEP 10 with team charters and drops the “Django Core Developer” title.
 - Agreed on **DEP 20**: one major release a year, numbered by year, starting with 2028.0.
-- Drafted team charters for Ops, Releasers, Mergers, Triage and Review, Security, and Translators.
-- Agreed Oracle’s partnership asks, including work on a vector field and the Oracle backend.
-- Applied for the Sovereign Tech Agency’s resilience program, which said Django looks eligible.
+- Drafted team charters for Ops, Releasers, Mergers, Triage and Review, and Security.
 - Started a quarterly call for contributors, naming the areas that need help.
 - Tracked unmaintained dependencies, including memcached clients and sqlparse.
 - Ran [Google Summer of Code 2026](https://www.djangoproject.com/weblog/2026/may/05/gsoc-2026-django-contributors/) with four projects chosen from more than 200 proposals: an experimental API framework for Django core, table-valued expressions in the ORM, dark mode for the issue tracker, and Playwright for integration tests. It also began collecting [ideas for 2027](https://www.djangoproject.com/weblog/2026/dec/03/gsoc-2027-call-for-mentors-and-projects/).
@@ -522,7 +525,7 @@ The Steering Council’s second year focused on governance and release planning.
 
 ::: slide #whats-next
 
-<!-- TODO: add the board's 2027 priorities. -->
+<!-- TODO: add the board's 2027 priorities. Replace the election line with the new board when the results are announced. -->
 
 ### What’s next in 2027
 
@@ -605,12 +608,13 @@ With thanks to the teams and working groups:
 - Code of Conduct Working Group
 - Events Support Working Group
 - Fellowship Working Group
+- Fundraising Working Group
 - Google Summer of Code Working Group
 - Mergers team
 - Online Community Working Group
 - Operations team
 - Releasers team
-- Security Team Working Group
+- Security Team
 - Social Media Working Group
 - Triage and Review team
 - Website Working Group
