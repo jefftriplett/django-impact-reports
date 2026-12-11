@@ -6,7 +6,6 @@ image: "https://media.djangoproject.com/blog/images/2025/06/social-meta-cover.we
 image_alt: "Django Software Foundation 2025 Annual Impact Report - Django - The web framework for perfectionists with deadlines"
 copyright: "2026"
 ---
-
 ::: cover
 <!-- TODO (from the draft): confirm the exact title wording, write a one-line tagline (for example "Celebrating 20 years of Django"), and choose a cover image with cleared rights (candidate: a 2025 DjangoCon group photo, credit TBD). -->
 :::
@@ -185,6 +184,84 @@ The time together went into Django itself. Carlton Gibson led a roadmapping sess
 :::::
 
 ::::
+
+:::
+
+::: divider #plans-and-vision
+
+## Governance
+
+:::
+
+::: slide #board-statement .slide--2col .slide--2col-wide
+
+:::: div
+
+### The DSF Board in 2025
+
+The [board](https://www.djangoproject.com/foundation/#board) meets monthly and publishes its [minutes](https://github.com/django/dsf-minutes). Over the year it:
+
+- Added working groups: the **Online Community** and **Website** working groups in February, and an **Events Support** working group in August to replace the DjangoCon Europe Support group. It also approved a charter template, and the accessibility team moved to the working group structure.
+- Started a full **bylaws review** with a public GitHub repo for proposed changes, and in May passed an attendance policy and limits on board members from the same organization.
+- Voted in May to hire a **third Fellow**. More than 100 people applied, and [Jacob Walls joined in August](https://www.djangoproject.com/weblog/2025/aug/11/welcome-our-new-fellow-jacob-tyler-walls/).
+- Backed the Fellows’ application for Django to become a [CVE Numbering Authority](https://www.djangoproject.com/weblog/2025/oct/30/django-is-now-a-cve-numbering-authority-cna/), and kept Thibaud Colas and Sarah Abderemane as the DSF’s contacts for it until a re-chartered security team takes over.
+- Approved **22 event grants**, **102 Individual Members**, and **5 Corporate Members**.
+- Funded Code of Conduct work, chose [Athens for DjangoCon Europe 2026](https://www.djangoproject.com/weblog/2025/nov/03/announcing-djangocon-europe-2026-in-athens-greece/), and gave a grant to Django on the Med, the DSF’s first sprints event.
+- Approved the **AI team for Django** and joining **Open Collective**, both in November.
+- Planned the **Executive Director** role with an ad hoc committee, and paused it until the Fellow hire was done.
+- Moved its own minutes to [Markdown on GitHub](https://github.com/django/dsf-minutes), and ran the [2026 board election](https://www.djangoproject.com/weblog/2025/nov/28/2026-dsf-board-election-results/): 19 candidates for 3 seats.
+
+::::: profiles
+- ![Thibaud](https://media.djangoproject.com/blog/images/2025/06/thibaud-heart-web.jpg) Thibaud Colas / **President**
+- ![Sarah](https://media.djangoproject.com/blog/images/2025/06/sarah_abderemane_linkedin.jpg) Sarah Abderemane / **Vice President**
+- ![Tom](https://media.djangoproject.com/blog/images/2025/06/tom_carrick_linkedin.jpg) Tom Carrick / **Secretary**
+- ![Jacob](https://media.djangoproject.com/blog/images/2025/06/jacob_kaplan-moss_github.jpg) Jacob Kaplan-Moss / **Treasurer**
+- ![Abigail](https://media.djangoproject.com/blog/images/2025/06/abigail_afi_gbadago_linkedin.jpg) Abigail Afi Gbadago / **Board Member**
+- ![Jeff](https://media.djangoproject.com/blog/images/2025/06/jeff_triplett_linkedin.jpg) Jeff Triplett / **Board Member**
+- ![Paolo](https://media.djangoproject.com/blog/images/2025/06/paolo_melchiorre_linkedin.jpg) Paolo Melchiorre / **Board Member**
+- ![Catherine](https://media.djangoproject.com/blog/images/2025/06/catherine_holmes_linkedin.jpg) *With support from* / Catherine Holmes / **Assistant**
+:::::
+
+::::
+
+:::: div .p-0!
+
+::::: html
+<img alt="Laptop with stickers for DjangoCon US 2024, DjangoCon Europe 2024, Django London, Djangonaut Space, Django Girls" class="bg light:mix-blend-multiply" height="1024" loading="lazy" src="https://media.djangoproject.com/blog/images/2025/06/laptop-conference-stickers-vertical.webp" width="350"/>
+:::::
+
+::::
+
+:::
+
+::: slide #steering-council
+
+### 6.x Steering Council in 2025
+
+The [6.x Steering Council](https://www.djangoproject.com/weblog/2024/dec/18/django-6x-steering-council-election-results/) started work in January 2025 and publishes its [meeting notes](https://github.com/django/steering-council) in the open. Over the year it:
+
+- Set up a [new process for new feature ideas](https://github.com/django/new-features) outside of Trac. It drew a lot of interest at DjangoCon Europe, and by May there were fewer feature debates on the forum and Trac. The council took on triaging these ideas, so they don’t land on the Fellows.
+- Launched the [community page](https://www.djangoproject.com/community/) for third-party packages on djangoproject.com, now linked from the Django docs.
+- Chose django-csp and Django Tasks as the 6.x headline features, and helped the Fellows focus review on Tasks ahead of the 6.0 feature freeze.
+- Approved DEP 15 (an improved startproject interface) and DEP 16 (naming the main command).
+- Led Django’s Google Summer of Code 2025 project and mentor collection.
+- Began moving teams into the working group structure, starting with the accessibility team. Charters for the security, releasers, mergers, ops, triage and review, and translations teams were under way by December.
+- Started rewriting DEP 10, Django’s technical governance document, in plainer language with a smaller scope, and shared the draft with the board for early review.
+- Ran a roadmapping session at Django on the Med.
+
+:::: profiles .mt-[5vh] .grid .sm:grid-cols-2 .lg:grid-cols-3 .gap-8
+- ![Frank](https://media.djangoproject.com/blog/images/2025/06/frank_wiles_headshot-300.jpg) Frank Wiles
+- ![Carlton](https://media.djangoproject.com/blog/images/2025/06/carlton_gibson_github.jpg) Carlton Gibson
+- ![Tim](https://media.djangoproject.com/blog/images/2025/06/tim_schilling_bluesky.jpg) Tim Schilling
+- ![Emma](https://media.djangoproject.com/blog/images/2025/06/emma_delescolle_mastodon.jpg) Emma Delescolle
+- ![Lily](https://media.djangoproject.com/blog/images/2025/06/lily-acorn-github.jpg) Lily Foote
+::::
+
+:::
+
+::: divider #our-people
+
+## Our people
 
 :::
 
@@ -509,78 +586,6 @@ Every contribution, at any level, helps sustain Django’s future.
 <a class="button" href="https://www.djangoproject.com/fundraising/">Donate now</a><a class="button" href="https://www.djangoproject.com/foundation/corporate-membership/join/">Become a Corporate Member</a>
 :::::
 
-::::
-
-:::
-
-::: divider #plans-and-vision
-
-## Governance
-
-:::
-
-::: slide #board-statement .slide--2col .slide--2col-wide
-
-:::: div
-
-### The DSF Board in 2025
-
-The [board](https://www.djangoproject.com/foundation/#board) meets monthly and publishes its [minutes](https://github.com/django/dsf-minutes). Over the year it:
-
-- Added working groups: the **Online Community** and **Website** working groups in February, and an **Events Support** working group in August to replace the DjangoCon Europe Support group. It also approved a charter template, and the accessibility team moved to the working group structure.
-- Started a full **bylaws review** with a public GitHub repo for proposed changes, and in May passed an attendance policy and limits on board members from the same organization.
-- Voted in May to hire a **third Fellow**. More than 100 people applied, and [Jacob Walls joined in August](https://www.djangoproject.com/weblog/2025/aug/11/welcome-our-new-fellow-jacob-tyler-walls/).
-- Backed the Fellows’ application for Django to become a [CVE Numbering Authority](https://www.djangoproject.com/weblog/2025/oct/30/django-is-now-a-cve-numbering-authority-cna/), and kept Thibaud Colas and Sarah Abderemane as the DSF’s contacts for it until a re-chartered security team takes over.
-- Approved **22 event grants**, **102 Individual Members**, and **5 Corporate Members**.
-- Funded Code of Conduct work, chose [Athens for DjangoCon Europe 2026](https://www.djangoproject.com/weblog/2025/nov/03/announcing-djangocon-europe-2026-in-athens-greece/), and gave a grant to Django on the Med, the DSF’s first sprints event.
-- Approved the **AI team for Django** and joining **Open Collective**, both in November.
-- Planned the **Executive Director** role with an ad hoc committee, and paused it until the Fellow hire was done.
-- Moved its own minutes to [Markdown on GitHub](https://github.com/django/dsf-minutes), and ran the [2026 board election](https://www.djangoproject.com/weblog/2025/nov/28/2026-dsf-board-election-results/): 19 candidates for 3 seats.
-
-::::: profiles
-- ![Thibaud](https://media.djangoproject.com/blog/images/2025/06/thibaud-heart-web.jpg) Thibaud Colas / **President**
-- ![Sarah](https://media.djangoproject.com/blog/images/2025/06/sarah_abderemane_linkedin.jpg) Sarah Abderemane / **Vice President**
-- ![Tom](https://media.djangoproject.com/blog/images/2025/06/tom_carrick_linkedin.jpg) Tom Carrick / **Secretary**
-- ![Jacob](https://media.djangoproject.com/blog/images/2025/06/jacob_kaplan-moss_github.jpg) Jacob Kaplan-Moss / **Treasurer**
-- ![Abigail](https://media.djangoproject.com/blog/images/2025/06/abigail_afi_gbadago_linkedin.jpg) Abigail Afi Gbadago / **Board Member**
-- ![Jeff](https://media.djangoproject.com/blog/images/2025/06/jeff_triplett_linkedin.jpg) Jeff Triplett / **Board Member**
-- ![Paolo](https://media.djangoproject.com/blog/images/2025/06/paolo_melchiorre_linkedin.jpg) Paolo Melchiorre / **Board Member**
-- ![Catherine](https://media.djangoproject.com/blog/images/2025/06/catherine_holmes_linkedin.jpg) *With support from* / Catherine Holmes / **Assistant**
-:::::
-
-::::
-
-:::: div .p-0!
-
-::::: html
-<img alt="Laptop with stickers for DjangoCon US 2024, DjangoCon Europe 2024, Django London, Djangonaut Space, Django Girls" class="bg light:mix-blend-multiply" height="1024" loading="lazy" src="https://media.djangoproject.com/blog/images/2025/06/laptop-conference-stickers-vertical.webp" width="350"/>
-:::::
-
-::::
-
-:::
-
-::: slide #steering-council
-
-### 6.x Steering Council in 2025
-
-The [6.x Steering Council](https://www.djangoproject.com/weblog/2024/dec/18/django-6x-steering-council-election-results/) started work in January 2025 and publishes its [meeting notes](https://github.com/django/steering-council) in the open. Over the year it:
-
-- Set up a [new process for new feature ideas](https://github.com/django/new-features) outside of Trac. It drew a lot of interest at DjangoCon Europe, and by May there were fewer feature debates on the forum and Trac. The council took on triaging these ideas, so they don’t land on the Fellows.
-- Launched the [community page](https://www.djangoproject.com/community/) for third-party packages on djangoproject.com, now linked from the Django docs.
-- Chose django-csp and Django Tasks as the 6.x headline features, and helped the Fellows focus review on Tasks ahead of the 6.0 feature freeze.
-- Approved DEP 15 (an improved startproject interface) and DEP 16 (naming the main command).
-- Led Django’s Google Summer of Code 2025 project and mentor collection.
-- Began moving teams into the working group structure, starting with the accessibility team. Charters for the security, releasers, mergers, ops, triage and review, and translations teams were under way by December.
-- Started rewriting DEP 10, Django’s technical governance document, in plainer language with a smaller scope, and shared the draft with the board for early review.
-- Ran a roadmapping session at Django on the Med.
-
-:::: profiles .mt-[5vh] .grid .sm:grid-cols-2 .lg:grid-cols-3 .gap-8
-- ![Frank](https://media.djangoproject.com/blog/images/2025/06/frank_wiles_headshot-300.jpg) Frank Wiles
-- ![Carlton](https://media.djangoproject.com/blog/images/2025/06/carlton_gibson_github.jpg) Carlton Gibson
-- ![Tim](https://media.djangoproject.com/blog/images/2025/06/tim_schilling_bluesky.jpg) Tim Schilling
-- ![Emma](https://media.djangoproject.com/blog/images/2025/06/emma_delescolle_mastodon.jpg) Emma Delescolle
-- ![Lily](https://media.djangoproject.com/blog/images/2025/06/lily-acorn-github.jpg) Lily Foote
 ::::
 
 :::

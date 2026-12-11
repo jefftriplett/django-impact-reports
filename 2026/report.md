@@ -6,7 +6,6 @@ image: "https://media.djangoproject.com/blog/images/2025/06/social-meta-cover.we
 image_alt: "Django Software Foundation 2026 Annual Impact Report - Django - The web framework for perfectionists with deadlines"
 copyright: "2027"
 ---
-
 ::: cover
 <!-- TODO: write a one-line tagline and choose a 2026 cover photo with cleared rights. -->
 :::
@@ -183,6 +182,76 @@ Deb Nicholson of the PSF met with us to share how the PSF set up its own role. W
 :::::
 
 ::::
+
+:::
+
+::: divider #plans-and-vision
+
+## Governance
+
+:::
+
+::: slide #board-statement
+
+### The DSF Board in 2026
+
+The [board](https://www.djangoproject.com/foundation/#board) meets monthly and publishes its [minutes](https://github.com/django/dsf-minutes). Over the year it:
+
+- Hired the DSF’s **first Executive Director**. It [announced the search](https://www.djangoproject.com/weblog/2026/jun/17/announcing-the-search-for-a-dsf-executive-director/) in June with $47,500 pledged by six agencies, published the [call for applicants](https://www.djangoproject.com/weblog/2026/aug/06/call-for-applicants-for-a-django-executive-directo/) in August, interviewed candidates weekly through the fall, and [welcomed Paola Ferrario](https://www.djangoproject.com/weblog/2026/dec/01/welcome-our-executive-director/) in December.
+- Raised the [fundraising goal](https://www.djangoproject.com/weblog/2026/jun/10/dsf-2026-fundraising-goals/) to $500,000, launched a new sponsor page, and signed Oracle as a Platinum sponsor.
+- Adopted [Contributor Covenant 3](https://www.djangoproject.com/weblog/2026/apr/15/contributor-covenant-adoption/) as the Code of Conduct, and let the Code of Conduct Working Group act as an escalation point for affiliated programs such as Djangonaut Space.
+- Approved charters for the **Triage and Review, Operations, Releasers, and Mergers** teams, the **Security Team**, and the **Google Summer of Code** working group, and gave the Online Community Working Group ownership of the Django Discord.
+- Backed [DEP 19, the new technical governance](https://www.djangoproject.com/weblog/2026/sep/22/new-technical-governance-approved/), and worked with the Steering Council to make the Contributor License Agreement optional.
+- Amended the bylaws to [define Voting Members](https://www.djangoproject.com/weblog/2026/sep/18/proposed-change-to-dsf-voting-membership/).
+- Adopted a **Fellow Sabbatical Policy**.
+- Renewed the **DJANGO trademark** for ten years.
+- Approved 14 event grants and a **$15,000, three-year grant** to Djangonaut Space, and chose [Innsbruck for DjangoCon Europe 2027](https://www.djangoproject.com/weblog/2026/sep/15/djangocon-europe-2027-is-heading-to-innsbruck/).
+
+<!-- TODO: Ryan's and Priya's photos are their GitHub avatars; host them on media.djangoproject.com like the others. Add a photo of Paola. -->
+
+{.mt-[5vh]}
+#### Meet the [2026 DSF Board](https://www.djangoproject.com/weblog/2025/dec/18/introducing-the-2026-dsf-board/)
+
+:::: profiles
+- ![Jeff](https://media.djangoproject.com/blog/images/2025/06/jeff_triplett_linkedin.jpg) Jeff Triplett / **President**
+- ![Abigail](https://media.djangoproject.com/blog/images/2025/06/abigail_afi_gbadago_linkedin.jpg) Abigail Afi Gbadago / **Vice President**
+- ![Ryan](https://avatars.githubusercontent.com/u/9857779?v=4) Ryan Cheley / **Treasurer**
+- ![Priya](https://avatars.githubusercontent.com/u/77075449?v=4) Priya Pahwa / **Secretary**
+- ![Jacob](https://media.djangoproject.com/blog/images/2025/06/jacob_kaplan-moss_github.jpg) Jacob Kaplan-Moss / **Board Member**
+- ![Paolo](https://media.djangoproject.com/blog/images/2025/06/paolo_melchiorre_linkedin.jpg) Paolo Melchiorre / **Board Member**
+- ![Tom](https://media.djangoproject.com/blog/images/2025/06/tom_carrick_linkedin.jpg) Tom Carrick / **Board Member**
+- (PF) *Staff* / Paola Ferrario / **Executive Director**
+- ![Catherine](https://media.djangoproject.com/blog/images/2025/06/catherine_holmes_linkedin.jpg) *Staff* / Catherine Holmes / **Assistant to the Treasurer**
+::::
+
+:::
+
+::: slide #steering-council
+
+### 6.x Steering Council in 2026
+
+The Steering Council’s second year focused on governance and release planning. Its [meeting notes](https://github.com/django/steering-council) are public, and it published a [2025 Year in Review](https://www.djangoproject.com/weblog/2026/feb/11/steering-council-2025-year-in-review/). Over the year it:
+
+- Wrote and approved **DEP 19**, which replaces DEP 10 with team charters and drops the “Django Core Developer” title.
+- Agreed on **DEP 20**: one major release a year, numbered by year, starting with 2028.0.
+- Drafted team charters for Ops, Releasers, Mergers, Triage and Review, and Security.
+- Started a quarterly call for contributors, naming the areas that need help.
+- Tracked unmaintained dependencies, including memcached clients and sqlparse.
+- Ran [Google Summer of Code 2026](https://www.djangoproject.com/weblog/2026/may/05/gsoc-2026-django-contributors/) with four projects chosen from more than 200 proposals: an experimental API framework for Django core, table-valued expressions in the ORM, dark mode for the issue tracker, and Playwright for integration tests. It also began collecting [ideas for 2027](https://www.djangoproject.com/weblog/2026/dec/03/gsoc-2027-call-for-mentors-and-projects/).
+
+:::: profiles .mt-[5vh] .grid .sm:grid-cols-2 .lg:grid-cols-3 .gap-8
+- ![Frank](https://media.djangoproject.com/blog/images/2025/06/frank_wiles_headshot-300.jpg) Frank Wiles / **Steering Council**
+- ![Carlton](https://media.djangoproject.com/blog/images/2025/06/carlton_gibson_github.jpg) Carlton Gibson / **Steering Council**
+- ![Tim](https://media.djangoproject.com/blog/images/2025/06/tim_schilling_bluesky.jpg) Tim Schilling / **Steering Council**
+- ![Emma](https://media.djangoproject.com/blog/images/2025/06/emma_delescolle_mastodon.jpg) Emma Delescolle / **Steering Council**
+- ![Lily](https://media.djangoproject.com/blog/images/2025/06/lily-acorn-github.jpg) Lily Foote / **Steering Council**
+::::
+
+:::
+
+::: divider #our-people
+
+## Our people
 
 :::
 
@@ -450,70 +519,6 @@ New in 2026: **Oracle** (Platinum), Blendkit, and Invita Kuwait for Information 
 Our thanks also go to our [in-kind donors](https://www.djangoproject.com/fundraising/#in-kind-donors) — **Sentry, Fastly, OSUOSL, SysEleven, and Typefully** — who supported Django in kind during 2026 by donating services, infrastructure, and expertise that keep the Foundation running.
 
 <p class="mt-[5vh]"><span class="sponsor flex-row items-center">You? <a class="button mb-0" href="https://www.djangoproject.com/foundation/corporate-membership/join/">Become a Corporate Member</a></span></p>
-
-:::
-
-::: divider #plans-and-vision
-
-## Governance
-
-:::
-
-::: slide #board-statement
-
-### The DSF Board in 2026
-
-The [board](https://www.djangoproject.com/foundation/#board) meets monthly and publishes its [minutes](https://github.com/django/dsf-minutes). Over the year it:
-
-- Hired the DSF’s **first Executive Director**. It [announced the search](https://www.djangoproject.com/weblog/2026/jun/17/announcing-the-search-for-a-dsf-executive-director/) in June with $47,500 pledged by six agencies, published the [call for applicants](https://www.djangoproject.com/weblog/2026/aug/06/call-for-applicants-for-a-django-executive-directo/) in August, interviewed candidates weekly through the fall, and [welcomed Paola Ferrario](https://www.djangoproject.com/weblog/2026/dec/01/welcome-our-executive-director/) in December.
-- Raised the [fundraising goal](https://www.djangoproject.com/weblog/2026/jun/10/dsf-2026-fundraising-goals/) to $500,000, launched a new sponsor page, and signed Oracle as a Platinum sponsor.
-- Adopted [Contributor Covenant 3](https://www.djangoproject.com/weblog/2026/apr/15/contributor-covenant-adoption/) as the Code of Conduct, and let the Code of Conduct Working Group act as an escalation point for affiliated programs such as Djangonaut Space.
-- Approved charters for the **Triage and Review, Operations, Releasers, and Mergers** teams, the **Security Team**, and the **Google Summer of Code** working group, and gave the Online Community Working Group ownership of the Django Discord.
-- Backed [DEP 19, the new technical governance](https://www.djangoproject.com/weblog/2026/sep/22/new-technical-governance-approved/), and worked with the Steering Council to make the Contributor License Agreement optional.
-- Amended the bylaws to [define Voting Members](https://www.djangoproject.com/weblog/2026/sep/18/proposed-change-to-dsf-voting-membership/).
-- Adopted a **Fellow Sabbatical Policy**.
-- Renewed the **DJANGO trademark** for ten years.
-- Approved 14 event grants and a **$15,000, three-year grant** to Djangonaut Space, and chose [Innsbruck for DjangoCon Europe 2027](https://www.djangoproject.com/weblog/2026/sep/15/djangocon-europe-2027-is-heading-to-innsbruck/).
-
-<!-- TODO: Ryan's and Priya's photos are their GitHub avatars; host them on media.djangoproject.com like the others. Add a photo of Paola. -->
-
-{.mt-[5vh]}
-#### Meet the [2026 DSF Board](https://www.djangoproject.com/weblog/2025/dec/18/introducing-the-2026-dsf-board/)
-
-:::: profiles
-- ![Jeff](https://media.djangoproject.com/blog/images/2025/06/jeff_triplett_linkedin.jpg) Jeff Triplett / **President**
-- ![Abigail](https://media.djangoproject.com/blog/images/2025/06/abigail_afi_gbadago_linkedin.jpg) Abigail Afi Gbadago / **Vice President**
-- ![Ryan](https://avatars.githubusercontent.com/u/9857779?v=4) Ryan Cheley / **Treasurer**
-- ![Priya](https://avatars.githubusercontent.com/u/77075449?v=4) Priya Pahwa / **Secretary**
-- ![Jacob](https://media.djangoproject.com/blog/images/2025/06/jacob_kaplan-moss_github.jpg) Jacob Kaplan-Moss / **Board Member**
-- ![Paolo](https://media.djangoproject.com/blog/images/2025/06/paolo_melchiorre_linkedin.jpg) Paolo Melchiorre / **Board Member**
-- ![Tom](https://media.djangoproject.com/blog/images/2025/06/tom_carrick_linkedin.jpg) Tom Carrick / **Board Member**
-- (PF) *Staff* / Paola Ferrario / **Executive Director**
-- ![Catherine](https://media.djangoproject.com/blog/images/2025/06/catherine_holmes_linkedin.jpg) *Staff* / Catherine Holmes / **Assistant to the Treasurer**
-::::
-
-:::
-
-::: slide #steering-council
-
-### 6.x Steering Council in 2026
-
-The Steering Council’s second year focused on governance and release planning. Its [meeting notes](https://github.com/django/steering-council) are public, and it published a [2025 Year in Review](https://www.djangoproject.com/weblog/2026/feb/11/steering-council-2025-year-in-review/). Over the year it:
-
-- Wrote and approved **DEP 19**, which replaces DEP 10 with team charters and drops the “Django Core Developer” title.
-- Agreed on **DEP 20**: one major release a year, numbered by year, starting with 2028.0.
-- Drafted team charters for Ops, Releasers, Mergers, Triage and Review, and Security.
-- Started a quarterly call for contributors, naming the areas that need help.
-- Tracked unmaintained dependencies, including memcached clients and sqlparse.
-- Ran [Google Summer of Code 2026](https://www.djangoproject.com/weblog/2026/may/05/gsoc-2026-django-contributors/) with four projects chosen from more than 200 proposals: an experimental API framework for Django core, table-valued expressions in the ORM, dark mode for the issue tracker, and Playwright for integration tests. It also began collecting [ideas for 2027](https://www.djangoproject.com/weblog/2026/dec/03/gsoc-2027-call-for-mentors-and-projects/).
-
-:::: profiles .mt-[5vh] .grid .sm:grid-cols-2 .lg:grid-cols-3 .gap-8
-- ![Frank](https://media.djangoproject.com/blog/images/2025/06/frank_wiles_headshot-300.jpg) Frank Wiles / **Steering Council**
-- ![Carlton](https://media.djangoproject.com/blog/images/2025/06/carlton_gibson_github.jpg) Carlton Gibson / **Steering Council**
-- ![Tim](https://media.djangoproject.com/blog/images/2025/06/tim_schilling_bluesky.jpg) Tim Schilling / **Steering Council**
-- ![Emma](https://media.djangoproject.com/blog/images/2025/06/emma_delescolle_mastodon.jpg) Emma Delescolle / **Steering Council**
-- ![Lily](https://media.djangoproject.com/blog/images/2025/06/lily-acorn-github.jpg) Lily Foote / **Steering Council**
-::::
 
 :::
 
