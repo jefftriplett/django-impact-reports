@@ -124,6 +124,15 @@ These highlights are pulled only from the published 2025 DSF Board and Steering 
 - 2025-12: Team charters were in progress for the security, releasers, mergers, ops, triage and review, and translations teams. Transifex had 1,925 open translation requests. ([SC 2025-12-01](https://github.com/django/steering-council/blob/main/meetings/2025/2025-12-01-steering-council-with-fellows.md), [SC 2025-12-15](https://github.com/django/steering-council/blob/main/meetings/2025/2025-12-15-steering-council.md))
 - 2025-12: Tim began drafting handover documentation for the 7.x Steering Council. ([SC 2025-12-01](https://github.com/django/steering-council/blob/main/meetings/2025/2025-12-01-steering-council-with-fellows.md))
 
+## Working groups
+
+Working groups and teams approved or added in 2025, from the [dsf-working-groups](https://github.com/django/dsf-working-groups) repo (`upstream/dsf-working-groups/`). Dates are merge dates, which can trail the board vote.
+
+- 2025-02: **Website** working group ([PR #10](https://github.com/django/dsf-working-groups/pull/10)) and **Online Community** working group ([PR #23](https://github.com/django/dsf-working-groups/pull/23)).
+- 2025-05: **Accessibility** team, the first team under the new team charter template ([PR #34](https://github.com/django/dsf-working-groups/pull/34), [PR #36](https://github.com/django/dsf-working-groups/pull/36)).
+- 2025-09: **Events Support** working group, which replaced the DjangoCon Europe Support working group ([PR #46](https://github.com/django/dsf-working-groups/pull/46), [PR #54](https://github.com/django/dsf-working-groups/pull/54)).
+- 2025-11: **AI** research working group, the "AI team" ([PR #50](https://github.com/django/dsf-working-groups/pull/50)).
+
 ## Numbers
 
 - 2025-01 to 2025-12: Bank balance (USD), by board meeting date ([board minutes 2025](https://github.com/django/dsf-minutes/tree/main/2025)):

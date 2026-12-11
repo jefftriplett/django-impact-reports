@@ -9,7 +9,7 @@ The Django Software Foundation's Annual Impact Reports. Each year is one Markdow
 ## Commands
 
 ```
-just setup                    # clone (or pull) the minutes repos into upstream/
+just setup                    # clone (or pull) the minutes and working groups repos into upstream/
 just report 2026              # build 2026/2026-annual-impact-report.html from 2026/report.md
 just report                   # build every year that has a report.md
 just releases 2025 2026       # count Django releases by year from PyPI
@@ -43,7 +43,7 @@ just push 2026 cookies.txt    # replace the content of the live flatpage, then v
 
 ## Source material
 
-- Board and Steering Council minutes are not in this repo. `just setup` clones `django/dsf-minutes` and `django/steering-council` into `upstream/` (gitignored). Read board minutes at `upstream/dsf-minutes/<year>/` and Steering Council minutes at `upstream/steering-council/meetings/<year>/` (from 2025).
-- `<year>/notes.md` holds the highlights pulled from those minutes, by quarter. Each item cites its minutes with a GitHub URL (`https://github.com/django/dsf-minutes/blob/main/<year>/<date>.md`), not a local path. Keep that form for new items.
+- Board and Steering Council minutes and working group charters are not in this repo. `just setup` clones `django/dsf-minutes`, `django/steering-council` and `django/dsf-working-groups` into `upstream/` (gitignored). Read board minutes at `upstream/dsf-minutes/<year>/`, Steering Council minutes at `upstream/steering-council/meetings/<year>/` (from 2025), and charters at `upstream/dsf-working-groups/active/`. For working group changes in a year, use `git log --since` in that clone; merge dates can trail the board vote.
+- `<year>/notes.md` holds the highlights pulled from those minutes, by quarter, and a Working groups section. Each item cites its minutes with a GitHub URL (`https://github.com/django/dsf-minutes/blob/main/<year>/<date>.md`), not a local path. Keep that form for new items.
 - `2026/report-notes.md` holds details cut from the 2025 report and 2026 facts from the board doc. `2025/draft/` is a copy of the first 2025 draft; Drive is the source. The README's Planning docs section links the Google Docs.
 - `<!-- TODO: ... -->` comments in `report.md` carry through to the built page and mark open items (photos, rights, figures).

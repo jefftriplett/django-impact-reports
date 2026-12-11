@@ -18,12 +18,12 @@ releases *years:
 push year cookies:
     python3 scripts/push_flatpage.py {{year}} --cookies {{cookies}}
 
-# Clone the board and Steering Council minutes repos into upstream/ (or pull them if they exist)
+# Clone the board and Steering Council minutes and the working groups repos into upstream/ (or pull them if they exist)
 setup:
     #!/usr/bin/env bash
     set -euo pipefail
     mkdir -p upstream
-    for repo in dsf-minutes steering-council; do
+    for repo in dsf-minutes steering-council dsf-working-groups; do
         if [ -d "upstream/$repo/.git" ]; then
             echo "pull $repo"
             git -C "upstream/$repo" pull --ff-only

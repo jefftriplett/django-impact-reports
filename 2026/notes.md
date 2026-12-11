@@ -128,6 +128,14 @@ Pulled from the 2026 DSF Board minutes (through Nov 12) and Steering Council min
 - 2026-11: The SC started a handoff document and a summary of its term. The next SC election is expected in April ([SC 2026-11-16](https://github.com/django/steering-council/blob/main/meetings/2026/2026-11-16-steering-council.md)).
 - 2026-12: The SC discussed the GeoDjango security posture and a possible post-mortem on a recent Django security issue ([SC 2026-12-07](https://github.com/django/steering-council/blob/main/meetings/2026/2026-12-07-steering-council-with-fellows.md)).
 
+## Working groups
+
+Working groups and teams approved or added in 2026, from the [dsf-working-groups](https://github.com/django/dsf-working-groups) repo (`upstream/dsf-working-groups/`). Dates are merge dates, which can trail the board vote.
+
+- 2026-04: **Mergers**, **Releasers**, **Operations**, and **Triage and Review** teams ([PR #71](https://github.com/django/dsf-working-groups/pull/71), [PR #72](https://github.com/django/dsf-working-groups/pull/72), [PR #73](https://github.com/django/dsf-working-groups/pull/73), [PR #79](https://github.com/django/dsf-working-groups/pull/79)).
+- 2026-07: **Google Summer of Code** working group ([PR #63](https://github.com/django/dsf-working-groups/pull/63)).
+- 2026-08: **Security Team** ([PR #56](https://github.com/django/dsf-working-groups/pull/56)).
+
 ## Numbers
 
 - 2026-01, 2026-02, 2026-03, 2026-04, 2026-05, 2026-06, 2026-07, 2026-08, 2026-09, 2026-10, 2026-11: Bank balance: $256,551 (Jan 8), $269,666 (Feb 12), $260,989 (Mar 12), $285,750 (Apr 9), $285,801 (May 21), $282,719 (Jun 11), $254,181 (Jul 9), $263,393 (Aug 13), $288,984 (Sept 10), $253,984.90 (Oct 8), $284,507 (Nov 12) ([board 2026-01-08](https://github.com/django/dsf-minutes/blob/main/2026/2026-01-08.md)), ([board 2026-02-12](https://github.com/django/dsf-minutes/blob/main/2026/2026-02-12.md)), ([board 2026-03-12](https://github.com/django/dsf-minutes/blob/main/2026/2026-03-12.md)), ([board 2026-04-09](https://github.com/django/dsf-minutes/blob/main/2026/2026-04-09.md)), ([board 2026-05-21](https://github.com/django/dsf-minutes/blob/main/2026/2026-05-21.md)), ([board 2026-06-11](https://github.com/django/dsf-minutes/blob/main/2026/2026-06-11.md)), ([board 2026-07-09](https://github.com/django/dsf-minutes/blob/main/2026/2026-07-09.md)), ([board 2026-08-13](https://github.com/django/dsf-minutes/blob/main/2026/2026-08-13.md)), ([board 2026-09-10](https://github.com/django/dsf-minutes/blob/main/2026/2026-09-10.md)), ([board 2026-10-08](https://github.com/django/dsf-minutes/blob/main/2026/2026-10-08.md)), ([board 2026-11-12](https://github.com/django/dsf-minutes/blob/main/2026/2026-11-12.md)).
