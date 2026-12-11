@@ -13,20 +13,20 @@ The Django Software Foundation's Annual Impact Reports, one folder per year. Eac
 2025/review.md       review of the first 2025 draft
 2025/draft/          Ryan's first 2025 draft (Markdown and PDF), copied from Drive
 2026/report-notes.md details cut from the 2025 report and 2026 facts from the board doc
-upstream/            clones of the minutes repos, from `just setup` (gitignored)
+upstream/            clones of the minutes and working groups repos, from `just setup` (gitignored)
 template/            template.html and cover.html, shared by every year
 scripts/             build_report.py, push_flatpage.py, pypi_releases_by_year.py
 AGENTS.md            notes for coding agents
 .claude/commands/    agent commands: /setup
 ```
 
-The board and Steering Council minutes are not in this repo. See [Minutes](#minutes).
+The board and Steering Council minutes are not in this repo. See [Minutes and working groups](#minutes-and-working-groups).
 
 ## Setup
 
 You need [just](https://just.systems), [uv](https://docs.astral.sh/uv/) and git.
 
-`just setup` clones the board and Steering Council minutes repos into `upstream/`, or pulls them if they exist. Run it once after you clone this repo, and again when you want new minutes. It is safe to run at any time.
+`just setup` clones the board and Steering Council minutes repos and the working groups repo into `upstream/`, or pulls them if they exist. Run it once after you clone this repo, and again when you want new minutes. It is safe to run at any time.
 
 With a coding agent, `/setup` does the same and reports the newest minutes in each repo. The command is in `.claude/commands/setup.md`, and `AGENTS.md` has the notes for agents: commands, how the build works, and the rules that are easy to break.
 
@@ -45,12 +45,13 @@ The pages are flatpages on djangoproject.com, login-only until the board publish
 
 `just push 2026 path/to/cookies.txt` (or `python3 scripts/push_flatpage.py 2026 --cookies path/to/cookies.txt`) replaces the page's content and leaves every other field alone, so a login-only page stays login-only. It then re-reads the admin page and checks the content matches. The cookie jar comes from a logged-in admin session. Keep it out of the repo (`cookies*.txt` is gitignored).
 
-## Minutes
+## Minutes and working groups
 
-The minutes are not in this repo. `just setup` clones [django/dsf-minutes](https://github.com/django/dsf-minutes) and [django/steering-council](https://github.com/django/steering-council) into `upstream/` (gitignored), or pulls them if they exist. Run it again to get new minutes.
+The minutes and charters are not in this repo. `just setup` clones [django/dsf-minutes](https://github.com/django/dsf-minutes), [django/steering-council](https://github.com/django/steering-council) and [django/dsf-working-groups](https://github.com/django/dsf-working-groups) into `upstream/` (gitignored), or pulls them if they exist. Run it again to get new changes.
 
 - Board minutes: `upstream/dsf-minutes/<year>/`
 - Steering Council minutes: `upstream/steering-council/meetings/<year>/` (they start in 2025)
+- Working group and team charters: `upstream/dsf-working-groups/` (`active/`, `archive/`, `draft/`); `git log` there shows when each changed
 
 The links in `<year>/notes.md` go to the minutes on GitHub.
 
@@ -83,7 +84,7 @@ The first heading in a slide gets the `#` anchor link and the `<id>-heading` id.
 
 ## Inside a slide
 
-Standard Markdown: headings, lists, links, `**bold**`, `*italic*`, `> quotes`, `---`. HTML works inline as usual, and `<!-- TODO -->` comments carry through to the page.
+Standard Markdown: headings, lists, links, `**bold**`, `*italic*`, `> quotes`, `---`. HTML works inline as usual, and `<!-- TODO -->` comments carry through to the page. For a TODO that readers of the draft must see, put `{.todo}` on the line before a paragraph: it shows as a dashed yellow box. Remove every `.todo` box before the page goes public.
 
 Put `{.class}` or `{#id .class}` on its own line just before a block to give it attributes, and right after a link for a button: `[Donate now](https://…){.button}`.
 

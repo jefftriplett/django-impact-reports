@@ -197,8 +197,11 @@ def render_block(block, ctx):
             m = re.match(r"\*\*(.+?)\*\*\s+(.*)$", item)
             if not m:
                 sys.exit(f"metrics item needs '**number** label': {item}")
-            boxes += f'<div class="project-metric">\n<p>{render_inline(m.group(1))} <br> {render_inline(m.group(2))}</p>\n</div>\n'
-        return f'<div class="{cls}">\n{boxes}</div>\n'
+            boxes += (
+                f'<div class="project-metric">\n<p><strong class="metric-number">{render_inline(m.group(1))}</strong> '
+                f"{render_inline(m.group(2))}</p>\n</div>\n"
+            )
+        return f'<div class="metrics {cls}">\n{boxes}</div>\n'
 
     if kind == "profiles":
         cls = " ".join(classes) or PROFILES_CLASSES
