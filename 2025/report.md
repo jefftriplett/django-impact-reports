@@ -24,7 +24,7 @@ The Django Software Foundation (DSF) is a community-centered <a href="https://en
 **We proudly welcome everyone** — of every background, identity, and ability — to participate in and shape the future of Django. Our commitment to inclusivity is clearly articulated in our [diversity statement](https://www.djangoproject.com/diversity/).
 
 {.mt-[5vh]}
-This 2025 Annual Impact Report shares highlights ✨, community-driven achievements 💯, financial transparency 🔎, and impactful stories 🌟 celebrating our vibrant global community.
+This 2025 Annual Impact Report shares highlights, community-driven achievements, financial transparency, and impactful stories celebrating our vibrant global community.
 
 ::::
 
