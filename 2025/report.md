@@ -2,11 +2,13 @@
 title: "2025 Annual Impact Report"
 description: "2025 highlights, community-driven achievements, impactful stories, and financial transparency"
 url: "https://www.djangoproject.com/foundation/reports/2025/"
-image: "https://media.djangoproject.com/blog/images/2025/06/social-meta-cover.webp"
+image: "https://media.djangoproject.com/blog/images/2025/06/social-meta-cover.webp"  # TODO: this is the 2024 card; replace with a 2025 social image
 image_alt: "Django Software Foundation 2025 Annual Impact Report - Django - The web framework for perfectionists with deadlines"
 copyright: "2026"
 ---
 ::: cover
+{.todo}
+**TODO:** Make a 2025 social image (1440 × 810) and set `image` in the front matter of `2025/report.md`. The page now uses the 2024 card, so a shared link shows “2024 Annual Impact Report”.
 <!-- TODO (from the draft): confirm the exact title wording, write a one-line tagline (for example "Celebrating 20 years of Django"), and choose a cover image with cleared rights (candidate: a 2025 DjangoCon group photo, credit TBD). -->
 :::
 
@@ -25,6 +27,7 @@ The Django Software Foundation (DSF) is a community-centered <a href="https://en
 
 {.mt-[5vh]}
 This 2025 Annual Impact Report shares highlights, community-driven achievements, financial transparency, and impactful stories celebrating our vibrant global community.
+
 
 ::::
 
