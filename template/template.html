@@ -40,10 +40,10 @@ ul.grid{column-gap:2.5rem}
 .present-only{display:none}
 html.present{scroll-snap-type:y mandatory}
 html.present main>.slide{height:100dvh;min-height:100dvh;overflow-y:auto;scroll-snap-align:start;scroll-snap-stop:always}
-html.present .present-only{display:flex}
-html.present #highlights{display:none}
+html.present .present-only{display:flex}.present .present-only.slide--2col{display:grid}
+html.present #highlights,.present .present-split{display:none}
 html.present footer{display:none}
-.present-only .present-quarter ul{font-size:1.15em}
+.present-only .present-quarter ul{font-size:1.15em}.present-quarter ul:has(>li:nth-child(11)){columns:2;column-gap:3rem;font-size:1em}.present-quarter ul:has(>li:nth-child(11))>li{break-inside:avoid}hr.present-break{display:none}.present main>.slide .mt-\[5vh\]{margin-top:2vh}.present .grid>div>ul>li{margin-block:.1em}
 #present-controls{position:fixed;right:1rem;bottom:1rem;z-index:20;display:flex;align-items:center;gap:.25rem;padding:.3rem;border-radius:.6rem;background:#092e20;color:#fff;font:600 .95rem/1 system-ui,sans-serif;box-shadow:0 2px 10px rgba(0,0,0,.3);transition:opacity .3s}
 #present-controls button,#present-controls select{font:inherit;color:inherit;background:transparent;border:0;border-radius:.4rem;padding:.45rem .65rem;cursor:pointer;min-height:2.25rem}
 #present-controls button:hover,#present-controls select:hover{background:rgba(255,255,255,.15)}
@@ -119,9 +119,36 @@ html.present-blank #present-blank{display:block}
   let built = false;
 
   // In present mode, split the highlights slide into one slide per quarter, plus the numbers.
+  // In present mode, split each slide that has <hr class="present-break"> markers into present-only parts.
+  // Later parts repeat the heading with "(continued)". The page view keeps the original slide.
+  function buildSplitSlides() {
+    document.querySelectorAll('main > .slide').forEach(src => {
+      const col = src.classList.contains('slide--2col') ? src.children[0] : src;
+      if (!col || !col.querySelector(':scope > hr.present-break')) return;
+      const kids = [...col.children];
+      const head = kids.find(c => /^H[23]$/.test(c.tagName));
+      const segs = [[]];
+      kids.forEach(c => c.matches('hr.present-break') ? segs.push([]) : segs[segs.length - 1].push(c));
+      const parts = segs.map((seg, k) => {
+        const s = src.cloneNode(true);
+        s.classList.add('present-only');
+        s.id = `present-${src.id}-${k + 1}`;
+        const ccol = s.classList.contains('slide--2col') ? s.children[0] : s;
+        [...ccol.children].forEach((c, i) => { if (!(seg.includes(kids[i]) || (k > 0 && kids[i] === head))) c.remove(); });
+        if (k > 0) { const h = ccol.querySelector(':scope > h2, :scope > h3'); if (h) h.append(' (continued)'); }
+        s.querySelectorAll('[id]').forEach(e => e.removeAttribute('id'));
+        s.removeAttribute('aria-labelledby');
+        return s;
+      });
+      src.classList.add('present-split');
+      src.after(...parts);
+    });
+  }
+
   function buildHighlightSlides() {
     if (built) return;
     built = true;
+    buildSplitSlides();
     const src = document.getElementById('highlights');
     if (!src) return;
     const title = src.querySelector('h2').textContent;
@@ -196,7 +223,7 @@ html.present-blank #present-blank{display:block}
 
   // Find the slide index for a key from the URL or storage: a slide id, an id inside a slide, or a number.
   // The slides as numbered in present mode (highlights split by quarter), even while reading.
-  const presentSlides = () => { buildHighlightSlides(); return [...main.children].filter(s => s.classList.contains('slide') && s.id !== 'highlights'); };
+  const presentSlides = () => { buildHighlightSlides(); return [...main.children].filter(s => s.classList.contains('slide') && s.id !== 'highlights' && !s.classList.contains('present-split')); };
   function indexFor(key, list = slides(), split = presenting()) {
     if (!key) return -1;
     if (/^\d+$/.test(key)) return Math.min(list.length, +key) - 1;
@@ -206,6 +233,8 @@ html.present-blank #present-blank{display:block}
       const mark = el.id === 'highlights-numbers' ? el : el.closest('[id^="highlights-q"]') || el.querySelector('[id^="highlights-q"]');
       el = document.getElementById('present-' + (mark && el.id !== 'highlights' ? mark.id : 'highlights-q1')) || el;
     }
+    const splitSrc = split && el.closest('.present-split');
+    if (splitSrc) el = document.getElementById(`present-${splitSrc.id}-1`) || el;
     const slide = el.closest('main > .slide');
     return list.indexOf(slide);
   }
@@ -259,7 +288,10 @@ html.present-blank #present-blank{display:block}
     root.classList.remove('present-blank');
     if (fsElement()) (document.exitFullscreen || document.webkitExitFullscreen).call(document);
     let target = s;
-    if (s && s.classList.contains('present-only')) target = document.getElementById(s.id.replace(/^present-/, '')) || document.getElementById('highlights');
+    if (s && s.classList.contains('present-only')) {
+      const base = s.id.replace(/^present-/, '');
+      target = document.getElementById(base) || document.getElementById(base.replace(/-\d+$/, '')) || document.getElementById('highlights');
+    }
     history.replaceState(null, '', location.pathname + location.search + (target && target.id ? '#' + target.id : ''));
     if (target) target.scrollIntoView({ behavior: 'auto' });
     update();

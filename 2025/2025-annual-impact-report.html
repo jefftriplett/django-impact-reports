@@ -40,10 +40,10 @@ ul.grid{column-gap:2.5rem}
 .present-only{display:none}
 html.present{scroll-snap-type:y mandatory}
 html.present main>.slide{height:100dvh;min-height:100dvh;overflow-y:auto;scroll-snap-align:start;scroll-snap-stop:always}
-html.present .present-only{display:flex}
-html.present #highlights{display:none}
+html.present .present-only{display:flex}.present .present-only.slide--2col{display:grid}
+html.present #highlights,.present .present-split{display:none}
 html.present footer{display:none}
-.present-only .present-quarter ul{font-size:1.15em}
+.present-only .present-quarter ul{font-size:1.15em}.present-quarter ul:has(>li:nth-child(11)){columns:2;column-gap:3rem;font-size:1em}.present-quarter ul:has(>li:nth-child(11))>li{break-inside:avoid}hr.present-break{display:none}.present main>.slide .mt-\[5vh\]{margin-top:2vh}.present .grid>div>ul>li{margin-block:.1em}
 #present-controls{position:fixed;right:1rem;bottom:1rem;z-index:20;display:flex;align-items:center;gap:.25rem;padding:.3rem;border-radius:.6rem;background:#092e20;color:#fff;font:600 .95rem/1 system-ui,sans-serif;box-shadow:0 2px 10px rgba(0,0,0,.3);transition:opacity .3s}
 #present-controls button,#present-controls select{font:inherit;color:inherit;background:transparent;border:0;border-radius:.4rem;padding:.45rem .65rem;cursor:pointer;min-height:2.25rem}
 #present-controls button:hover,#present-controls select:hover{background:rgba(255,255,255,.15)}
@@ -382,6 +382,7 @@ html.present-blank #present-blank{display:block}
 <p>In 2025 the Fellowship grew to three as <strong>Jacob Walls</strong> joined. “Thank you @nessita, @sarahboyce, and the many others who worked hard to make my first week so smooth!”</p>
 <p>2025 was a heavy release year, and the Fellows carried it. Sarah Boyce served as release manager and shipped <strong>Django 5.2</strong> through its full alpha, beta, RC, and final cycle — running her first feature freeze in January and updating the release process along the way. In December the team shipped <strong>Django 6.0</strong>, with Jacob Walls coordinating the release. Between the headline releases came a steady stream of security releases across the 4.2, 5.0, 5.1, and 5.2 series.</p>
 <p>Security was a throughline. Natalia Bidart led Django’s work to become a <strong>CVE Numbering Authority (CNA)</strong>, collaborating with Red Hat’s security specialists and representing Django in an application to the GitHub Secure Open Source Fund — and landed a Content Security Policy (CSP) feature in 6.0. The Fellows also grew the Security Team, welcoming Jake Howard.</p>
+<hr class="present-break">
 <p>The Fellows shipped features as well as fixes: composite primary key support and password reset for custom user models (Sarah), shell command auto-imports (Natalia), and <code>JSONNull</code>, cross-database UUID functions, and model field fetching modes (Jacob). Behind the scenes, Natalia’s new <strong>checklist-generator</strong> tool streamlined security and feature releases and now integrates with djangoproject.com.</p>
 <p>Beyond the code, the Fellows showed up for the community: talks and mentorship through Djangonaut Space, GSoC feedback, and in-person reviews at <strong>DjangoCon Europe</strong> (Sarah), <strong>DjangoCon US</strong> and <strong>Django on the Med</strong> (Jacob), plus appearances on the Django Chat podcast.</p>
 <blockquote>
@@ -476,6 +477,7 @@ html.present-blank #present-blank{display:block}
 </div>
 </div>
 <p class="todo"><strong>TODO:</strong> Sankey graph of 2025 income and expenses. Decide if we include it, like the 2024 report. The draft refers to <code>DSF-Sankey.png</code> (SankeyMATIC), which is not hosted yet.</p>
+<hr class="present-break">
 <div class="metrics grid md:grid-cols-3 gap-4 mt-[5vh]">
 <div class="project-metric">
 <p><strong class="metric-number">−$17,946</strong> net income (planned drawdown)</p>
@@ -498,6 +500,7 @@ html.present-blank #present-blank{display:block}
 <h3 id="grants-heading">Grants around the world</h3>
 <p>Grants by region are stable, with major recipients remaining the same year to year: the <a href="https://djangogirls.org/">Django Girls</a> Foundation globally, and DjangoCon Africa, DjangoCon Europe, and DjangoCon US in their respective regions. See our <a href="https://www.djangoproject.com/foundation/conferences/">guidance for prospective conference and event organisers</a> for how and when we provide financial support.</p>
 <p>In 2025 we approved <strong>22 grants</strong> supporting conferences and community events around the world:</p>
+<hr class="present-break">
 <div class="grid md:grid-cols-2 gap-4">
 <div>
 <h4 class="mb-1">Africa</h4>
@@ -570,6 +573,7 @@ html.present-blank #present-blank{display:block}
 <h4 class="mt-4">Silver</h4>
 <p>pretix, American Express, CoreUpdate, DEFNA, Foxley Talent, Fusionbox, JBS Dev, Jonas und der Wolf, KUWAITNET, Lincoln Loop, REVSYS, Switchboard, Zapier, Healthchecks.io</p>
 <hr class="mt-2">
+<hr class="present-break">
 <h4 class="mt-4">Bronze</h4>
 <p>Two Rock Software, Axim Collaborative, Arcanite, Authentik Security, Boomerang, CHARTWELL Resource Group Ltd., Dedomainia LTD, DIGITALDRINK, Django Danmark, Iterativ.ch, Maykin, Monit, Nephila, Personalkollen, Software-Design, Team Blueshoe, Torchbox</p>
 <hr class="mt-2">
@@ -606,6 +610,7 @@ html.present-blank #present-blank{display:block}
 <p>Twenty years in, Django is still here because of people — the contributors who fix the bugs, the Fellows who keep the lights on, the organizers who run the events, and the donors who make all of it possible. Everything in this report is your work. Thank you.</p>
 <h4 class="mt-[5vh]">I’m in — how can I help?</h4>
 <p>Django only works because people show up. There’s a place for you whatever you have to give, whether that’s time, money, or simply spreading the word.</p>
+<hr class="present-break">
 <h4>Donations and sponsorship</h4>
 <ul>
 <li>Help us meet our <a href="https://www.djangoproject.com/fundraising/">donations goal</a>.</li>
@@ -674,6 +679,7 @@ html.present-blank #present-blank{display:block}
 <li>Tim Schilling</li>
 <li>Tom Carrick</li>
 </ul>
+<hr class="present-break">
 <p class="mt-[5vh]">And to the teams and working groups:</p>
 <ul class="grid sm:grid-cols-2 lg:grid-cols-3">
 <li>DSF Board</li>
@@ -726,9 +732,36 @@ html.present-blank #present-blank{display:block}
   let built = false;
 
   // In present mode, split the highlights slide into one slide per quarter, plus the numbers.
+  // In present mode, split each slide that has <hr class="present-break"> markers into present-only parts.
+  // Later parts repeat the heading with "(continued)". The page view keeps the original slide.
+  function buildSplitSlides() {
+    document.querySelectorAll('main > .slide').forEach(src => {
+      const col = src.classList.contains('slide--2col') ? src.children[0] : src;
+      if (!col || !col.querySelector(':scope > hr.present-break')) return;
+      const kids = [...col.children];
+      const head = kids.find(c => /^H[23]$/.test(c.tagName));
+      const segs = [[]];
+      kids.forEach(c => c.matches('hr.present-break') ? segs.push([]) : segs[segs.length - 1].push(c));
+      const parts = segs.map((seg, k) => {
+        const s = src.cloneNode(true);
+        s.classList.add('present-only');
+        s.id = `present-${src.id}-${k + 1}`;
+        const ccol = s.classList.contains('slide--2col') ? s.children[0] : s;
+        [...ccol.children].forEach((c, i) => { if (!(seg.includes(kids[i]) || (k > 0 && kids[i] === head))) c.remove(); });
+        if (k > 0) { const h = ccol.querySelector(':scope > h2, :scope > h3'); if (h) h.append(' (continued)'); }
+        s.querySelectorAll('[id]').forEach(e => e.removeAttribute('id'));
+        s.removeAttribute('aria-labelledby');
+        return s;
+      });
+      src.classList.add('present-split');
+      src.after(...parts);
+    });
+  }
+
   function buildHighlightSlides() {
     if (built) return;
     built = true;
+    buildSplitSlides();
     const src = document.getElementById('highlights');
     if (!src) return;
     const title = src.querySelector('h2').textContent;
@@ -803,7 +836,7 @@ html.present-blank #present-blank{display:block}
 
   // Find the slide index for a key from the URL or storage: a slide id, an id inside a slide, or a number.
   // The slides as numbered in present mode (highlights split by quarter), even while reading.
-  const presentSlides = () => { buildHighlightSlides(); return [...main.children].filter(s => s.classList.contains('slide') && s.id !== 'highlights'); };
+  const presentSlides = () => { buildHighlightSlides(); return [...main.children].filter(s => s.classList.contains('slide') && s.id !== 'highlights' && !s.classList.contains('present-split')); };
   function indexFor(key, list = slides(), split = presenting()) {
     if (!key) return -1;
     if (/^\d+$/.test(key)) return Math.min(list.length, +key) - 1;
@@ -813,6 +846,8 @@ html.present-blank #present-blank{display:block}
       const mark = el.id === 'highlights-numbers' ? el : el.closest('[id^="highlights-q"]') || el.querySelector('[id^="highlights-q"]');
       el = document.getElementById('present-' + (mark && el.id !== 'highlights' ? mark.id : 'highlights-q1')) || el;
     }
+    const splitSrc = split && el.closest('.present-split');
+    if (splitSrc) el = document.getElementById(`present-${splitSrc.id}-1`) || el;
     const slide = el.closest('main > .slide');
     return list.indexOf(slide);
   }
@@ -866,7 +901,10 @@ html.present-blank #present-blank{display:block}
     root.classList.remove('present-blank');
     if (fsElement()) (document.exitFullscreen || document.webkitExitFullscreen).call(document);
     let target = s;
-    if (s && s.classList.contains('present-only')) target = document.getElementById(s.id.replace(/^present-/, '')) || document.getElementById('highlights');
+    if (s && s.classList.contains('present-only')) {
+      const base = s.id.replace(/^present-/, '');
+      target = document.getElementById(base) || document.getElementById(base.replace(/-\d+$/, '')) || document.getElementById('highlights');
+    }
     history.replaceState(null, '', location.pathname + location.search + (target && target.id ? '#' + target.id : ''));
     if (target) target.scrollIntoView({ behavior: 'auto' });
     update();

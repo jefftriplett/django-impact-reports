@@ -298,6 +298,8 @@ Security took a large share of the Fellows’ time. Natalia ran the Security Tea
 
 The Fellows also landed features: multiline template tags (Sarah), CSP support for script and link tags and a `csp_nonce_attr` template tag (Natalia), and a new `listurls` command and initial support for the HTTP QUERY method (Jacob). Natalia moved the docs to the Furo theme.
 
+<hr class="present-break">
+
 In August the board adopted a **Fellow Sabbatical Policy**, so Fellows earn paid sabbatical time and can also take unpaid leave.
 
 Away from the code, the Fellows staffed the DSF booth at PyCon US, joined the sprints at DjangoCon Europe in Athens and at Django on the Med in Pescara, and spoke at DjangoCon US in Chicago, where Sarah gave a keynote. They mentored Google Summer of Code contributors and took part in the Executive Director interviews.
@@ -512,6 +514,8 @@ REVSYS, pretix, Blendkit, CoreUpdate, DEFNA, Foxley Talent, Fusionbox, JBS Dev, 
 {.mt-2}
 ---
 
+<hr class="present-break">
+
 {.mt-4}
 #### Bronze
 
@@ -576,6 +580,8 @@ Our thanks also go to our [in-kind donors](https://www.djangoproject.com/fundrai
 ::::: html
 <a class="button mt-[5vh]" href="https://www.djangoproject.com/fundraising/">Donate now</a><a class="button" href="https://www.djangoproject.com/foundation/corporate-membership/join/">Become a Corporate Member</a>
 :::::
+
+<hr class="present-break">
 
 {.mt-[5vh]}
 #### Volunteer with us

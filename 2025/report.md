@@ -311,6 +311,8 @@ In 2025 the Fellowship grew to three as **Jacob Walls** joined. “Thank you @ne
 
 Security was a throughline. Natalia Bidart led Django’s work to become a **CVE Numbering Authority (CNA)**, collaborating with Red Hat’s security specialists and representing Django in an application to the GitHub Secure Open Source Fund — and landed a Content Security Policy (CSP) feature in 6.0. The Fellows also grew the Security Team, welcoming Jake Howard.
 
+<hr class="present-break">
+
 The Fellows shipped features as well as fixes: composite primary key support and password reset for custom user models (Sarah), shell command auto-imports (Natalia), and `JSONNull`, cross-database UUID functions, and model field fetching modes (Jacob). Behind the scenes, Natalia’s new **checklist-generator** tool streamlined security and feature releases and now integrates with djangoproject.com.
 
 Beyond the code, the Fellows showed up for the community: talks and mentorship through Djangonaut Space, GSoC feedback, and in-person reviews at **DjangoCon Europe** (Sarah), **DjangoCon US** and **Django on the Med** (Jacob), plus appearances on the Django Chat podcast.
@@ -421,6 +423,8 @@ Revenue and expenses for 2025 (full-year actuals).
 {.todo}
 **TODO:** Sankey graph of 2025 income and expenses. Decide if we include it, like the 2024 report. The draft refers to `DSF-Sankey.png` (SankeyMATIC), which is not hosted yet.
 
+<hr class="present-break">
+
 :::: metrics .grid .md:grid-cols-3 .gap-4 .mt-[5vh]
 - **−$17,946** net income (planned drawdown)
 - **$274,498** starting balance (Jan 2025)
@@ -445,6 +449,8 @@ Source: [DSF Treasurer Highlights 2025](https://docs.google.com/spreadsheets/d/1
 Grants by region are stable, with major recipients remaining the same year to year: the [Django Girls](https://djangogirls.org/) Foundation globally, and DjangoCon Africa, DjangoCon Europe, and DjangoCon US in their respective regions. See our [guidance for prospective conference and event organisers](https://www.djangoproject.com/foundation/conferences/) for how and when we provide financial support.
 
 In 2025 we approved **22 grants** supporting conferences and community events around the world:
+
+<hr class="present-break">
 
 ::::: div .grid .md:grid-cols-2 .gap-4
 
@@ -554,6 +560,8 @@ pretix, American Express, CoreUpdate, DEFNA, Foxley Talent, Fusionbox, JBS Dev, 
 {.mt-2}
 ---
 
+<hr class="present-break">
+
 {.mt-4}
 #### Bronze
 
@@ -618,6 +626,8 @@ Twenty years in, Django is still here because of people — the contributors who
 #### I’m in — how can I help?
 
 Django only works because people show up. There’s a place for you whatever you have to give, whether that’s time, money, or simply spreading the word.
+
+<hr class="present-break">
 
 #### Donations and sponsorship
 
@@ -705,6 +715,8 @@ With thanks to everyone who moved the Foundation’s work forward in 2025:
 - Thibaud Colas
 - Tim Schilling
 - Tom Carrick
+
+<hr class="present-break">
 
 {.mt-[5vh]}
 And to the teams and working groups:

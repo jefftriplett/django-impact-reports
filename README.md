@@ -98,6 +98,8 @@ The highlights slide needs its `### Q1`… headings to keep the ids `highlights-
 
 Every page has a control bar in the bottom-right corner. **▶ Present** starts from the slide you're reading, and **Resume at N** picks up where you last stopped. While presenting, the URL tracks the slide (`#present/grants`), so a reload or a shared link opens on that slide. Links inside the deck, like the Contents slide, keep you in present mode.
 
+A slide that is too tall for one screen can be split in present mode. Put `<hr class="present-break">` on its own line, with blank lines around it, between two blocks of the slide (in a two-column slide, inside the first column). Present mode shows each part as its own slide, and later parts repeat the heading with "(continued)". The page view and print ignore the marker. A highlights quarter with 11 or more items shows in two columns instead.
+
 | Key | Does |
 | --- | --- |
 | P | start presenting from this slide, or stop |
