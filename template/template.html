@@ -1,4 +1,11 @@
 <!doctype html>
+<!--
+  {{title}}: source and updates
+  Repo:   https://github.com/jefftriplett/django-impact-reports
+  Source: https://github.com/jefftriplett/django-impact-reports/blob/main/{{year}}/report.md
+  This page is built from {{year}}/report.md. Make updates there, or tell Jeff about them.
+  The next push from the repo replaces edits made here in the admin.
+-->
 <html lang="en">
 <head>
 <title>{{title}} | Django Software Foundation</title>
@@ -22,6 +29,9 @@ html{background-color:Canvas}
 .metrics{margin-bottom:1.5rem}.metrics .project-metric p{margin:0}.metric-number{display:block;font-family:var(--font-dtl-prokyon);font-size:2.25em;line-height:1.1;font-weight:700;margin-bottom:.25rem}
 .todo{border:3px dashed #b45309;background:#fef3c7;color:#451a03;padding:1rem 1.25rem;margin:1.5rem 0;border-radius:.5rem}.todo code{color:inherit}
 ul.grid{column-gap:2.5rem}
+#wip-banner{position:fixed;top:.75rem;right:.75rem;z-index:30;max-width:min(26rem,calc(100vw - 1.5rem));background:#fef3c7;color:#451a03;border:2px dashed #b45309;border-radius:.5rem;padding:.35rem .7rem;font:600 .9rem/1.35 system-ui,sans-serif;letter-spacing:.04em;box-shadow:0 2px 8px rgba(0,0,0,.2);cursor:help}#wip-banner span{display:none;font-weight:400;letter-spacing:0}#wip-banner:hover span,#wip-banner:focus span{display:inline}
+@media print{#wip-banner{box-shadow:none}#wip-banner span{display:inline}}
+@media (max-width:640px){#wip-banner{top:.4rem;right:.4rem;padding:.15rem .45rem;font-size:.7rem}}
 .slide--cover>p.absolute.bottom-0{bottom:4.5rem}
 .profile-initials{display:inline-flex;align-items:center;justify-content:center;width:80px;height:80px;border-radius:50%;background:#092e20;color:#fff;font-weight:700;flex:none}
 /* Present mode: the control bar's Present button (or P) starts from the slide in view. The URL keeps the slide (#present/<id>). */
@@ -153,7 +163,12 @@ html.present-blank #present-blank{display:block}
   const presenting = () => root.classList.contains('present');
 
   const slides = () => [...main.children].filter(s => s.classList.contains('slide') && s.offsetParent !== null);
+  // While a smooth scroll runs, the slide in view is still the old one. Count from the target instead,
+  // so fast key presses add up.
+  let target = null, targetUntil = 0;
   const current = () => {
+    if (target !== null && performance.now() < targetUntil) return target;
+    target = null;
     const list = slides();
     let best = 0, dist = Infinity;
     list.forEach((s, i) => {
@@ -170,8 +185,11 @@ html.present-blank #present-blank{display:block}
   const motion = () => matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth';
   const go = (i, instant) => {
     const list = slides();
-    const s = list[Math.max(0, Math.min(list.length - 1, i))];
-    if (s) s.scrollIntoView({ behavior: instant || Math.abs(i - current()) > 1 ? 'auto' : motion() });
+    const n = Math.max(0, Math.min(list.length - 1, i)), s = list[n];
+    if (!s) return;
+    const behavior = instant || Math.abs(n - current()) > 1 ? 'auto' : motion();
+    target = n; targetUntil = performance.now() + (behavior === 'smooth' ? 800 : 100);
+    s.scrollIntoView({ behavior });
   };
 
   // Find the slide index for a key from the URL or storage: a slide id, an id inside a slide, or a number.

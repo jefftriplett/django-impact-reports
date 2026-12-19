@@ -43,6 +43,10 @@ With a coding agent, `/setup` does the same and reports the newest minutes in ea
 
 The pages are flatpages on djangoproject.com, login-only until the board publishes them: 2025 is [flatpage 288](https://www.djangoproject.com/admin/flatpages/flatpage/288/change/) and 2026 is [flatpage 289](https://www.djangoproject.com/admin/flatpages/flatpage/289/change/), both with the `flatpages/empty.html` template.
 
+While a report is a draft, its front matter has `wip: true`. The build then adds a fixed DRAFT · WIP label to every slide, in page view, present mode and print. Delete the `wip` line and rebuild when the board finalizes the report.
+
+Each built page starts with an HTML comment that links this repo and the year's `report.md`, and warns that the next push replaces admin edits. Editors see it in the admin text box; readers don't see it on the page. Before a push, compare the live page with the last pushed build, and copy any admin edits into `report.md` first.
+
 `just push 2026 path/to/cookies.txt` (or `python3 scripts/push_flatpage.py 2026 --cookies path/to/cookies.txt`) replaces the page's content and leaves every other field alone, so a login-only page stays login-only. It then re-reads the admin page and checks the content matches. The cookie jar comes from a logged-in admin session. Keep it out of the repo (`cookies*.txt` is gitignored).
 
 ## Minutes and working groups

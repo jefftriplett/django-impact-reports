@@ -288,6 +288,14 @@ def build(year):
     main = "\n".join(render_block(c, ctx) for c in tree.children if isinstance(c, Block))
     main = main.replace("<!--contents-->\n", contents(main))
     page = template.replace("{{main}}", main)
+    meta.setdefault("year", year)
+    # `wip: true` in the front matter adds the draft banner. Delete the line when the report is final.
+    if meta.pop("wip", False):
+        banner = (
+            '<div id="wip-banner" role="note" tabindex="0"><strong>DRAFT · WIP</strong>'
+            "<span> This report is a work in progress. Text, figures and photos can change before it is final.</span></div>\n"
+        )
+        page = page.replace("<main>", banner + "<main>", 1)
     for key, value in meta.items():
         page = page.replace("{{" + key + "}}", html.escape(str(value)))
     leftover = re.findall(r"\{\{\w+\}\}", page)
