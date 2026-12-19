@@ -716,7 +716,7 @@ And to the teams and working groups:
 - Accessibility team
 - AI team
 - Code of Conduct Working Group
-- DjangoCon Europe Support Working Group (later refocused as Events Support)
+- DjangoCon Europe Support Working Group
 - Events Support Working Group
 - Fellowship Working Group
 - Fundraising Working Group
