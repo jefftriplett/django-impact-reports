@@ -22,7 +22,7 @@ html{background-color:Canvas}
 .metrics{margin-bottom:1.5rem}.metrics .project-metric p{margin:0}.metric-number{display:block;font-family:var(--font-dtl-prokyon);font-size:2.25em;line-height:1.1;font-weight:700;margin-bottom:.25rem}
 .todo{border:3px dashed #b45309;background:#fef3c7;color:#451a03;padding:1rem 1.25rem;margin:1.5rem 0;border-radius:.5rem}.todo code{color:inherit}
 ul.grid{column-gap:2.5rem}
-.present .slide--cover>p.absolute.bottom-0{bottom:4.5rem}
+.slide--cover>p.absolute.bottom-0{bottom:4.5rem}
 .profile-initials{display:inline-flex;align-items:center;justify-content:center;width:80px;height:80px;border-radius:50%;background:#092e20;color:#fff;font-weight:700;flex:none}
 /* Present mode: the control bar's Present button (or P) starts from the slide in view. The URL keeps the slide (#present/<id>). */
 .present-only{display:none}
@@ -38,7 +38,7 @@ html.present footer{display:none}
 #present-controls :focus-visible{outline:3px solid #fff;outline-offset:1px}
 #present-controls select{max-width:16rem;background:rgba(255,255,255,.1)}
 #present-controls select option{color:#000;background:#fff}
-#present-controls [hidden]{display:none}
+#present-controls [hidden]{display:none}#present-controls kbd{font:inherit;font-size:.8em;padding:.1em .4em;margin-left:.3em;border:1px solid rgba(255,255,255,.5);border-radius:.25rem}
 #present-counter{padding:0 .4rem;font-variant-numeric:tabular-nums;white-space:nowrap}
 #present-controls .pc-on{display:none;align-items:center;gap:.25rem}
 html.present #present-controls .pc-on{display:flex}
@@ -79,7 +79,7 @@ html.present-blank #present-blank{display:block}
     </footer>
 <nav id="present-controls" aria-label="Presentation controls">
   <span class="pc-off">
-    <button type="button" data-act="start" title="Present from this slide (P)">▶ Present</button>
+    <button type="button" data-act="start" title="Present from this slide (P)">▶ Present <kbd>P</kbd></button>
     <button type="button" data-act="resume" hidden></button>
     <button type="button" data-act="palette" aria-label="⌘K: commands and slides" title="Commands and slides (K or ⌘K)">⌘K</button>
   </span>
@@ -91,7 +91,7 @@ html.present-blank #present-blank{display:block}
     <button type="button" data-act="next" aria-label="Next slide" title="Next slide (→)">▶</button>
     <button type="button" data-act="fullscreen" aria-label="Full screen" title="Full screen (F)">⛶</button>
     <button type="button" data-act="palette" aria-label="⌘K: commands and slides" title="Commands and slides (K or ⌘K)">⌘K</button>
-    <button type="button" data-act="exit" aria-label="Stop presenting" title="Stop presenting (Esc or P)">✕</button>
+    <button type="button" data-act="exit" title="Stop presenting (Esc or P)">✕ Exit</button>
   </span>
 </nav>
 <div id="present-blank" aria-hidden="true"></div>
@@ -374,10 +374,11 @@ html.present-blank #present-blank{display:block}
 
   // Keyboard shortcuts. Letters work whether or not you're presenting; slide keys work while presenting.
   let digits = '', digitTimer;
-  document.addEventListener('keydown', e => {
+  window.addEventListener('keydown', e => {
     if (palette.open) return;
     const t = e.target;
-    const typing = t.closest && t.closest('input, textarea, select, [contenteditable]');
+    // The slide menu is a <select>, but its options are numbered, so letter and arrow keys stay ours.
+    const typing = t.closest && t.closest('input, textarea, [contenteditable]');
     if ((e.metaKey || e.ctrlKey) && (e.key === 'k' || e.key === 'K')) { e.preventDefault(); openPalette(''); return; }
     if (e.metaKey || e.ctrlKey || e.altKey || typing) return;
     const k = e.key.length === 1 ? e.key.toLowerCase() : e.key;
@@ -409,7 +410,7 @@ html.present-blank #present-blank{display:block}
       Escape: () => { if (root.classList.contains('present-blank')) root.classList.remove('present-blank'); else if (!fsElement()) stop(); },
     };
     if (keys[k]) { e.preventDefault(); keys[k](); }
-  });
+  }, true);
 
   // Links inside the report (Contents, # anchors) move to their slide without leaving present mode.
   document.addEventListener('click', e => {
