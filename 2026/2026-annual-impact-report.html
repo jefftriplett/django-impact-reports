@@ -29,6 +29,8 @@ html{background-color:Canvas}
 .metrics{margin-bottom:1.5rem}.metrics .project-metric p{margin:0}.metric-number{display:block;font-family:var(--font-dtl-prokyon);font-size:2.25em;line-height:1.1;font-weight:700;margin-bottom:.25rem}
 .todo{border:3px dashed #b45309;background:#fef3c7;color:#451a03;padding:1rem 1.25rem;margin:1.5rem 0;border-radius:.5rem}.todo code{color:inherit}
 ul.grid{column-gap:2.5rem}
+.present main>.slide>:last-child,.present main>.slide>:last-child>li:last-child{margin-bottom:0}.present .slide--2col>div:has(>img.bg){position:relative;overflow:hidden}.present .slide--2col>div>img.bg{position:absolute;inset:0}
+.slide--people:not(.slide--2col),.slide--people.slide--2col>div:first-child{display:flex;flex-direction:column;justify-content:center}.slide--people .profile{gap:1rem;font-size:1.15em}.slide--people .profile img,.slide--people .profile-initials{width:7rem;height:7rem;flex:none}.slide--people .profile-initials{font-size:1.6rem}
 #wip-banner{position:fixed;top:.75rem;right:.75rem;z-index:30;max-width:min(26rem,calc(100vw - 1.5rem));background:#fef3c7;color:#451a03;border:2px dashed #b45309;border-radius:.5rem;padding:.35rem .7rem;font:600 .9rem/1.35 system-ui,sans-serif;letter-spacing:.04em;box-shadow:0 2px 8px rgba(0,0,0,.2);cursor:help}#wip-banner span{display:none;font-weight:400;letter-spacing:0}#wip-banner:hover span,#wip-banner:focus span{display:inline}
 @media print{#wip-banner{box-shadow:none}#wip-banner span{display:inline}}
 @media (max-width:640px){#wip-banner{top:.4rem;right:.4rem;padding:.15rem .45rem;font-size:.7rem}}
@@ -118,7 +120,9 @@ html.present-blank #present-blank{display:block}
 <li><a href="#highlights">2026 highlights</a></li>
 <li><a href="#executive-director">Our first Executive Director</a></li>
 <li class="toc-group"><a href="#plans-and-vision">Governance</a></li>
+<li><a href="#board-members">Meet the 2026 DSF Board</a></li>
 <li><a href="#board-statement">The DSF Board in 2026</a></li>
+<li><a href="#steering-council-members">Meet the 6.x Steering Council</a></li>
 <li><a href="#steering-council">6.x Steering Council in 2026</a></li>
 <li class="toc-group"><a href="#our-people">Our people</a></li>
 <li><a href="#fellows-highlights">Django Fellows highlights</a></li>
@@ -141,7 +145,7 @@ html.present-blank #present-blank{display:block}
 <h2 id="about-heading">About the Django Software Foundation</h2>
 <p>The Django Software Foundation (DSF) is a community-centered <a href="https://en.wikipedia.org/wiki/501(c)(3)_organization">501(c)(3) non-profit organization</a> dedicated to supporting, promoting, protecting, and advancing the Django Web Framework. <br> We invest deeply in Django's growth and sustainability, empowering developers worldwide to build robust, accessible, and inclusive web applications.</p>
 <p><strong>We proudly welcome everyone</strong>, of every background, identity, and ability, to participate in and shape the future of Django. Our commitment to inclusivity is clearly articulated in our <a href="https://www.djangoproject.com/diversity/">diversity statement</a>.</p>
-<p class="mt-[5vh]">This 2026 Annual Impact Report shares highlights ✨, community-driven achievements 💯, financial transparency 🔎, and impactful stories 🌟 celebrating our vibrant global community.</p>
+<p class="mt-[5vh]">This 2026 Annual Impact Report shares highlights, community-driven achievements, financial transparency, and impactful stories celebrating our vibrant global community.</p>
 </div>
 <div class="bg-official-green text-official-white bg-stickers bg-cover bg-center bg-no-repeat">
 <div class="mt-[5vh]">
@@ -285,24 +289,11 @@ html.present-blank #present-blank{display:block}
 <h2 id="plans-and-vision-heading">Governance</h2>
 </section>
 
-<section class="slide" id="board-statement" aria-labelledby="board-statement-heading">
-<a href="#board-statement" aria-describedby="board-statement-heading" class="anchor" aria-label="Anchor">#</a>
-<h3 id="board-statement-heading">The DSF Board in 2026</h3>
-<p>The <a href="https://www.djangoproject.com/foundation/#board">board</a> meets monthly and publishes its <a href="https://github.com/django/dsf-minutes">minutes</a>. Over the year it:</p>
-<ul>
-<li>Hired the DSF’s <strong>first Executive Director</strong>. It <a href="https://www.djangoproject.com/weblog/2026/jun/17/announcing-the-search-for-a-dsf-executive-director/">announced the search</a> in June with $47,500 pledged by six agencies, published the <a href="https://www.djangoproject.com/weblog/2026/aug/06/call-for-applicants-for-a-django-executive-directo/">call for applicants</a> in August, interviewed candidates weekly through the fall, and <a href="https://www.djangoproject.com/weblog/2026/dec/01/welcome-our-executive-director/">welcomed Paola Ferrario</a> in December.</li>
-<li>Raised the <a href="https://www.djangoproject.com/weblog/2026/jun/10/dsf-2026-fundraising-goals/">fundraising goal</a> to $500,000, launched a new sponsor page, and signed Oracle as a Platinum sponsor.</li>
-<li>Adopted <a href="https://www.djangoproject.com/weblog/2026/apr/15/contributor-covenant-adoption/">Contributor Covenant 3</a> as the Code of Conduct, and let the Code of Conduct Working Group act as an escalation point for affiliated programs such as Djangonaut Space.</li>
-<li>Approved charters for the <strong>Triage and Review, Operations, Releasers, and Mergers</strong> teams, the <strong>Security Team</strong>, and the <strong>Google Summer of Code</strong> working group, and gave the Online Community Working Group ownership of the Django Discord.</li>
-<li>Backed <a href="https://www.djangoproject.com/weblog/2026/sep/22/new-technical-governance-approved/">DEP 19, the new technical governance</a>, and worked with the Steering Council to make the Contributor License Agreement optional.</li>
-<li>Amended the bylaws to <a href="https://www.djangoproject.com/weblog/2026/sep/18/proposed-change-to-dsf-voting-membership/">define Voting Members</a>.</li>
-<li>Adopted a <strong>Fellow Sabbatical Policy</strong>.</li>
-<li>Renewed the <strong>DJANGO trademark</strong> for ten years.</li>
-<li>Approved 14 event grants and a <strong>$15,000, three-year grant</strong> to Djangonaut Space, and chose <a href="https://www.djangoproject.com/weblog/2026/sep/15/djangocon-europe-2027-is-heading-to-innsbruck/">Innsbruck for DjangoCon Europe 2027</a>.</li>
-</ul>
+<section class="slide slide--people" id="board-members" aria-labelledby="board-members-heading">
+<a href="#board-members" aria-describedby="board-members-heading" class="anchor" aria-label="Anchor">#</a>
+<h3 id="board-members-heading">Meet the <a href="https://www.djangoproject.com/weblog/2025/dec/18/introducing-the-2026-dsf-board/">2026 DSF Board</a></h3>
 <!-- TODO: Ryan's and Priya's photos are their GitHub avatars; host them on media.djangoproject.com like the others. Add a photo of Paola. -->
-<h4 class="mt-[5vh]">Meet the <a href="https://www.djangoproject.com/weblog/2025/dec/18/introducing-the-2026-dsf-board/">2026 DSF Board</a></h4>
-<div class="mt-[5vh] grid md:grid-cols-2 xl:grid-cols-3 gap-8">
+<div class="mt-[5vh] grid sm:grid-cols-2 lg:grid-cols-3 gap-8">
 <div class="profile"><img width="80" height="80" loading="lazy" src="https://media.djangoproject.com/blog/images/2025/06/jeff_triplett_linkedin.jpg" alt="Jeff"><p>Jeff Triplett <br><strong>President</strong></p></div>
 <div class="profile"><img width="80" height="80" loading="lazy" src="https://media.djangoproject.com/blog/images/2025/06/abigail_afi_gbadago_linkedin.jpg" alt="Abigail"><p>Abigail Afi Gbadago <br><strong>Vice President</strong></p></div>
 <div class="profile"><img width="80" height="80" loading="lazy" src="https://avatars.githubusercontent.com/u/9857779?v=4" alt="Ryan"><p>Ryan Cheley <br><strong>Treasurer</strong></p></div>
@@ -312,6 +303,35 @@ html.present-blank #present-blank{display:block}
 <div class="profile"><img width="80" height="80" loading="lazy" src="https://media.djangoproject.com/blog/images/2025/06/tom_carrick_linkedin.jpg" alt="Tom"><p>Tom Carrick <br><strong>Board Member</strong></p></div>
 <div class="profile"><span class="profile-initials" aria-hidden="true">PF</span><p><em>Staff</em> <br>Paola Ferrario <br><strong>Executive Director</strong></p></div>
 <div class="profile"><img width="80" height="80" loading="lazy" src="https://media.djangoproject.com/blog/images/2025/06/catherine_holmes_linkedin.jpg" alt="Catherine"><p><em>Staff</em> <br>Catherine Holmes <br><strong>Assistant to the Treasurer</strong></p></div>
+</div>
+</section>
+
+<section class="slide" id="board-statement" aria-labelledby="board-statement-heading">
+<a href="#board-statement" aria-describedby="board-statement-heading" class="anchor" aria-label="Anchor">#</a>
+<h3 id="board-statement-heading">The DSF Board in 2026</h3>
+<p>The <a href="https://www.djangoproject.com/foundation/#board">board</a> meets monthly and publishes its <a href="https://github.com/django/dsf-minutes">minutes</a>. Over the year it:</p>
+<ul>
+<li>Hired the DSF’s <strong>first Executive Director</strong>. It <a href="https://www.djangoproject.com/weblog/2026/jun/17/announcing-the-search-for-a-dsf-executive-director/">announced the search</a> in June with $47,500 pledged by six agencies, published the <a href="https://www.djangoproject.com/weblog/2026/aug/06/call-for-applicants-for-a-django-executive-directo/">call for applicants</a> in August, and <a href="https://www.djangoproject.com/weblog/2026/dec/01/welcome-our-executive-director/">welcomed Paola Ferrario</a> in December.</li>
+<li>Raised the <a href="https://www.djangoproject.com/weblog/2026/jun/10/dsf-2026-fundraising-goals/">fundraising goal</a> to $500,000, launched a new sponsor page, and signed Oracle as a Platinum sponsor.</li>
+<li>Adopted <a href="https://www.djangoproject.com/weblog/2026/apr/15/contributor-covenant-adoption/">Contributor Covenant 3</a> as the Code of Conduct, and let the Code of Conduct Working Group act as an escalation point for affiliated programs such as Djangonaut Space.</li>
+<li>Approved charters for the <strong>Triage and Review, Operations, Releasers, and Mergers</strong> teams, the <strong>Security Team</strong>, and the <strong>Google Summer of Code</strong> working group, and gave the Online Community Working Group ownership of the Django Discord.</li>
+<li>Backed <a href="https://www.djangoproject.com/weblog/2026/sep/22/new-technical-governance-approved/">DEP 19, the new technical governance</a>, and worked with the Steering Council to make the Contributor License Agreement optional.</li>
+<li>Amended the bylaws to <a href="https://www.djangoproject.com/weblog/2026/sep/18/proposed-change-to-dsf-voting-membership/">define Voting Members</a>.</li>
+<li>Adopted a <strong>Fellow Sabbatical Policy</strong>.</li>
+<li>Renewed the <strong>DJANGO trademark</strong> for ten years.</li>
+<li>Approved 14 event grants and a <strong>$15,000, three-year grant</strong> to Djangonaut Space, and chose <a href="https://www.djangoproject.com/weblog/2026/sep/15/djangocon-europe-2027-is-heading-to-innsbruck/">Innsbruck for DjangoCon Europe 2027</a>.</li>
+</ul>
+</section>
+
+<section class="slide slide--people" id="steering-council-members" aria-labelledby="steering-council-members-heading">
+<a href="#steering-council-members" aria-describedby="steering-council-members-heading" class="anchor" aria-label="Anchor">#</a>
+<h3 id="steering-council-members-heading">Meet the 6.x Steering Council</h3>
+<div class="mt-[5vh] grid sm:grid-cols-2 lg:grid-cols-3 gap-8">
+<div class="profile"><img width="80" height="80" loading="lazy" src="https://media.djangoproject.com/blog/images/2025/06/frank_wiles_headshot-300.jpg" alt="Frank"><p>Frank Wiles <br><strong>Steering Council</strong></p></div>
+<div class="profile"><img width="80" height="80" loading="lazy" src="https://media.djangoproject.com/blog/images/2025/06/carlton_gibson_github.jpg" alt="Carlton"><p>Carlton Gibson <br><strong>Steering Council</strong></p></div>
+<div class="profile"><img width="80" height="80" loading="lazy" src="https://media.djangoproject.com/blog/images/2025/06/tim_schilling_bluesky.jpg" alt="Tim"><p>Tim Schilling <br><strong>Steering Council</strong></p></div>
+<div class="profile"><img width="80" height="80" loading="lazy" src="https://media.djangoproject.com/blog/images/2025/06/emma_delescolle_mastodon.jpg" alt="Emma"><p>Emma Delescolle <br><strong>Steering Council</strong></p></div>
+<div class="profile"><img width="80" height="80" loading="lazy" src="https://media.djangoproject.com/blog/images/2025/06/lily-acorn-github.jpg" alt="Lily"><p>Lily Foote <br><strong>Steering Council</strong></p></div>
 </div>
 </section>
 
@@ -327,13 +347,6 @@ html.present-blank #present-blank{display:block}
 <li>Tracked unmaintained dependencies, including memcached clients and sqlparse.</li>
 <li>Ran <a href="https://www.djangoproject.com/weblog/2026/may/05/gsoc-2026-django-contributors/">Google Summer of Code 2026</a> with four projects chosen from more than 200 proposals: an experimental API framework for Django core, table-valued expressions in the ORM, dark mode for the issue tracker, and Playwright for integration tests. It also began collecting <a href="https://www.djangoproject.com/weblog/2026/dec/03/gsoc-2027-call-for-mentors-and-projects/">ideas for 2027</a>.</li>
 </ul>
-<div class="mt-[5vh] grid sm:grid-cols-2 lg:grid-cols-3 gap-8">
-<div class="profile"><img width="80" height="80" loading="lazy" src="https://media.djangoproject.com/blog/images/2025/06/frank_wiles_headshot-300.jpg" alt="Frank"><p>Frank Wiles <br><strong>Steering Council</strong></p></div>
-<div class="profile"><img width="80" height="80" loading="lazy" src="https://media.djangoproject.com/blog/images/2025/06/carlton_gibson_github.jpg" alt="Carlton"><p>Carlton Gibson <br><strong>Steering Council</strong></p></div>
-<div class="profile"><img width="80" height="80" loading="lazy" src="https://media.djangoproject.com/blog/images/2025/06/tim_schilling_bluesky.jpg" alt="Tim"><p>Tim Schilling <br><strong>Steering Council</strong></p></div>
-<div class="profile"><img width="80" height="80" loading="lazy" src="https://media.djangoproject.com/blog/images/2025/06/emma_delescolle_mastodon.jpg" alt="Emma"><p>Emma Delescolle <br><strong>Steering Council</strong></p></div>
-<div class="profile"><img width="80" height="80" loading="lazy" src="https://media.djangoproject.com/blog/images/2025/06/lily-acorn-github.jpg" alt="Lily"><p>Lily Foote <br><strong>Steering Council</strong></p></div>
-</div>
 </section>
 
 <section class="slide slide--cover justify-center text-center" id="our-people" aria-labelledby="our-people-heading">

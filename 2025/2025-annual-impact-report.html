@@ -29,6 +29,8 @@ html{background-color:Canvas}
 .metrics{margin-bottom:1.5rem}.metrics .project-metric p{margin:0}.metric-number{display:block;font-family:var(--font-dtl-prokyon);font-size:2.25em;line-height:1.1;font-weight:700;margin-bottom:.25rem}
 .todo{border:3px dashed #b45309;background:#fef3c7;color:#451a03;padding:1rem 1.25rem;margin:1.5rem 0;border-radius:.5rem}.todo code{color:inherit}
 ul.grid{column-gap:2.5rem}
+.present main>.slide>:last-child,.present main>.slide>:last-child>li:last-child{margin-bottom:0}.present .slide--2col>div:has(>img.bg){position:relative;overflow:hidden}.present .slide--2col>div>img.bg{position:absolute;inset:0}
+.slide--people:not(.slide--2col),.slide--people.slide--2col>div:first-child{display:flex;flex-direction:column;justify-content:center}.slide--people .profile{gap:1rem;font-size:1.15em}.slide--people .profile img,.slide--people .profile-initials{width:7rem;height:7rem;flex:none}.slide--people .profile-initials{font-size:1.6rem}
 #wip-banner{position:fixed;top:.75rem;right:.75rem;z-index:30;max-width:min(26rem,calc(100vw - 1.5rem));background:#fef3c7;color:#451a03;border:2px dashed #b45309;border-radius:.5rem;padding:.35rem .7rem;font:600 .9rem/1.35 system-ui,sans-serif;letter-spacing:.04em;box-shadow:0 2px 8px rgba(0,0,0,.2);cursor:help}#wip-banner span{display:none;font-weight:400;letter-spacing:0}#wip-banner:hover span,#wip-banner:focus span{display:inline}
 @media print{#wip-banner{box-shadow:none}#wip-banner span{display:inline}}
 @media (max-width:640px){#wip-banner{top:.4rem;right:.4rem;padding:.15rem .45rem;font-size:.7rem}}
@@ -118,7 +120,9 @@ html.present-blank #present-blank{display:block}
 <li><a href="#highlights">2025 highlights</a></li>
 <li><a href="#django-on-the-med">Django on the Med: our first sprints event</a></li>
 <li class="toc-group"><a href="#plans-and-vision">Governance</a></li>
+<li><a href="#board-members">Meet the 2025 DSF Board</a></li>
 <li><a href="#board-statement">The DSF Board in 2025</a></li>
+<li><a href="#steering-council-members">Meet the 6.x Steering Council</a></li>
 <li><a href="#steering-council">6.x Steering Council in 2025</a></li>
 <li class="toc-group"><a href="#our-people">Our people</a></li>
 <li><a href="#fellows-highlights">Django Fellows highlights</a></li>
@@ -287,8 +291,27 @@ html.present-blank #present-blank{display:block}
 <h2 id="plans-and-vision-heading">Governance</h2>
 </section>
 
-<section class="slide slide--2col slide--2col-wide" id="board-statement" aria-labelledby="board-statement-heading">
+<section class="slide slide--people slide--2col slide--2col-wide" id="board-members" aria-labelledby="board-members-heading">
 <div>
+<a href="#board-members" aria-describedby="board-members-heading" class="anchor" aria-label="Anchor">#</a>
+<h3 id="board-members-heading">Meet the 2025 DSF Board</h3>
+<div class="mt-[5vh] grid sm:grid-cols-2 gap-8">
+<div class="profile"><img width="80" height="80" loading="lazy" src="https://media.djangoproject.com/blog/images/2025/06/thibaud-heart-web.jpg" alt="Thibaud"><p>Thibaud Colas <br><strong>President</strong></p></div>
+<div class="profile"><img width="80" height="80" loading="lazy" src="https://media.djangoproject.com/blog/images/2025/06/sarah_abderemane_linkedin.jpg" alt="Sarah"><p>Sarah Abderemane <br><strong>Vice President</strong></p></div>
+<div class="profile"><img width="80" height="80" loading="lazy" src="https://media.djangoproject.com/blog/images/2025/06/tom_carrick_linkedin.jpg" alt="Tom"><p>Tom Carrick <br><strong>Secretary</strong></p></div>
+<div class="profile"><img width="80" height="80" loading="lazy" src="https://media.djangoproject.com/blog/images/2025/06/jacob_kaplan-moss_github.jpg" alt="Jacob"><p>Jacob Kaplan-Moss <br><strong>Treasurer</strong></p></div>
+<div class="profile"><img width="80" height="80" loading="lazy" src="https://media.djangoproject.com/blog/images/2025/06/abigail_afi_gbadago_linkedin.jpg" alt="Abigail"><p>Abigail Afi Gbadago <br><strong>Board Member</strong></p></div>
+<div class="profile"><img width="80" height="80" loading="lazy" src="https://media.djangoproject.com/blog/images/2025/06/jeff_triplett_linkedin.jpg" alt="Jeff"><p>Jeff Triplett <br><strong>Board Member</strong></p></div>
+<div class="profile"><img width="80" height="80" loading="lazy" src="https://media.djangoproject.com/blog/images/2025/06/paolo_melchiorre_linkedin.jpg" alt="Paolo"><p>Paolo Melchiorre <br><strong>Board Member</strong></p></div>
+<div class="profile"><img width="80" height="80" loading="lazy" src="https://media.djangoproject.com/blog/images/2025/06/catherine_holmes_linkedin.jpg" alt="Catherine"><p><em>With support from</em> <br>Catherine Holmes <br><strong>Assistant</strong></p></div>
+</div>
+</div>
+<div class="p-0!">
+<img alt="Laptop with stickers for DjangoCon US 2024, DjangoCon Europe 2024, Django London, Djangonaut Space, Django Girls" class="bg light:mix-blend-multiply" height="1024" loading="lazy" src="https://media.djangoproject.com/blog/images/2025/06/laptop-conference-stickers-vertical.webp" width="350"/>
+</div>
+</section>
+
+<section class="slide" id="board-statement" aria-labelledby="board-statement-heading">
 <a href="#board-statement" aria-describedby="board-statement-heading" class="anchor" aria-label="Anchor">#</a>
 <h3 id="board-statement-heading">The DSF Board in 2025</h3>
 <p>The <a href="https://www.djangoproject.com/foundation/#board">board</a> meets monthly and publishes its <a href="https://github.com/django/dsf-minutes">minutes</a>. Over the year it:</p>
@@ -303,19 +326,17 @@ html.present-blank #present-blank{display:block}
 <li>Planned the <strong>Executive Director</strong> role with an ad hoc committee, and paused it until the Fellow hire was done.</li>
 <li>Moved its own minutes to <a href="https://github.com/django/dsf-minutes">Markdown on GitHub</a>, and ran the <a href="https://www.djangoproject.com/weblog/2025/nov/28/2026-dsf-board-election-results/">2026 board election</a>: 19 candidates for 3 seats.</li>
 </ul>
-<div class="mt-[5vh] grid md:grid-cols-2 xl:grid-cols-3 gap-8">
-<div class="profile"><img width="80" height="80" loading="lazy" src="https://media.djangoproject.com/blog/images/2025/06/thibaud-heart-web.jpg" alt="Thibaud"><p>Thibaud Colas <br><strong>President</strong></p></div>
-<div class="profile"><img width="80" height="80" loading="lazy" src="https://media.djangoproject.com/blog/images/2025/06/sarah_abderemane_linkedin.jpg" alt="Sarah"><p>Sarah Abderemane <br><strong>Vice President</strong></p></div>
-<div class="profile"><img width="80" height="80" loading="lazy" src="https://media.djangoproject.com/blog/images/2025/06/tom_carrick_linkedin.jpg" alt="Tom"><p>Tom Carrick <br><strong>Secretary</strong></p></div>
-<div class="profile"><img width="80" height="80" loading="lazy" src="https://media.djangoproject.com/blog/images/2025/06/jacob_kaplan-moss_github.jpg" alt="Jacob"><p>Jacob Kaplan-Moss <br><strong>Treasurer</strong></p></div>
-<div class="profile"><img width="80" height="80" loading="lazy" src="https://media.djangoproject.com/blog/images/2025/06/abigail_afi_gbadago_linkedin.jpg" alt="Abigail"><p>Abigail Afi Gbadago <br><strong>Board Member</strong></p></div>
-<div class="profile"><img width="80" height="80" loading="lazy" src="https://media.djangoproject.com/blog/images/2025/06/jeff_triplett_linkedin.jpg" alt="Jeff"><p>Jeff Triplett <br><strong>Board Member</strong></p></div>
-<div class="profile"><img width="80" height="80" loading="lazy" src="https://media.djangoproject.com/blog/images/2025/06/paolo_melchiorre_linkedin.jpg" alt="Paolo"><p>Paolo Melchiorre <br><strong>Board Member</strong></p></div>
-<div class="profile"><img width="80" height="80" loading="lazy" src="https://media.djangoproject.com/blog/images/2025/06/catherine_holmes_linkedin.jpg" alt="Catherine"><p><em>With support from</em> <br>Catherine Holmes <br><strong>Assistant</strong></p></div>
-</div>
-</div>
-<div class="p-0!">
-<img alt="Laptop with stickers for DjangoCon US 2024, DjangoCon Europe 2024, Django London, Djangonaut Space, Django Girls" class="bg light:mix-blend-multiply" height="1024" loading="lazy" src="https://media.djangoproject.com/blog/images/2025/06/laptop-conference-stickers-vertical.webp" width="350"/>
+</section>
+
+<section class="slide slide--people" id="steering-council-members" aria-labelledby="steering-council-members-heading">
+<a href="#steering-council-members" aria-describedby="steering-council-members-heading" class="anchor" aria-label="Anchor">#</a>
+<h3 id="steering-council-members-heading">Meet the 6.x Steering Council</h3>
+<div class="mt-[5vh] grid sm:grid-cols-2 lg:grid-cols-3 gap-8">
+<div class="profile"><img width="80" height="80" loading="lazy" src="https://media.djangoproject.com/blog/images/2025/06/frank_wiles_headshot-300.jpg" alt="Frank"><p>Frank Wiles</p></div>
+<div class="profile"><img width="80" height="80" loading="lazy" src="https://media.djangoproject.com/blog/images/2025/06/carlton_gibson_github.jpg" alt="Carlton"><p>Carlton Gibson</p></div>
+<div class="profile"><img width="80" height="80" loading="lazy" src="https://media.djangoproject.com/blog/images/2025/06/tim_schilling_bluesky.jpg" alt="Tim"><p>Tim Schilling</p></div>
+<div class="profile"><img width="80" height="80" loading="lazy" src="https://media.djangoproject.com/blog/images/2025/06/emma_delescolle_mastodon.jpg" alt="Emma"><p>Emma Delescolle</p></div>
+<div class="profile"><img width="80" height="80" loading="lazy" src="https://media.djangoproject.com/blog/images/2025/06/lily-acorn-github.jpg" alt="Lily"><p>Lily Foote</p></div>
 </div>
 </section>
 
@@ -333,13 +354,6 @@ html.present-blank #present-blank{display:block}
 <li>Started rewriting DEP 10, Django’s technical governance document, in plainer language with a smaller scope, and shared the draft with the board for early review.</li>
 <li>Ran a roadmapping session at Django on the Med.</li>
 </ul>
-<div class="mt-[5vh] grid sm:grid-cols-2 lg:grid-cols-3 gap-8">
-<div class="profile"><img width="80" height="80" loading="lazy" src="https://media.djangoproject.com/blog/images/2025/06/frank_wiles_headshot-300.jpg" alt="Frank"><p>Frank Wiles</p></div>
-<div class="profile"><img width="80" height="80" loading="lazy" src="https://media.djangoproject.com/blog/images/2025/06/carlton_gibson_github.jpg" alt="Carlton"><p>Carlton Gibson</p></div>
-<div class="profile"><img width="80" height="80" loading="lazy" src="https://media.djangoproject.com/blog/images/2025/06/tim_schilling_bluesky.jpg" alt="Tim"><p>Tim Schilling</p></div>
-<div class="profile"><img width="80" height="80" loading="lazy" src="https://media.djangoproject.com/blog/images/2025/06/emma_delescolle_mastodon.jpg" alt="Emma"><p>Emma Delescolle</p></div>
-<div class="profile"><img width="80" height="80" loading="lazy" src="https://media.djangoproject.com/blog/images/2025/06/lily-acorn-github.jpg" alt="Lily"><p>Lily Foote</p></div>
-</div>
 </section>
 
 <section class="slide slide--cover justify-center text-center" id="our-people" aria-labelledby="our-people-heading">
@@ -570,7 +584,7 @@ html.present-blank #present-blank{display:block}
 <a href="#fundraising-plans" aria-describedby="fundraising-plans-heading" class="anchor" aria-label="Anchor">#</a>
 <h3 id="fundraising-plans-heading">Fundraising call to action</h3>
 <p>In 2025, we set a fundraising goal of <strong>$300,000</strong>, and thanks to your generosity, we met it! 🌈 Those contributions, big or small, directly power Django’s continued success.</p>
-<p>For 2026 we raised the goal to <strong>$500,000</strong>. The increase pays for the DSF’s first Executive Director, who joined in December 2026, as well as the three Fellows and our grants to community events.</p>
+<p>Your support keeps paying for our three Fellows and our grants to community events, and it helps us plan for the DSF’s first Executive Director.</p>
 <h4 class="mt-[5vh]">Ways to give</h4>
 <ul>
 <li><strong>Donate</strong> — one-time or recurring (monthly, quarterly, yearly) at <a href="https://www.djangoproject.com/fundraising/">djangoproject.com/fundraising</a></li>
