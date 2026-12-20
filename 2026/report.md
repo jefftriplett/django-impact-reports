@@ -172,7 +172,7 @@ Release counts are from [Django’s release history on PyPI](https://pypi.org/pr
 
 The board had talked about hiring an Executive Director for years. In June 2026 we announced the search, backed by $47,500 in pledges from six Django consulting agencies: Caktus Group, Lincoln Loop, Six Feet Up, Cuttlesoft, OddBird, and Two Rock.
 
-Deb Nicholson of the PSF met with us to share how the PSF set up its own role. We published the call for applicants on August 6, extended the deadline, and met weekly through the fall to interview candidates.
+Members of the board met with the PSF, the Rails Foundation, and other foundations as we explored what the role does and should do. We published the call for applicants on August 6 and met weekly through the fall to interview candidates, with a panel that included our Django Fellows and our Board Assistant.
 
 [Paola Ferrario joined in December](https://www.djangoproject.com/weblog/2026/dec/01/welcome-our-executive-director/) as the DSF’s first Executive Director.
 
@@ -210,7 +210,7 @@ Deb Nicholson of the PSF met with us to share how the PSF set up its own role. W
 - ![Paolo](https://media.djangoproject.com/blog/images/2025/06/paolo_melchiorre_linkedin.jpg) Paolo Melchiorre / **Board Member**
 - ![Tom](https://media.djangoproject.com/blog/images/2025/06/tom_carrick_linkedin.jpg) Tom Carrick / **Board Member**
 - (PF) *Staff* / Paola Ferrario / **Executive Director**
-- ![Catherine](https://media.djangoproject.com/blog/images/2025/06/catherine_holmes_linkedin.jpg) *Staff* / Catherine Holmes / **Assistant to the Treasurer**
+- ![Catherine](https://media.djangoproject.com/blog/images/2025/06/catherine_holmes_linkedin.jpg) *Staff* / Catherine Holmes / **Board Assistant**
 ::::
 
 :::
