@@ -270,6 +270,35 @@ def contents(main):
     )
 
 
+def divider_lists(main):
+    """Add a slide--divider class and a list of the slides in its section to each divider (themed reports only)."""
+    sections = list(re.finditer(r'<section class="([^"]*)" id="([^"]+)"[^>]*>(.*?)</section>', main, re.S))
+    lists, current = {}, None
+    for m in sections:
+        classes, ident, body = m.groups()
+        if "slide--cover" in classes:
+            current = lists.setdefault(ident, [])
+        elif current is not None and ident != "contents" and not ident.startswith("member-"):
+            heading = re.search(r"<h[23][^>]*>(.*?)</h[23]>", body, re.S)
+            if heading:
+                title = re.sub(r"<[^>]+>", "", heading.group(1)).strip()
+                current.append(f'<li><a href="#{ident}">{title}</a></li>')
+
+    def apply(m):
+        classes, ident, body = m.groups()
+        if ident not in lists:
+            return m.group(0)
+        items = "".join(lists[ident])
+        out = m.group(0).replace(f'class="{classes}"', f'class="{classes} slide--divider"', 1)
+        return out.replace("</section>", f'<ul class="divider-list">{items}</ul>\n</section>', 1) if items else out
+
+    return re.sub(r'<section class="([^"]*)" id="([^"]+)"[^>]*>(.*?)</section>', apply, main, flags=re.S)
+
+
+# Reports from before this repo. They are on djangoproject.com but have no year folder here.
+OLDER_REPORTS = ["2013"]
+
+
 def build(year):
     if int(year) <= 2024:
         sys.exit("2024 and earlier are published as-is and are never rebuilt. See 2024/published.md.")
@@ -287,8 +316,24 @@ def build(year):
     ctx = {"title": meta["title"], "cover": cover}
     main = "\n".join(render_block(c, ctx) for c in tree.children if isinstance(c, Block))
     main = main.replace("<!--contents-->\n", contents(main))
+    # `theme: <name>` in the front matter adds a theme-<name> class to <html> for the CSS in the template.
+    theme = meta.pop("theme", None)
+    if theme:
+        main = divider_lists(main)
     page = template.replace("{{main}}", main)
+    if theme:
+        page = page.replace('<html lang="en">', f'<html lang="en" class="theme-{theme}">', 1)
     meta.setdefault("year", year)
+    # Link every earlier report, newest first: each year folder before this one, plus the
+    # reports that have no folder here (the list on https://www.djangoproject.com/foundation/records/).
+    past = {y: f"{y} Annual Report" for y in OLDER_REPORTS}
+    past |= {p.name: f"{p.name} Annual Impact Report" for p in ROOT.iterdir() if p.is_dir() and p.name.isdigit()}
+    links = ", ".join(
+        f'<a href="https://www.djangoproject.com/foundation/reports/{y}/">{name}</a>'
+        for y, name in sorted(past.items(), reverse=True)
+        if int(y) < int(year)
+    )
+    page = page.replace("{{past_reports}}", f'<p class="past-reports">Past reports: {links}</p>\n' if links else "")
     # `wip: true` in the front matter adds the draft banner. Delete the line when the report is final.
     if meta.pop("wip", False):
         banner = (

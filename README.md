@@ -45,6 +45,10 @@ The pages are flatpages on djangoproject.com, login-only until the board publish
 
 While a report is a draft, its front matter has `wip: true`. The build then adds a fixed DRAFT · WIP label to every slide, in page view, present mode and print. Delete the `wip` line and rebuild when the board finalizes the report.
 
+The footer of each report links every earlier report, newest first. The build finds each year folder before the report year, and the reports in `OLDER_REPORTS` in `scripts/build_report.py` (2013, which has no folder here). A new year needs no edit. The links come from the Reports list on https://www.djangoproject.com/foundation/records/. When a report goes live, add it to that list too.
+
+`theme: "2026"` in the front matter adds `class="theme-2026"` to `<html>`. The `.theme-2026` CSS block before `</head>` in `template/template.html` styles that report only: Django greens, one paper colour for content slides, full-green dividers that list the slides in their section, and a left-aligned cover. A report with no `theme` key keeps the original design, so 2025 does not change. For a new year, copy the block with a new class name, or reuse `theme: "2026"`.
+
 Each built page starts with an HTML comment that links this repo and the year's `report.md`, and warns that the next push replaces admin edits. Editors see it in the admin text box; readers don't see it on the page. Before a push, compare the live page with the last pushed build, and copy any admin edits into `report.md` first.
 
 `just push 2026 path/to/cookies.txt` (or `python3 scripts/push_flatpage.py 2026 --cookies path/to/cookies.txt`) replaces the page's content and leaves every other field alone, so a login-only page stays login-only. It then re-reads the admin page and checks the content matches. The cookie jar comes from a logged-in admin session. Keep it out of the repo (`cookies*.txt` is gitignored).

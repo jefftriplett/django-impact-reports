@@ -6,7 +6,7 @@
   This page is built from 2026/report.md. Make updates there, or tell Jeff about them.
   The next push from the repo replaces edits made here in the admin.
 -->
-<html lang="en">
+<html lang="en" class="theme-2026">
 <head>
 <title>2026 Annual Impact Report | Django Software Foundation</title>
 <meta id="theme" name="color-scheme" content="light">
@@ -43,7 +43,7 @@ html.present main>.slide{height:100dvh;min-height:100dvh;overflow-y:auto;scroll-
 html.present .present-only{display:flex}.present .present-only.slide--2col{display:grid}
 html.present #highlights,.present .present-split{display:none}
 html.present footer{display:none}
-.present-only .present-quarter ul{font-size:1.15em}.present-quarter ul:has(>li:nth-child(11)){columns:2;column-gap:3rem;font-size:1em}.present-quarter ul:has(>li:nth-child(11))>li{break-inside:avoid}hr.present-break{display:none}.present main>.slide .mt-\[5vh\]{margin-top:2vh}.present .grid>div>ul>li{margin-block:.1em}
+.present-only .present-quarter ul{font-size:1.15em}.present-quarter ul:has(>li:nth-child(11)){columns:2;column-gap:3rem;font-size:1em}.present-quarter ul:has(>li:nth-child(11))>li{break-inside:avoid}hr.present-break{display:none}body>footer:has(>.past-reports){flex-direction:column;align-items:flex-start}.present main>.slide .mt-\[5vh\]{margin-top:2vh}.present .grid>div>ul>li{margin-block:.1em}
 #present-controls{position:fixed;right:1rem;bottom:1rem;z-index:20;display:flex;align-items:center;gap:.25rem;padding:.3rem;border-radius:.6rem;background:#092e20;color:#fff;font:600 .95rem/1 system-ui,sans-serif;box-shadow:0 2px 10px rgba(0,0,0,.3);transition:opacity .3s}
 #present-controls button,#present-controls select{font:inherit;color:inherit;background:transparent;border:0;border-radius:.4rem;padding:.45rem .65rem;cursor:pointer;min-height:2.25rem}
 #present-controls button:hover,#present-controls select:hover{background:rgba(255,255,255,.15)}
@@ -81,6 +81,40 @@ html.present-blank #present-blank{display:block}
   #present-controls,#present-palette,#present-blank,.anchor,.present-link{display:none!important}
   a{text-decoration:none}
 }
+</style>
+<style>
+/* 2026 design. `theme: "2026"` in the front matter adds class="theme-2026" to <html>.
+   Django greens only: ink #092e20 (official green), mid #44b78b, pale #c9f0dd. One calm paper
+   colour for content slides; the dividers are the one bold element. Reports with no theme ignore this. */
+.theme-2026{--ink:light-dark(#092e20,#dff3e8);--paper:light-dark(#f3f8f5,#0d1a14);--panel:light-dark(#092e20,#123826);--mid:#44b78b;--pale:#c9f0dd;--rule:light-dark(#cfe0d6,#22392e)}
+.theme-2026 .slide{background:var(--paper);color:var(--ink);border:0;border-top:1px solid var(--rule)}
+.theme-2026 .slide :is(h2,h3,h4){color:inherit}
+.theme-2026 .slide a{text-decoration-color:color-mix(in oklch,currentColor 40%,transparent);text-underline-offset:.18em}
+.theme-2026 .slide a:hover{text-decoration-color:currentColor}
+.theme-2026 .slide.slide--tri-radial{background:var(--paper)}
+.theme-2026 .bg-stickers,.theme-2026 .project-metric{background:var(--panel);border-color:transparent}
+.theme-2026 .bg-stickers>img{outline:4px solid var(--mid);outline-offset:8px}
+.theme-2026 blockquote{background:none;border:0;border-inline-start:.2em solid var(--mid);border-radius:0;padding:.1em 0 .1em 1em;margin-block:1em;font-size:1.3em;line-height:1.3}
+.theme-2026 .profile img{border:3px solid var(--mid)}
+.theme-2026 .profile-initials{background:var(--panel);box-shadow:inset 0 0 0 3px var(--mid)}
+.theme-2026 .button{background:var(--mid);color:#092e20;border:0;letter-spacing:0;font-size:.9em}
+.theme-2026 .button:hover{background:var(--pale)}
+.theme-2026 .slide.slide--divider{background:var(--panel);background-image:none;color:#fff;text-align:start;justify-content:flex-end;align-items:flex-start;padding:8vmin;border-top:0}
+.theme-2026 .slide--divider h2{font-size:clamp(3rem,11dvmin,10rem);line-height:1;letter-spacing:-.01em;margin:0 0 .35em;max-width:12ch;text-wrap:balance}
+.theme-2026 .divider-list{list-style:none;margin:0;padding:1em 0 0;border-top:2px solid var(--mid);display:flex;flex-wrap:wrap;gap:.4em 2em;font-size:1.1em;max-width:60rem}
+.theme-2026 .divider-list li{margin:0}
+.theme-2026 .divider-list a{color:var(--pale);text-decoration:none}
+.theme-2026 .divider-list a:hover,.theme-2026 .divider-list a:focus-visible{color:#fff;text-decoration:underline}
+.theme-2026 .slide--cover:not(.slide--divider){background:var(--paper);background-image:none;text-align:start;align-items:flex-start;justify-content:flex-end;padding:8vmin 8vmin 12vmin}
+.theme-2026 .slide--cover:not(.slide--divider)>.todo{order:-2;align-self:stretch}
+.theme-2026 .slide--cover:not(.slide--divider)>figure{order:-1;margin:0 0 auto;align-items:flex-start;width:auto}
+.theme-2026 .slide--cover:not(.slide--divider)>figure img{width:clamp(8rem,16vw,15rem);margin:0}
+.theme-2026 .slide--cover h1{font-family:var(--font-dtl-prokyon);font-size:clamp(3rem,11dvmin,10rem);line-height:1;letter-spacing:-.01em;margin:4vmin 0 .35em;max-width:12ch;text-wrap:balance}
+.theme-2026 .slide--cover h1 small{display:block;font-size:.32em;letter-spacing:0;margin-bottom:.4em}
+.theme-2026 .slide--cover h1 br{display:none}
+.theme-2026 .slide--cover:not(.slide--divider)>p.font-dtl-prokyon{border-top:2px solid var(--mid);padding-top:1em;margin:0;min-width:min(60rem,100%);font-size:1.1em}
+.theme-2026 .bg-official-white{background:light-dark(#fff,#13241b);color:inherit}
+@media print{.theme-2026 .slide.slide--divider{-webkit-print-color-adjust:exact;print-color-adjust:exact}}
 </style>
 </head>
 <body>
@@ -122,6 +156,7 @@ html.present-blank #present-blank{display:block}
 <li class="toc-group"><a href="#plans-and-vision">Governance</a></li>
 <li><a href="#board-members">Meet the 2026 DSF Board</a></li>
 <li><a href="#board-statement">The DSF Board in 2026</a></li>
+<li><a href="#voting-members">A fair system for active members</a></li>
 <li><a href="#steering-council-members">Meet the 6.x Steering Council</a></li>
 <li><a href="#steering-council">6.x Steering Council in 2026</a></li>
 <li class="toc-group"><a href="#our-people">Our people</a></li>
@@ -164,8 +199,8 @@ html.present-blank #present-blank{display:block}
 <!-- TODO: draft only. Decide who signs it, and whether Paola writes part of it as Executive Director. -->
 <a href="#leadership-message" aria-describedby="leadership-message-heading" class="anchor" aria-label="Anchor">#</a>
 <h2 id="leadership-message-heading">Leadership message</h2>
-<p>In 2026 the DSF hired its first Executive Director. We started the search in June, with six Django agencies pledging $47,500 toward the role’s first year, and Paola Ferrario joined us in December. Django turned 21 this year, and for all that time the project has run on volunteer time. Having an Executive Director is the biggest change yet to how the Foundation works.</p>
-<p>It was a big year for governance too. We adopted Contributor Covenant 3, our first major Code of Conduct update since 2014. The Steering Council and the board agreed on new technical governance (DEP 19), and Django will move to an annual release cycle, starting with 2028.0. Teams now run under working group charters, and our bylaws define Voting Members.</p>
+<p>In 2026 the DSF hired its first Executive Director, after a multi-year effort. We opened the search in June, with six Django agencies pledging $47,500 toward the role’s first year, and Paola Ferrario joined us in December. Django turned 21 this year, and for all that time the project has run on volunteer time. Having an Executive Director is the biggest change yet to how the Foundation works.</p>
+<p>It was a big year for governance too. We adopted Contributor Covenant 3, our first major Code of Conduct update since 2014. The Steering Council and the board agreed on new technical governance (DEP 19) and an annual release cycle (DEP 20), starting with Django 2028.0. Teams now run under working group charters. And as our membership grew, we changed our bylaws so that election quorum counts active Voting Members, a fair system for longtime and new members alike.</p>
 <p>We raised our fundraising goal to $500,000 to pay for all of this. Oracle joined as a Platinum sponsor, PostHog added monthly support, and many of you gave through the PyCharm campaigns and your own donations. Thank you. 💚</p>
 </section>
 
@@ -226,7 +261,6 @@ html.present-blank #present-blank{display:block}
 <li><a href="https://www.djangoproject.com/weblog/2026/nov/19/malcolm-prize-awarded-to-raffaella-suardini/"><strong>2026 Malcolm Tredinnick Memorial Prize</strong></a> awarded to Raffaella Suardini.</li>
 <li><a href="https://www.djangoproject.com/weblog/2026/nov/15/2027-dsf-board-nominations/"><strong>2027 DSF Board elections</strong></a>: 18 candidates for five seats.</li>
 <li>Steering Council posted its first <a href="https://www.djangoproject.com/weblog/2026/oct/19/quarterly-contributor-outreach/"><strong>quarterly call for contributors</strong></a>.</li>
-<li>Updated <a href="https://www.djangoproject.com/weblog/2026/oct/08/django-security-reporting-update/"><strong>how Django takes security reports</strong></a>.</li>
 </ul>
 </div>
 </div>
@@ -285,8 +319,9 @@ html.present-blank #present-blank{display:block}
 </div>
 </section>
 
-<section class="slide slide--cover justify-center text-center" id="plans-and-vision" aria-labelledby="plans-and-vision-heading">
+<section class="slide slide--cover justify-center text-center slide--divider" id="plans-and-vision" aria-labelledby="plans-and-vision-heading">
 <h2 id="plans-and-vision-heading">Governance</h2>
+<ul class="divider-list"><li><a href="#board-members">Meet the 2026 DSF Board</a></li><li><a href="#board-statement">The DSF Board in 2026</a></li><li><a href="#voting-members">A fair system for active members</a></li><li><a href="#steering-council-members">Meet the 6.x Steering Council</a></li><li><a href="#steering-council">6.x Steering Council in 2026</a></li></ul>
 </section>
 
 <section class="slide slide--people" id="board-members" aria-labelledby="board-members-heading">
@@ -316,11 +351,25 @@ html.present-blank #present-blank{display:block}
 <li>Adopted <a href="https://www.djangoproject.com/weblog/2026/apr/15/contributor-covenant-adoption/">Contributor Covenant 3</a> as the Code of Conduct, and let the Code of Conduct Working Group act as an escalation point for affiliated programs such as Djangonaut Space.</li>
 <li>Approved charters for the <strong>Triage and Review, Operations, Releasers, and Mergers</strong> teams, the <strong>Security Team</strong>, and the <strong>Google Summer of Code</strong> working group, and gave the Online Community Working Group ownership of the Django Discord.</li>
 <li>Backed <a href="https://www.djangoproject.com/weblog/2026/sep/22/new-technical-governance-approved/">DEP 19, the new technical governance</a>, and worked with the Steering Council to make the Contributor License Agreement optional.</li>
-<li>Amended the bylaws to <a href="https://www.djangoproject.com/weblog/2026/sep/18/proposed-change-to-dsf-voting-membership/">define Voting Members</a>.</li>
+<li>Amended the bylaws to <a href="https://www.djangoproject.com/weblog/2026/sep/18/proposed-change-to-dsf-voting-membership/">define Voting Members</a>, so election quorum counts active members (see <a href="#voting-members">the next slide</a>).</li>
 <li>Adopted a <strong>Fellow Sabbatical Policy</strong>.</li>
 <li>Renewed the <strong>DJANGO trademark</strong> for ten years.</li>
 <li>Approved 14 event grants and a <strong>$15,000, three-year grant</strong> to Djangonaut Space, and chose <a href="https://www.djangoproject.com/weblog/2026/sep/15/djangocon-europe-2027-is-heading-to-innsbruck/">Innsbruck for DjangoCon Europe 2027</a>.</li>
 </ul>
+</section>
+
+<section class="slide" id="voting-members" aria-labelledby="voting-members-heading">
+<a href="#voting-members" aria-describedby="voting-members-heading" class="anchor" aria-label="Anchor">#</a>
+<h3 id="voting-members-heading">A fair system for active members</h3>
+<p>Our membership kept growing, but not every member stays active. Election quorum counted every member on the rolls, so we knew turnout would plateau while the rolls kept growing, and a valid board election would get harder to reach each year. We wanted a system that is fair to longtime and new members alike.</p>
+<p>In October the board <a href="https://github.com/django/dsf-bylaws/pull/13">amended the bylaws</a>:</p>
+<ul>
+<li><strong>Voting Members</strong> are now a defined class, and election quorum is a majority of Voting Members.</li>
+<li>Voting status lapses after two missed annual elections in a row. Any member can restore it in writing, before an election opens.</li>
+<li><strong>No one loses their membership.</strong> Every member stays a member and stays listed on the website.</li>
+<li>We send reminders on the blog and the forum before each election, so no one misses a vote because of one email.</li>
+</ul>
+<p>Tom Carrick proposed the change in April. It was open for public comment on the forum, at DjangoCon US, and in our <a href="https://www.djangoproject.com/weblog/2026/sep/18/proposed-change-to-dsf-voting-membership/">September blog post</a> before the board approved it on October 8.</p>
 </section>
 
 <section class="slide slide--people" id="steering-council-members" aria-labelledby="steering-council-members-heading">
@@ -349,8 +398,9 @@ html.present-blank #present-blank{display:block}
 </ul>
 </section>
 
-<section class="slide slide--cover justify-center text-center" id="our-people" aria-labelledby="our-people-heading">
+<section class="slide slide--cover justify-center text-center slide--divider" id="our-people" aria-labelledby="our-people-heading">
 <h2 id="our-people-heading">Our people</h2>
+<ul class="divider-list"><li><a href="#fellows-highlights">Django Fellows highlights</a></li><li><a href="#fellow-activities">2026 Fellow activities</a></li><li><a href="#members-showcase">Individual Members showcase</a></li></ul>
 </section>
 
 <section class="slide" id="fellows-highlights" aria-labelledby="fellows-highlights-heading">
@@ -462,8 +512,9 @@ html.present-blank #present-blank{display:block}
 </div>
 </section>
 
-<section class="slide slide--cover justify-center text-center" id="financial-overview" aria-labelledby="financial-overview-heading">
+<section class="slide slide--cover justify-center text-center slide--divider" id="financial-overview" aria-labelledby="financial-overview-heading">
 <h2 id="financial-overview-heading">DSF financial overview</h2>
+<ul class="divider-list"><li><a href="#revenue-and-expenses">Yearly allocation of funds</a></li><li><a href="#grants">Grants around the world</a></li><li><a href="#corporate-members">Our 2026 Corporate Members</a></li></ul>
 </section>
 
 <section class="slide" id="revenue-and-expenses" aria-labelledby="revenue-and-expenses-heading">
@@ -561,8 +612,9 @@ html.present-blank #present-blank{display:block}
 <p class="mt-[5vh]"><span class="sponsor flex-row items-center">You? <a class="button mb-0" href="https://www.djangoproject.com/foundation/corporate-membership/join/">Become a Corporate Member</a></span></p>
 </section>
 
-<section class="slide slide--cover justify-center text-center" id="looking-ahead" aria-labelledby="looking-ahead-heading">
+<section class="slide slide--cover justify-center text-center slide--divider" id="looking-ahead" aria-labelledby="looking-ahead-heading">
 <h2 id="looking-ahead-heading">Looking ahead to 2027</h2>
+<ul class="divider-list"><li><a href="#whats-next">What’s next in 2027</a></li><li><a href="#support">Thank you</a></li><li><a href="#acknowledgements">Acknowledgements &amp; credits</a></li></ul>
 </section>
 
 <section class="slide" id="whats-next" aria-labelledby="whats-next-heading">
@@ -643,6 +695,7 @@ html.present-blank #present-blank{display:block}
 </section>
 </main>
 <footer class="text-xl p-4">
+      <p class="past-reports">Past reports: <a href="https://www.djangoproject.com/foundation/reports/2025/">2025 Annual Impact Report</a>, <a href="https://www.djangoproject.com/foundation/reports/2024/">2024 Annual Impact Report</a>, <a href="https://www.djangoproject.com/foundation/reports/2013/">2013 Annual Report</a></p>
       <p>© 2027 <a href="https://www.djangoproject.com/foundation/">Django Software Foundation</a> and individual contributors. Django is a <a href="https://www.djangoproject.com/trademarks/">registered trademark</a> of the Django Software Foundation. The Django Software Foundation is a US 501(c)(3) non-profit organization.</p>
     </footer>
 <nav id="present-controls" aria-label="Presentation controls">

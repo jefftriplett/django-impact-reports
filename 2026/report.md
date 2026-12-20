@@ -4,6 +4,7 @@ description: "2026 highlights, community-driven achievements, impactful stories,
 url: "https://www.djangoproject.com/foundation/reports/2026/"
 image: "https://media.djangoproject.com/blog/images/2025/06/social-meta-cover.webp"  # TODO: this is the 2024 card; replace with a 2026 social image
 image_alt: "Django Software Foundation 2026 Annual Impact Report - Django - The web framework for perfectionists with deadlines"
+theme: "2026"  # 2026 design: the .theme-2026 CSS in template/template.html
 wip: true  # draft banner; delete this line when the report is final
 copyright: "2027"
 ---
@@ -56,9 +57,9 @@ This 2026 Annual Impact Report shares highlights, community-driven achievements,
 
 ## Leadership message
 
-In 2026 the DSF hired its first Executive Director. We started the search in June, with six Django agencies pledging $47,500 toward the role’s first year, and Paola Ferrario joined us in December. Django turned 21 this year, and for all that time the project has run on volunteer time. Having an Executive Director is the biggest change yet to how the Foundation works.
+In 2026 the DSF hired its first Executive Director, after a multi-year effort. We opened the search in June, with six Django agencies pledging $47,500 toward the role’s first year, and Paola Ferrario joined us in December. Django turned 21 this year, and for all that time the project has run on volunteer time. Having an Executive Director is the biggest change yet to how the Foundation works.
 
-It was a big year for governance too. We adopted Contributor Covenant 3, our first major Code of Conduct update since 2014. The Steering Council and the board agreed on new technical governance (DEP 19), and Django will move to an annual release cycle, starting with 2028.0. Teams now run under working group charters, and our bylaws define Voting Members.
+It was a big year for governance too. We adopted Contributor Covenant 3, our first major Code of Conduct update since 2014. The Steering Council and the board agreed on new technical governance (DEP 19) and an annual release cycle (DEP 20), starting with Django 2028.0. Teams now run under working group charters. And as our membership grew, we changed our bylaws so that election quorum counts active Voting Members, a fair system for longtime and new members alike.
 
 We raised our fundraising goal to $500,000 to pay for all of this. Oracle joined as a Platinum sponsor, PostHog added monthly support, and many of you gave through the PyCharm campaigns and your own donations. Thank you. 💚
 
@@ -135,7 +136,6 @@ We raised our fundraising goal to $500,000 to pay for all of this. Oracle joined
 - [**2026 Malcolm Tredinnick Memorial Prize**](https://www.djangoproject.com/weblog/2026/nov/19/malcolm-prize-awarded-to-raffaella-suardini/) awarded to Raffaella Suardini.
 - [**2027 DSF Board elections**](https://www.djangoproject.com/weblog/2026/nov/15/2027-dsf-board-nominations/): 18 candidates for five seats.
 - Steering Council posted its first [**quarterly call for contributors**](https://www.djangoproject.com/weblog/2026/oct/19/quarterly-contributor-outreach/).
-- Updated [**how Django takes security reports**](https://www.djangoproject.com/weblog/2026/oct/08/django-security-reporting-update/).
 
 :::::
 
@@ -226,10 +226,27 @@ The [board](https://www.djangoproject.com/foundation/#board) meets monthly and p
 - Adopted [Contributor Covenant 3](https://www.djangoproject.com/weblog/2026/apr/15/contributor-covenant-adoption/) as the Code of Conduct, and let the Code of Conduct Working Group act as an escalation point for affiliated programs such as Djangonaut Space.
 - Approved charters for the **Triage and Review, Operations, Releasers, and Mergers** teams, the **Security Team**, and the **Google Summer of Code** working group, and gave the Online Community Working Group ownership of the Django Discord.
 - Backed [DEP 19, the new technical governance](https://www.djangoproject.com/weblog/2026/sep/22/new-technical-governance-approved/), and worked with the Steering Council to make the Contributor License Agreement optional.
-- Amended the bylaws to [define Voting Members](https://www.djangoproject.com/weblog/2026/sep/18/proposed-change-to-dsf-voting-membership/).
+- Amended the bylaws to [define Voting Members](https://www.djangoproject.com/weblog/2026/sep/18/proposed-change-to-dsf-voting-membership/), so election quorum counts active members (see [the next slide](#voting-members)).
 - Adopted a **Fellow Sabbatical Policy**.
 - Renewed the **DJANGO trademark** for ten years.
 - Approved 14 event grants and a **$15,000, three-year grant** to Djangonaut Space, and chose [Innsbruck for DjangoCon Europe 2027](https://www.djangoproject.com/weblog/2026/sep/15/djangocon-europe-2027-is-heading-to-innsbruck/).
+
+:::
+
+::: slide #voting-members
+
+### A fair system for active members
+
+Our membership kept growing, but not every member stays active. Election quorum counted every member on the rolls, so we knew turnout would plateau while the rolls kept growing, and a valid board election would get harder to reach each year. We wanted a system that is fair to longtime and new members alike.
+
+In October the board [amended the bylaws](https://github.com/django/dsf-bylaws/pull/13):
+
+- **Voting Members** are now a defined class, and election quorum is a majority of Voting Members.
+- Voting status lapses after two missed annual elections in a row. Any member can restore it in writing, before an election opens.
+- **No one loses their membership.** Every member stays a member and stays listed on the website.
+- We send reminders on the blog and the forum before each election, so no one misses a vote because of one email.
+
+Tom Carrick proposed the change in April. It was open for public comment on the forum, at DjangoCon US, and in our [September blog post](https://www.djangoproject.com/weblog/2026/sep/18/proposed-change-to-dsf-voting-membership/) before the board approved it on October 8.
 
 :::
 
