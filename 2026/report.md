@@ -209,8 +209,8 @@ Members of the board met with the PSF, the Rails Foundation, and other foundatio
 - ![Jacob](https://media.djangoproject.com/blog/images/2025/06/jacob_kaplan-moss_github.jpg) Jacob Kaplan-Moss / **Board Member**
 - ![Paolo](https://media.djangoproject.com/blog/images/2025/06/paolo_melchiorre_linkedin.jpg) Paolo Melchiorre / **Board Member**
 - ![Tom](https://media.djangoproject.com/blog/images/2025/06/tom_carrick_linkedin.jpg) Tom Carrick / **Board Member**
-- (PF) *Staff* / Paola Ferrario / **Executive Director**
-- ![Catherine](https://media.djangoproject.com/blog/images/2025/06/catherine_holmes_linkedin.jpg) *Staff* / Catherine Holmes / **Board Assistant**
+- (PF) Paola Ferrario / **Executive Director**
+- ![Catherine](https://media.djangoproject.com/blog/images/2025/06/catherine_holmes_linkedin.jpg) Catherine Holmes / **Board Assistant**
 ::::
 
 :::
